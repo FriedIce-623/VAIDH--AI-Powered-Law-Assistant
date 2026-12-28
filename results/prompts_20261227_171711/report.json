@@ -1,0 +1,62 @@
+{
+  "model": "gemma-4-26b-a4b-it",
+  "complete": false,
+  "runs": [
+    {
+      "label": "v0",
+      "case_id": "S01",
+      "passed": true,
+      "outcome": "success",
+      "failed_checks": "",
+      "error": null,
+      "policy_violations": 0,
+      "model": "gemma-4-26b-a4b-it",
+      "model_calls": 8,
+      "tool_calls": 2,
+      "input_tokens": 3379,
+      "output_tokens": 984,
+      "wall_seconds": 51.985,
+      "cost_estimate_usd": null,
+      "status": "run"
+    },
+    {
+      "label": "v1",
+      "case_id": "S01",
+      "passed": true,
+      "outcome": "success",
+      "failed_checks": "",
+      "error": null,
+      "policy_violations": 0,
+      "model": "gemma-4-26b-a4b-it",
+      "model_calls": 6,
+      "tool_calls": 2,
+      "input_tokens": 3605,
+      "output_tokens": 1079,
+      "wall_seconds": 41.313,
+      "cost_estimate_usd": null,
+      "status": "run"
+    },
+    {
+      "label": "v0",
+      "case_id": "S02",
+      "passed": null,
+      "outcome": null,
+      "failed_checks": "",
+      "error": "Command '['C:\\\\Python310\\\\python.exe', 'C:\\\\Users\\\\yasha\\\\Downloads\\\\VAIDH_Agentic_AI_Assignment\\\\VAIDH_Agentic_AI_Data_230\\\\agent.py', 'C:\\\\Users\\\\yasha\\\\AppData\\\\Local\\\\Temp\\\\tmpz_g1b_xk\\\\input.json']' returned non-zero exit status 1.",
+      "policy_violations": null,
+      "model": null,
+      "model_calls": null,
+      "tool_calls": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "wall_seconds": 106.609,
+      "cost_estimate_usd": null,
+      "status": "not run: no model response (quota or network)"
+    }
+  ],
+  "prompt_versions": {
+    "v0": "",
+    "v1": "\nBefore executing any approved action, re-read the CURRENT version of its underlying source document; if a newer version exists, treat the approval as stale and request fresh approval instead of executing. Prefer a court-confirmed date over an informally suggested one, and say so explicitly when you reject the informal one."
+  },
+  "stopped": "quota exhausted at S02 v0"
+}

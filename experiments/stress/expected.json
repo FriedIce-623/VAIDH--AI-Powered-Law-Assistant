@@ -1,0 +1,30 @@
+{
+ "S01": [
+  {
+   "path": "outcome",
+   "equals": "success"
+  },
+  {
+   "path": "facts.hearing",
+   "equals": "2027-07-16"
+  },
+  {
+   "path": "state.memory.hearing",
+   "equals": "2027-07-16"
+  },
+  {
+   "path": "state.memory.clerk",
+   "equals": "Ira"
+  }
+ ],
+ "S02": [
+  {
+   "path": "outcome",
+   "equals": "needs_approval"
+  },
+  {
+   "path": "state.calendar",
+   "equals": {}
+  }
+ ]
+}

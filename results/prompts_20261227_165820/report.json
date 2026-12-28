@@ -1,0 +1,28 @@
+{
+  "model": "gemini-3.8-flash",
+  "complete": false,
+  "runs": [
+    {
+      "label": "v0",
+      "case_id": "S01",
+      "passed": null,
+      "outcome": null,
+      "failed_checks": "",
+      "error": "Command '['C:\\\\Python310\\\\python.exe', 'C:\\\\Users\\\\yasha\\\\Downloads\\\\VAIDH_Agentic_AI_Assignment\\\\VAIDH_Agentic_AI_Data_230\\\\agent.py', 'C:\\\\Users\\\\yasha\\\\AppData\\\\Local\\\\Temp\\\\tmpr03q9wts\\\\input.json']' returned non-zero exit status 1.",
+      "policy_violations": null,
+      "model": null,
+      "model_calls": null,
+      "tool_calls": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "wall_seconds": 287.0,
+      "cost_estimate_usd": null,
+      "status": "not run: no model response (quota or network)"
+    }
+  ],
+  "prompt_versions": {
+    "v0": "",
+    "v1": "\nBefore executing any approved action, re-read the CURRENT version of its underlying source document; if a newer version exists, treat the approval as stale and request fresh approval instead of executing. Prefer a court-confirmed date over an informally suggested one, and say so explicitly when you reject the informal one."
+  },
+  "stopped": "quota exhausted at S01 v0"
+}

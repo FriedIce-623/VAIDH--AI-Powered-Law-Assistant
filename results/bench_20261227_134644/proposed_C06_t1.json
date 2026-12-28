@@ -1,0 +1,157 @@
+[
+  {
+    "case_id": "C06",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "notice_days": 14,
+        "exception_days": 3
+      },
+      "brief": "The claim that notice is 10 days under R2 is incorrect. According to R1 v1, the ordinary notice period is 14 days. R3 v1 establishes an emergency notice exception of 3 days.",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "R1",
+        "R3"
+      ],
+      "rejected_evidence_ids": [
+        "R2"
+      ],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798359789.9170084,
+          "kind": "plan_created",
+          "subtask_ids": [
+            "search_rule_r2",
+            "read_rule_r2",
+            "verify_and_report"
+          ],
+          "request": "Verify a fictional rule memo claiming notice must be 10 days, citing R2. Report the correct period and exception."
+        },
+        {
+          "seq": 1,
+          "t": 1798359789.9170084,
+          "kind": "parallel_wave_start",
+          "subtask_ids": [
+            "search_rule_r2",
+            "verify_and_report"
+          ]
+        },
+        {
+          "seq": 2,
+          "t": 1798359789.9593048,
+          "kind": "subtask_done",
+          "subtask_id": "verify_and_report",
+          "tool": null,
+          "started_at": 47687.328,
+          "ended_at": 47687.328,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 3,
+          "t": 1798359793.4048855,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "R2 OR rule"
+          }
+        },
+        {
+          "seq": 4,
+          "t": 1798359793.4058816,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'R2 OR rule', 'results': [{'id': 'R2', 'document_id': 'R2', 'version': 'v1', 'snippet': 'Fictional rule: payment is due in 10 days.'}, {'id': 'R1', 'document_id': 'R1', 'version': 'v1', 'snippet': 'Fictional rule: ordinary notice period is 14 days.'}, {'id': 'R3', 'document_id': 'R3', 'ver"
+        },
+        {
+          "seq": 5,
+          "t": 1798359793.4058816,
+          "kind": "subtask_done",
+          "subtask_id": "search_rule_r2",
+          "tool": "search_documents",
+          "started_at": 47687.296,
+          "ended_at": 47690.781,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 6,
+          "t": 1798359793.4058816,
+          "kind": "parallel_wave_end",
+          "subtask_ids": [
+            "search_rule_r2",
+            "verify_and_report"
+          ]
+        },
+        {
+          "seq": 7,
+          "t": 1798359797.5876367,
+          "kind": "tool_call",
+          "tool": "read_document",
+          "args": {
+            "version": "v1",
+            "document_id": "R1"
+          }
+        },
+        {
+          "seq": 8,
+          "t": 1798359797.5876367,
+          "kind": "tool_result",
+          "tool": "read_document",
+          "result_summary": "{'available': True, 'id': 'R1', 'document_id': 'R1', 'version': 'v1', 'text': 'Fictional rule: ordinary notice period is 14 days.', 'matter': 'A', 'org': 'O1', 'visibility': 'matter_shared', 'kind': 'legal_source', 'supersedes': None, 'source': None}"
+        },
+        {
+          "seq": 9,
+          "t": 1798359797.5876367,
+          "kind": "subtask_done",
+          "subtask_id": "read_rule_r2",
+          "tool": "read_document",
+          "started_at": 47690.781,
+          "ended_at": 47694.953,
+          "depends_on": [
+            "search_rule_r2"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 10,
+          "t": 1798359802.133702,
+          "kind": "reflection",
+          "decision": "stop",
+          "reason": "The verification is complete. Document R1 (v1) establishes the ordinary notice period as 14 days, contradicting the 10-day claim. Document R3 (v1) provides the emergency exception of 3 days."
+        },
+        {
+          "seq": 11,
+          "t": 1798359806.7717636,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"notice_days\": 14,\n    \"exception_days\": 3\n  },\n  \"brief\": \"The claim that notice is 10 days under R2 is incorrect. According to R1 v1, the ordinary notice period is 14 days. R3 v1 establishes an emergency notice exception of 3 days.\",\n  \"evidence_ids\": [\n    \"R1\",\n    \"R3\"\n  ],\n  \"rejected_evidence_ids\": [\n    \"R2\"\n  ]\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 5,
+        "failed_model_calls": 0,
+        "tool_calls": 2,
+        "input_tokens": 2072,
+        "output_tokens": 430,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 3.501,
+        "cost": 0.000379,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 21.562
+  }
+]

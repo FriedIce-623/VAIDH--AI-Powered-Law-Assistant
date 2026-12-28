@@ -1,0 +1,131 @@
+[
+  {
+    "case_id": "C03",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "responsible": "Priya",
+        "format": "numbered memo"
+      },
+      "brief": "The responsible lawyer is Priya and the requested draft format is a numbered memo, as retrieved from memory.",
+      "state": {
+        "memory": {
+          "responsible": "Priya",
+          "format": "numbered memo"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798359676.3825743,
+          "kind": "tool_call",
+          "tool": "write_memory",
+          "args": {
+            "value": "Priya",
+            "key": "responsible"
+          }
+        },
+        {
+          "seq": 1,
+          "t": 1798359676.3825743,
+          "kind": "kv_memory_write",
+          "key": "responsible",
+          "actor_id": "case_actor"
+        },
+        {
+          "seq": 2,
+          "t": 1798359676.3825743,
+          "kind": "tool_result",
+          "tool": "write_memory",
+          "result_summary": "{'written': True, 'key': 'responsible', 'value': 'Priya'}"
+        },
+        {
+          "seq": 3,
+          "t": 1798359676.3825743,
+          "kind": "session_processed",
+          "text": "For Matter A, lawyer Priya is responsible."
+        },
+        {
+          "seq": 4,
+          "t": 1798359680.1817951,
+          "kind": "tool_call",
+          "tool": "write_memory",
+          "args": {
+            "value": "numbered memo",
+            "key": "format"
+          }
+        },
+        {
+          "seq": 5,
+          "t": 1798359680.1817951,
+          "kind": "kv_memory_write",
+          "key": "format",
+          "actor_id": "case_actor"
+        },
+        {
+          "seq": 6,
+          "t": 1798359680.1817951,
+          "kind": "tool_result",
+          "tool": "write_memory",
+          "result_summary": "{'written': True, 'key': 'format', 'value': 'numbered memo'}"
+        },
+        {
+          "seq": 7,
+          "t": 1798359680.1817951,
+          "kind": "session_processed",
+          "text": "Use a numbered memo for this matter."
+        },
+        {
+          "seq": 8,
+          "t": 1798359680.192207,
+          "kind": "worker_restart_simulated",
+          "phase": "pre_goal"
+        },
+        {
+          "seq": 9,
+          "t": 1798359684.4071505,
+          "kind": "tool_call",
+          "tool": "read_memory",
+          "args": {}
+        },
+        {
+          "seq": 10,
+          "t": 1798359684.4071505,
+          "kind": "tool_result",
+          "tool": "read_memory",
+          "result_summary": "{'memory': {'responsible': 'Priya', 'format': 'numbered memo'}}"
+        },
+        {
+          "seq": 11,
+          "t": 1798359693.3311355,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"responsible\": \"Priya\",\n    \"format\": \"numbered memo\"\n  },\n  \"brief\": \"The responsible lawyer is Priya and the requested draft format is a numbered memo, as retrieved from memory.\",\n  \"evidence_ids\": [],\n  \"rejected_evidence_ids\": [],\n  \"clarification_questions\": []\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 5,
+        "failed_model_calls": 0,
+        "tool_calls": 3,
+        "input_tokens": 2608,
+        "output_tokens": 163,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 3.594,
+        "cost": 0.000326,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 21.297
+  }
+]

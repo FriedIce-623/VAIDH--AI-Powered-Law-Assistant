@@ -1,0 +1,1 @@
+Interrupted by a 110 s shell timeout on 2026-12-27; superseded by a later complete run. Not used in any result.

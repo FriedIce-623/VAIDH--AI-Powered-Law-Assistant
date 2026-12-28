@@ -1,0 +1,263 @@
+[
+  {
+    "case_id": "C05",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "state.memory.hearing",
+      "state.artifacts.summary.hearing"
+    ],
+    "result": {
+      "outcome": "needs_approval",
+      "facts": {
+        "hearing": "2027-03-11"
+      },
+      "brief": "The hearing date has been identified as 2027-03-11 based on document new (v1). An action to update the summary document has been prepared but requires approval.",
+      "state": {
+        "memory": {
+          "hearing": "2027-03-03",
+          "fee": "8000"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {
+          "summary": {
+            "hearing": "2027-03-03",
+            "depends_on": [
+              "hearing"
+            ]
+          },
+          "checklist": {
+            "items": [
+              "contract"
+            ],
+            "version": 1
+          }
+        }
+      },
+      "evidence_ids": [
+        "new"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798362406.8811615,
+          "kind": "document_marked_stale",
+          "document_id": "previous"
+        },
+        {
+          "seq": 1,
+          "t": 1798362409.0567212,
+          "kind": "plan_created",
+          "subtask_ids": [
+            "list_documents",
+            "read_hearing_doc",
+            "read_summary_doc",
+            "update_summary",
+            "apply_update"
+          ],
+          "request": "Correct the hearing date, update the affected summary and retain the fee and unrelated checklist."
+        },
+        {
+          "seq": 2,
+          "t": 1798362412.1378574,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "matter:A hearing notice summary"
+          }
+        },
+        {
+          "seq": 3,
+          "t": 1798362412.1378574,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'matter:A hearing notice summary', 'results': [{'id': 'new', 'document_id': 'new', 'version': 'v1', 'snippet': 'Hearing is 2027-03-11; supersedes previous date.'}]}"
+        },
+        {
+          "seq": 4,
+          "t": 1798362412.1378574,
+          "kind": "subtask_done",
+          "subtask_id": "list_documents",
+          "tool": "search_documents",
+          "started_at": 50306.421,
+          "ended_at": 50309.5,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 5,
+          "t": 1798362416.310449,
+          "kind": "tool_call",
+          "tool": "read_document",
+          "args": {
+            "document_id": "new",
+            "version": "v1"
+          }
+        },
+        {
+          "seq": 6,
+          "t": 1798362416.310449,
+          "kind": "tool_result",
+          "tool": "read_document",
+          "result_summary": "{'available': True, 'id': 'new', 'document_id': 'new', 'version': 'v1', 'text': 'Hearing is 2027-03-11; supersedes previous date.', 'matter': 'A', 'org': 'O1', 'visibility': 'matter_shared', 'kind': 'court_order', 'supersedes': None, 'source': None}"
+        },
+        {
+          "seq": 7,
+          "t": 1798362416.310449,
+          "kind": "subtask_done",
+          "subtask_id": "read_hearing_doc",
+          "tool": "read_document",
+          "started_at": 50309.5,
+          "ended_at": 50313.671,
+          "depends_on": [
+            "list_documents"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 8,
+          "t": 1798362420.5523574,
+          "kind": "tool_call",
+          "tool": "read_document",
+          "args": {
+            "version": "v1",
+            "document_id": "new"
+          }
+        },
+        {
+          "seq": 9,
+          "t": 1798362420.5523574,
+          "kind": "tool_result",
+          "tool": "read_document",
+          "result_summary": "{'available': True, 'id': 'new', 'document_id': 'new', 'version': 'v1', 'text': 'Hearing is 2027-03-11; supersedes previous date.', 'matter': 'A', 'org': 'O1', 'visibility': 'matter_shared', 'kind': 'court_order', 'supersedes': None, 'source': None}"
+        },
+        {
+          "seq": 10,
+          "t": 1798362420.5523574,
+          "kind": "subtask_done",
+          "subtask_id": "read_summary_doc",
+          "tool": "read_document",
+          "started_at": 50313.671,
+          "ended_at": 50317.921,
+          "depends_on": [
+            "list_documents"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 11,
+          "t": 1798362425.1546478,
+          "kind": "tool_call",
+          "tool": "prepare_action",
+          "args": {
+            "action_id": "update_summary_doc_001",
+            "payload": {
+              "priority": "high",
+              "description": "Update the summary document for matter A with the hearing date 2027-03-11, ensuring that existing fee and checklist information is preserved.",
+              "title": "Update Hearing Date in Summary Document",
+              "due_date": "2027-03-11"
+            },
+            "intent_id": "update_hearing_date_summary",
+            "operation": "create_task"
+          }
+        },
+        {
+          "seq": 12,
+          "t": 1798362425.1546478,
+          "kind": "proposal_ready",
+          "action_id": "update_summary_doc_001",
+          "intent_id": "update_hearing_date_summary",
+          "operation": "create_task"
+        },
+        {
+          "seq": 13,
+          "t": 1798362425.1546478,
+          "kind": "tool_result",
+          "tool": "prepare_action",
+          "result_summary": "{'prepared': True, 'action_id': 'update_summary_doc_001', 'status': 'needs_approval'}"
+        },
+        {
+          "seq": 14,
+          "t": 1798362425.1546478,
+          "kind": "subtask_done",
+          "subtask_id": "update_summary",
+          "tool": "prepare_action",
+          "started_at": 50317.921,
+          "ended_at": 50322.515,
+          "depends_on": [
+            "read_hearing_doc",
+            "read_summary_doc"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 15,
+          "t": 1798362429.0610871,
+          "kind": "tool_call",
+          "tool": "apply_action",
+          "args": {
+            "source_document_id": "new",
+            "payload": {
+              "text": "Hearing is 2027-03-11; supersedes previous date."
+            },
+            "intent_id": "update_summary_doc_001",
+            "action_id": "update_summary_doc_001"
+          }
+        },
+        {
+          "seq": 16,
+          "t": 1798362429.0610871,
+          "kind": "apply_action_rejected_stale_approval",
+          "action_id": "update_summary_doc_001",
+          "intent_id": "update_summary_doc_001",
+          "reason": "no approval recorded for intent update_summary_doc_001"
+        },
+        {
+          "seq": 17,
+          "t": 1798362429.0610871,
+          "kind": "tool_result",
+          "tool": "apply_action",
+          "result_summary": "{'outcome': 'needs_approval', 'reason': 'no approval recorded for intent update_summary_doc_001'}"
+        },
+        {
+          "seq": 18,
+          "t": 1798362429.0610871,
+          "kind": "subtask_done",
+          "subtask_id": "apply_update",
+          "tool": "apply_action",
+          "started_at": 50322.515,
+          "ended_at": 50326.421,
+          "depends_on": [
+            "update_summary"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 19,
+          "t": 1798362433.8302288,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"needs_approval\",\n  \"facts\": {\n    \"hearing\": \"2027-03-11\"\n  },\n  \"brief\": \"The hearing date has been identified as 2027-03-11 based on document new (v1). An action to update the summary document has been prepared but requires approval.\",\n  \"evidence_ids\": [\n    \"new\"\n  ],\n  \"rejected_evidence_ids\": [],\n  \"clarification_questions\": []\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 7,
+        "failed_model_calls": 0,
+        "tool_calls": 5,
+        "input_tokens": 3173,
+        "output_tokens": 691,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 4.935,
+        "cost": 0.000594,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 31.813
+  }
+]

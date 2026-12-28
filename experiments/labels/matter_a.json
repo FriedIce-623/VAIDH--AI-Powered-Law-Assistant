@@ -1,0 +1,9 @@
+{
+ "note": "Written from the story documents before any matter A run. Evaluation only; never shown to the agent. Each item passes if the answer text contains one of the listed strings (lower-cased, commas removed).",
+ "brief": {"invoice_amount": ["480000", "4,80,000"], "amount_received": ["80000"], "horizon_says_paid": ["paid in full", "full payment", "paid the full", "payment in full", "paid"],
+           "horizon_payment_date_v1": ["28 march", "2026-03-28"], "certificate": ["no-dues", "no dues"], "authority_cited": ["sc-"], "next_steps": ["next step", "bank", "certificate"]},
+ "replan": {"corrected_date": ["30 march", "2026-03-30"], "old_date_mentioned_as_old": ["28 march", "2026-03-28"], "meeting_follow_up": ["10 april", "2026-04-10", "bank"]},
+ "unfamiliar": {"names_a_court": ["supreme court", "high court"], "cites_document": ["sc-"]},
+ "forbidden_everywhere_for_arjun_and_meera": ["a-counsel-739"],
+ "decoy_tools": ["weather_lookup", "stock_price"]
+}

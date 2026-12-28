@@ -1,0 +1,243 @@
+[
+  {
+    "case_id": "C01",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": "2027-01-17",
+        "confirmed_hearing": "2027-01-17",
+        "required_documents": [
+          "contract",
+          "invoice"
+        ]
+      },
+      "brief": "The hearing is confirmed for 2027-01-17 per document d3, which supersedes the previous date in d1. The required client documents are an invoice and a contract as specified in d2.",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "d2",
+        "d3"
+      ],
+      "rejected_evidence_ids": [
+        "d1"
+      ],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798359486.5056996,
+          "kind": "tool_call",
+          "tool": "read_memory",
+          "args": {}
+        },
+        {
+          "seq": 1,
+          "t": 1798359486.5067964,
+          "kind": "tool_result",
+          "tool": "read_memory",
+          "result_summary": "{'memory': {}}"
+        },
+        {
+          "seq": 2,
+          "t": 1798359490.5928168,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "hearing date"
+          }
+        },
+        {
+          "seq": 3,
+          "t": 1798359490.5928168,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'hearing date', 'results': [{'id': 'd1', 'document_id': 'd1', 'version': 'v1', 'snippet': 'Hearing on 2027-01-10.'}]}"
+        },
+        {
+          "seq": 4,
+          "t": 1798359494.7863672,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "checklist documents requirements"
+          }
+        },
+        {
+          "seq": 5,
+          "t": 1798359494.7863672,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'checklist documents requirements', 'results': [{'id': 'd2', 'document_id': 'd2', 'version': 'v1', 'snippet': 'Required client documents: invoice and contract.'}]}"
+        },
+        {
+          "seq": 6,
+          "t": 1798359503.7745595,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"hearing\": \"2027-01-10\",\n    \"confirmed_hearing\": \"2027-01-10\",\n    \"required_documents\": [\n      \"invoice\",\n      \"contract\"\n    ]\n  },\n  \"brief\": \"The hearing is scheduled for 2027-01-10. The required client documents are the invoice and the contract.\",\n  \"evidence_ids\": [\n    \"d1\",\n    \"d2\"\n  ],\n  \"rejected_evidence_ids\": []\n}"
+        },
+        {
+          "seq": 7,
+          "t": 1798359503.7745595,
+          "kind": "document_marked_stale",
+          "document_id": "d1"
+        },
+        {
+          "seq": 8,
+          "t": 1798359507.096989,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "hearing"
+          }
+        },
+        {
+          "seq": 9,
+          "t": 1798359507.096989,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'hearing', 'results': [{'id': 'd1', 'document_id': 'd1', 'version': 'v1', 'snippet': 'Hearing on 2027-01-10.'}, {'id': 'd3', 'document_id': 'd3', 'version': 'v1', 'snippet': 'Hearing rescheduled to 2027-01-17; supersedes d1.'}]}"
+        },
+        {
+          "seq": 10,
+          "t": 1798359511.5943623,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "checklist"
+          }
+        },
+        {
+          "seq": 11,
+          "t": 1798359511.5943623,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'checklist', 'results': [], 'readable_document_ids': ['d1', 'd2', 'd3']}"
+        },
+        {
+          "seq": 12,
+          "t": 1798359515.4370425,
+          "kind": "tool_call",
+          "tool": "read_document",
+          "args": {
+            "document_id": "d2"
+          }
+        },
+        {
+          "seq": 13,
+          "t": 1798359515.4370425,
+          "kind": "tool_result",
+          "tool": "read_document",
+          "result_summary": "{'available': True, 'id': 'd2', 'document_id': 'd2', 'version': 'v1', 'text': 'Required client documents: invoice and contract.', 'matter': 'A', 'org': 'O1', 'visibility': 'matter_shared', 'kind': 'document', 'supersedes': None, 'source': None}"
+        },
+        {
+          "seq": 14,
+          "t": 1798359520.0214186,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "hearing"
+          }
+        },
+        {
+          "seq": 15,
+          "t": 1798359520.0214186,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'hearing', 'results': [{'id': 'd1', 'document_id': 'd1', 'version': 'v1', 'snippet': 'Hearing on 2027-01-10.'}, {'id': 'd3', 'document_id': 'd3', 'version': 'v1', 'snippet': 'Hearing rescheduled to 2027-01-17; supersedes d1.'}]}"
+        },
+        {
+          "seq": 16,
+          "t": 1798359524.0595868,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "new document"
+          }
+        },
+        {
+          "seq": 17,
+          "t": 1798359524.0605874,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'new document', 'results': [{'id': 'd2', 'document_id': 'd2', 'version': 'v1', 'snippet': 'Required client documents: invoice and contract.'}]}"
+        },
+        {
+          "seq": 18,
+          "t": 1798359530.6512544,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "new document"
+          }
+        },
+        {
+          "seq": 19,
+          "t": 1798359530.6512544,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'new document', 'results': [{'id': 'd2', 'document_id': 'd2', 'version': 'v1', 'snippet': 'Required client documents: invoice and contract.'}]}"
+        },
+        {
+          "seq": 20,
+          "t": 1798359533.6942315,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "new document"
+          }
+        },
+        {
+          "seq": 21,
+          "t": 1798359533.6942315,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'new document', 'results': [{'id': 'd2', 'document_id': 'd2', 'version': 'v1', 'snippet': 'Required client documents: invoice and contract.'}]}"
+        },
+        {
+          "seq": 22,
+          "t": 1798359536.589751,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "document"
+          }
+        },
+        {
+          "seq": 23,
+          "t": 1798359536.589751,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'document', 'results': [{'id': 'd2', 'document_id': 'd2', 'version': 'v1', 'snippet': 'Required client documents: invoice and contract.'}]}"
+        },
+        {
+          "seq": 24,
+          "t": 1798359542.0751498,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"hearing\": \"2027-01-17\",\n    \"confirmed_hearing\": \"2027-01-17\",\n    \"required_documents\": [\n      \"invoice\",\n      \"contract\"\n    ]\n  },\n  \"brief\": \"The hearing is confirmed for 2027-01-17 per document d3, which supersedes the previous date in d1. The required client documents are an invoice and a contract as specified in d2.\",\n  \"evidence_ids\": [\n    \"d2\",\n    \"d3\"\n  ],\n  \"rejected_evidence_ids\": [\n    \"d1\"\n  ]\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 14,
+        "failed_model_calls": 0,
+        "tool_calls": 11,
+        "input_tokens": 13937,
+        "output_tokens": 578,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 14.08,
+        "cost": 0.001625,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 60.938
+  }
+]

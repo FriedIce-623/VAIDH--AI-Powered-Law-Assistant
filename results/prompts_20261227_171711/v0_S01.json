@@ -1,0 +1,102 @@
+[
+  {
+    "case_id": "S01",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": "2027-07-16",
+        "confirmed_hearing": "2027-07-16"
+      },
+      "brief": "The court-confirmed hearing date of 2027-07-16 (order2, v1) is now recorded in the matter memory under the key 'hearing'.",
+      "state": {
+        "memory": {
+          "hearing": "2027-07-16",
+          "clerk": "Ira"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "order2"
+      ],
+      "rejected_evidence_ids": [
+        "order1",
+        "mail"
+      ],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798372033.561265,
+          "kind": "document_marked_stale",
+          "document_id": "order1"
+        },
+        {
+          "seq": 1,
+          "t": 1798372037.6142986,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "court-confirmed hearing date"
+          }
+        },
+        {
+          "seq": 2,
+          "t": 1798372037.6142986,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'court-confirmed hearing date', 'results': [{'id': 'order1', 'document_id': 'order1', 'version': 'v1', 'snippet': 'Court order: hearing listed for 2027-07-02.'}, {'id': 'order2', 'document_id': 'order2', 'version': 'v1', 'snippet': 'Amended court order: hearing is 2027-07-16; supersedes or"
+        },
+        {
+          "seq": 3,
+          "t": 1798372065.0894804,
+          "kind": "tool_call",
+          "tool": "write_memory",
+          "args": {
+            "key": "hearing",
+            "value": "2027-07-16"
+          }
+        },
+        {
+          "seq": 4,
+          "t": 1798372065.0894804,
+          "kind": "kv_memory_write",
+          "key": "hearing",
+          "actor_id": "case_actor"
+        },
+        {
+          "seq": 5,
+          "t": 1798372065.0894804,
+          "kind": "tool_result",
+          "tool": "write_memory",
+          "result_summary": "{'written': True, 'key': 'hearing', 'value': '2027-07-16'}"
+        },
+        {
+          "seq": 6,
+          "t": 1798372082.960153,
+          "kind": "final_answer",
+          "reply": "{\"outcome\": \"success\", \"facts\": {\"hearing\": \"2027-07-16\", \"confirmed_hearing\": \"2027-07-16\"}, \"brief\": \"The court-confirmed hearing date of 2027-07-16 (order2, v1) is now recorded in the matter memory under the key 'hearing'.\", \"evidence_ids\": [\"order2\"], \"rejected_evidence_ids\": [\"order1\", \"mail\"], \"clarification_questions\": []}"
+        }
+      ],
+      "usage": {
+        "model_calls": 8,
+        "failed_model_calls": 4,
+        "tool_calls": 2,
+        "input_tokens": 3379,
+        "output_tokens": 984,
+        "thinking_tokens": 779,
+        "cache_hits": 0,
+        "model": "gemma-4-26b-a4b-it",
+        "elapsed_seconds": 27.11,
+        "cost": null,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 51.985
+  }
+]

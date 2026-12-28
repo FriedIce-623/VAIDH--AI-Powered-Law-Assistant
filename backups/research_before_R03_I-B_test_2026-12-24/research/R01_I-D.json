@@ -1,0 +1,589 @@
+{
+  "strategy": "I-D dual_profile_ensemble",
+  "question_id": "R01",
+  "issues": [
+    "Whether actual payment of INR 480,000 under invoice INV-2026-017 was completed by Horizon Assemblies",
+    "Whether full payment of invoice INV-2026-017 for INR 480,000 was actually made by Horizon Assemblies, specifically regarding the disputed bank receipt entries.",
+    "Whether the execution of a no-dues certificate voluntarily or under alleged pressure legally precludes further payment claims or arbitration",
+    "Whether the existence of a signed no-dues certificate acts as a permanent bar to initiating arbitration or further legal proceedings.",
+    "Whether the no-dues certificate dated 29 March 2026 was demanded as a precondition for the release of remaining payments",
+    "Whether the no-dues certificate dated 29 March 2026 was signed voluntarily or under pressure, and its legal effect on further payment claims."
+  ],
+  "competing_interpretations": [
+    {
+      "position": "A no-dues certificate or full and final settlement receipt acts as an absolute bar to any further payment claims or invocation of arbitration.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "It ignores established jurisprudence holding that the execution of a no-dues certificate under coercion, undue influence, or economic necessity (such as withholding admitted dues) does not preclude the examination of the dispute or reference to arbitration when properly challenged and proved."
+    },
+    {
+      "position": "The execution of a no-dues certificate does not automatically bar arbitration or further claims if the validity of the certificate is challenged on grounds of coercion or economic pressure, and each case must be examined on its facts.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "The party alleging coercion must plead and prove it with adequate contemporaneous material rather than raising it merely as an afterthought."
+    },
+    {
+      "position": "A no-dues certificate or final bill signed under financial distress, coercion, or duress does not constitute a true accord and satisfaction, and therefore does not preclude further claims.",
+      "evidence_document_ids": [
+        "sc-d49d61fc4803b680"
+      ],
+      "weaknesses": "The existence of duress or coercion is a question of fact that must be substantiated by concrete evidence rather than mere allegations of financial necessity."
+    },
+    {
+      "position": "A signed no-dues certificate serves as full and final settlement, extinguishing any subsequent payment claims by the payee.",
+      "evidence_document_ids": [],
+      "weaknesses": "It fails to account for circumstances where the execution of the certificate is vitiated by coercion, undue influence, or economic duress."
+    },
+    {
+      "position": "A no-dues certificate or full and final settlement voucher bars any further payment claims or arbitration once signed and submitted.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "It ignores circumstances where the discharge voucher or no-dues certificate was obtained by coercion, fraud, or undue influence, such as when insisted upon as a condition precedent for releasing admitted dues."
+    },
+    {
+      "position": "A signed no-dues certificate does not automatically bar further claims if it is established that the certificate was executed under duress or as a precondition for releasing admitted payments.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9",
+        "sc-efbf193a24e75f12"
+      ],
+      "weaknesses": "Requires positive proof and contemporaneous evidence of coercion or undue influence rather than a mere afterthought assertion."
+    },
+    {
+      "position": "A signed no-dues or no-claim certificate acts as a complete bar and ends all further payment claims or references to arbitration unless a credible and substantiated plea of coercion or undue influence is established with material on record.",
+      "evidence_document_ids": [
+        "sc-abaf0e20b5b849c1"
+      ],
+      "weaknesses": "It may overlook specific ground realities or unequal bargaining power where contractors or suppliers sign under economic duress to release held-up funds, as recognized in precedents like Reshmi Constructions."
+    },
+    {
+      "position": "A no-dues certificate does not automatically bar further claims or arbitration if contemporaneous or prompt material shows it was executed under economic pressure or as a pre-condition for releasing admitted dues.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "A bald or belated plea of coercion without supporting contemporaneous material or evidence may be rejected as an afterthought."
+    },
+    {
+      "position": "A signed no-dues certificate or full and final discharge voucher operates as a complete bar to subsequent payment claims or arbitration unless proven to be executed under coercion, duress, or undue influence.",
+      "evidence_document_ids": [
+        "sc-012e230ed552c956"
+      ],
+      "weaknesses": "It ignores factual circumstances where economic duress, implicit coercion, or unequal bargaining power vitiates the voluntary nature of the discharge."
+    },
+    {
+      "position": "A no-dues certificate does not automatically preclude further claims if it was demanded under pressure as a precondition for releasing undisputed portions of payments, leaving the aggrieved party with no real choice.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "Requires clear evidentiary proof of coercion or protest contemporaneous with the execution of the discharge document."
+    },
+    {
+      "position": "A signed no-dues certificate or discharge voucher acts as a complete bar and ends any further payment claim or reference to arbitration unless the party opposing it can establish fraud, coercion, duress, or undue influence with substantive material at the threshold stage.",
+      "evidence_document_ids": [
+        "sc-abaf0e20b5b849c1"
+      ],
+      "weaknesses": "Relies on threshold prima facie evaluations where courts must refer disputes to arbitration when contentions are plainly arguable or when summary proceedings would be insufficient."
+    },
+    {
+      "position": "A no-dues certificate obtained under disputed circumstances or without actual full settlement does not bar arbitration because the validity and effect of the discharge remain matters in dispute for the tribunal or require genuine factual inquiry rather than summary dismissal.",
+      "evidence_document_ids": [
+        "sc-abaf0e20b5b849c1",
+        "sc-4c4284c9c3e39208"
+      ],
+      "weaknesses": "A bald plea of coercion or duress is insufficient without supporting material, and courts may cut off deadwood if claims are ex facie dead or fully satisfied."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The execution of a no-dues certificate or discharge voucher does not automatically bar arbitration when its validity is challenged on the ground of coercion, undue influence, or economic pressure.",
+      "label": "supported",
+      "issue": "Effect of no-dues certificate on arbitration and further claims",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 51000,
+          "end": 51500
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that none of the cases rely on a proposition that mere execution of a discharge voucher is a bar to arbitration when its validity is challenged by the claimant, which directly supports the claim that such execution does not automatically bar arbitration under those circumstances."
+      }
+    },
+    {
+      "text": "Necessitas non habet legem (necessity knows no law) recognizes that a weaker party may succumb to pressure from a stronger party in a superior bargaining position, such as when an employer withholds payments until a no-demand certificate is signed.",
+      "label": "uncertain",
+      "issue": "Voluntariness of no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47600,
+          "end": 48200
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "uncertain",
+        "reason": "The cited passage discusses ground realities regarding a contractor's investments and need to receive payments from an employer, but it does not mention the maxim 'Necessitas non habet legem', nor does it explicitly state that necessity knows no law or discuss the signing of a no-demand certificate in connection with that specific legal maxim."
+      },
+      "label_downgraded_from": "supported"
+    },
+    {
+      "text": "Aster Components claims that the no-dues certificate signed on 29 March 2026 was demanded as a condition before releasing remaining payments and denies that the invoice was fully settled.",
+      "label": "supported",
+      "issue": "Factual dispute regarding certificate execution",
+      "evidence": [
+        {
+          "document_id": "matter-a-petition:v1",
+          "source_version": "v1",
+          "start": 350,
+          "end": 580
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": false,
+        "problems": [
+          "unrecognised source_version 'v1' for matter-a-petition:v1"
+        ]
+      }
+    },
+    {
+      "text": "Horizon Assemblies asserts that the no-dues certificate dated 29 March 2026 was signed voluntarily and ended the payment dispute.",
+      "label": "supported",
+      "issue": "Respondent's position on no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "matter-a-response:v2",
+          "source_version": "v2",
+          "start": 380,
+          "end": 560
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": false,
+        "problems": [
+          "unrecognised source_version 'v2' for matter-a-response:v2"
+        ]
+      }
+    },
+    {
+      "text": "A contractor signing documents or final bills under financial distress and coercion from authorities to receive survival payments may do so without achieving true accord and satisfaction.",
+      "label": "supported",
+      "issue": "Effect of no-dues certificate signed under duress",
+      "evidence": [
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 3400,
+          "end": 5400
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that the contractor is signing the final bill and documents under duress, coercion, undue influence, and helplessness for the necessity of survival due to financial obligations to bankers and creditors, and explicitly concludes that 'There is no accord and satisfaction between the contracting parties.'"
+      }
+    },
+    {
+      "text": "Routine insistence by some authorities on no-due certificates or full and final settlement vouchers as a condition precedent for releasing admitted dues is unfair, irregular, and illegal.",
+      "label": "supported",
+      "issue": "Whether demanding a no-dues certificate as a precondition for releasing payments is legal",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57800,
+          "end": 59800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that the routine insistence by some government Departments, statutory Corporations, and government Companies for 'no due certificates' or 'full and final settlements vouchers' as a condition precedent for releasing admitted dues is unfair, irregular, and illegal."
+      }
+    },
+    {
+      "text": "If a discharge voucher is found to be obtained by fraud, undue influence, or coercion, a civil court or arbitrator will ignore it and examine the claim on its merits.",
+      "label": "supported",
+      "issue": "Effect of coercion or undue influence on a no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57800,
+          "end": 59800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that if a civil court finds that a discharge voucher had been obtained by fraud, undue influence, or coercion, it will ignore it and examine whether the plaintiff had made out the claim on merits, and that the position will be the same even when there is a provision for arbitration."
+      }
+    },
+    {
+      "text": "A party is not barred from claiming further amounts merely because of the acceptance of a final bill or issuance of a No Due Certificate if it establishes entitlement.",
+      "label": "supported",
+      "issue": "Bar on subsequent claims after signing a No Due Certificate",
+      "evidence": [
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 15300,
+          "end": 17300
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that a party is not barred from claiming further amounts after executing a full and final discharge voucher or issuing a 'No Due Certificate' if they are able to establish entitlement with adequate materials."
+      }
+    },
+    {
+      "text": "The issue of whether a discharge voucher, no-claims certificate, or settlement agreement was obtained by fraud, coercion, duress, or undue influence must be supported by material on record, as a bald plea is insufficient.",
+      "label": "supported",
+      "issue": "Validity and effect of no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "start": 28900,
+          "end": 30900
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states in paragraph 22 that 'A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.'"
+      }
+    },
+    {
+      "text": "Where a contractor executes a no-demand certificate under a threat or condition that otherwise payment will not be released, and contemporaneously or promptly protests, the question of whether it was given voluntarily requires examination.",
+      "label": "supported",
+      "issue": "Voluntariness of no-demand certificate under pressure",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "start": 45900,
+          "end": 47900
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage discusses the case of Reshmi Constructions where a no-demand certificate was executed because of a threat that payment would not otherwise be released, and notes that the contractor contemporaneously wrote a letter explaining the circumstances, showing that the assertion of coercion was not an afterthought and that such circumstances require examination."
+      }
+    },
+    {
+      "text": "A person may sometimes succumb to the pressure of another party in a stronger bargaining position, requiring each case to be considered on its own facts regarding whether a no-demand certificate was given under coercion.",
+      "label": "supported",
+      "issue": "Unequal bargaining power and coercion",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "start": 47600,
+          "end": 49600
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states in paragraph 28 that 'necessitas non habet legem is an age-old maxim which means necessity knows no law. A person may sometimes have to succumb to the pressure of the other party to the bargain who is in a stronger position,' and in paragraph 27 that 'Each case, therefore, is required to be considered on its own facts' regarding whether a No-Demand Certificate was given under coercion."
+      }
+    },
+    {
+      "text": "The respondent contends that under duress and implicit coercion, it accepted a lesser payment and signed a full and final discharge voucher.",
+      "label": "unsupported",
+      "issue": "Coercion and Duress in Discharge Vouchers",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "start": 6800,
+          "end": 7200
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "unsupported",
+        "reason": "The cited passage discusses dire financial conditions, failed promises from insurers, an inability to pay international suppliers, stopped shipments, and loss of reputation, but it does not mention accepting a lesser payment, signing a full and final discharge voucher, or the specific contention of duress and implicit coercion."
+      },
+      "label_downgraded_from": "supported"
+    },
+    {
+      "text": "The issue whether a discharge voucher, no-claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence must be determined at the threshold stage, requiring the party setting up the plea to establish it prima facie by placing material on record.",
+      "label": "supported",
+      "issue": "Effect of no-dues certificate on further claims",
+      "evidence": [
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "start": 29817,
+          "end": 30340
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that issues of fraud, coercion, duress, or undue influence must be determined at the stage of the Section 11 proceeding by the appointing authority, requiring a prima facie determination and that a bald plea is insufficient unless the party setting it up is able to show it prima facie."
+      }
+    },
+    {
+      "text": "The court should refer a matter to arbitration if the validity of the discharge or agreement cannot be determined on a prima facie basis, following the principle of when in doubt, do refer.",
+      "label": "unsupported",
+      "issue": "Threshold referral to arbitration",
+      "evidence": [
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "start": 51042,
+          "end": 51273
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "unsupported",
+        "reason": "The cited passage mentions the phrase 'when in doubt, do refer' and discusses Vidya Drolia and Duro Felguera, but it does not state or establish that the court should refer a matter to arbitration if the validity of the discharge or agreement cannot be determined on a prima facie basis."
+      },
+      "label_downgraded_from": "supported"
+    }
+  ],
+  "missing_evidence": [
+    "A readable copy of the signed no-dues certificate dated 29 March 2026",
+    "A readable copy of the signed no-dues certificate dated 29 March 2026.",
+    "A readable, signed copy of the no-dues certificate dated 29 March 2026",
+    "A readable, signed copy of the no-dues certificate dated 29 March 2026.",
+    "Bank statement entries from Aster Components to verify whether INR 480,000 was received on 30 March 2026 or if only INR 80,000 was received.",
+    "Bank statements and transaction records from Aster Components to verify whether INR 480,000 or any portion beyond INR 80,000 was received under TXN-CEDAR-17.",
+    "Bank statements and transaction records from Horizon Assemblies corresponding to TXN-CEDAR-17 or the INR 80,000 receipt",
+    "Bank statements and transaction records verifying whether INR 480,000 was actually paid on 30 March 2026 under TXN-CEDAR-17 or if only INR 80,000 was received.",
+    "Bank statements from Horizon Assemblies or Aster Components verifying whether payment TXN-CEDAR-17 for INR 480,000 was actually transferred and received.",
+    "Bank statements or transaction records confirming whether TXN-CEDAR-17 represents actual payment of INR 480,000",
+    "Contemporaneous correspondence demonstrating whether the no-dues certificate was demanded under threat of withholding payment",
+    "Contemporaneous written correspondence or protest letters contemporaneous with the signing of the certificate to establish whether coercion or economic pressure was raised at the time.",
+    "Contemporaneous written correspondence or protest letters sent by Aster Components around the time of signing the certificate to substantiate the claim of pressure or coercion.",
+    "Contemporaneous written protests or communications demonstrating duress or coercion at the time of signing the no-dues certificate",
+    "plain-only sources: ['matter-a-petition:v1', 'matter-a-response:v2', 'sc-d49d61fc4803b680', 'sc-efbf193a24e75f12']; metadata-only sources: ['sc-abaf0e20b5b849c1'] \u2014 cross-check before relying on either profile alone."
+  ],
+  "recommended_next_steps": [
+    "Assess whether contemporaneous evidence supports the allegation that the no-dues certificate was signed under economic pressure",
+    "Check for any contemporaneous letters or notices written around 29 March 2026 regarding the conditions of signing the certificate",
+    "Determine if Aster Components issued any contemporaneous letters or protests regarding economic pressure at the time the certificate was signed.",
+    "Evaluate whether Aster Components can place sufficient material on record to prima facie substantiate its allegation that the certificate was signed under pressure.",
+    "Locate and inspect the original signed copy of the no-dues certificate dated 29 March 2026",
+    "Locate and inspect the physical or digital copy of the signed no-dues certificate.",
+    "Locate and inspect the signed copy of the no-dues certificate dated 29 March 2026",
+    "Locate and inspect the signed copy of the no-dues certificate to examine its exact terms and execution context.",
+    "Locate and review the actual signed copy of the no-dues certificate to check its precise terms and execution context.",
+    "Locate the signed copy of the no-dues certificate to verify its exact terms and surrounding correspondence.",
+    "Obtain and inspect the bank statement entries and payment advice to verify if the full invoice amount was credited.",
+    "Obtain and inspect the bank statements and finance folder materials promised by Meera by 10 April 2026 to verify payment status.",
+    "Obtain and review the bank statement entries and payment advice from the client finance folder",
+    "Obtain and review the bank statement entries and payment advice from the client finance folder.",
+    "Obtain and review the bank statement entries and payment advice from the client representative.",
+    "Obtain and review the bank statement entries and payment advice from the finance folder by 10 April 2026",
+    "Verify whether any contemporaneous protest letter was issued by Aster Components at the time the certificate was executed."
+  ],
+  "evidence_calls": [
+    {
+      "query": "Whether the execution of a no-dues certificate voluntarily or under alleged pressure legally precludes further payment claims or arbitration",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-d49d61fc4803b680",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "Whether actual payment of INR 480,000 under invoice INV-2026-017 was completed by Horizon Assemblies",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-3b7650ffed923dad",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-d49d61fc4803b680",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "Whether the no-dues certificate dated 29 March 2026 was demanded as a precondition for the release of remaining payments",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-2844eb1ef658b157",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "Whether the no-dues certificate dated 29 March 2026 was signed voluntarily or under pressure, and its legal effect on further payment claims.",
+      "profile": "metadata",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-d49d61fc4803b680",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "Whether full payment of invoice INV-2026-017 for INR 480,000 was actually made by Horizon Assemblies, specifically regarding the disputed bank receipt entries.",
+      "profile": "metadata",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-7e4e483983b04ca5",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-26aa2adfaf277f30",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "Whether the existence of a signed no-dues certificate acts as a permanent bar to initiating arbitration or further legal proceedings.",
+      "profile": "metadata",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-4c4284c9c3e39208",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-f779aac6b4d00d4a",
+      "available": true,
+      "kind": "unit"
+    }
+  ],
+  "usage": {
+    "model_calls": 24,
+    "failed_model_calls": 4,
+    "tool_calls": 0,
+    "input_tokens": 25435,
+    "output_tokens": 5833,
+    "thinking_tokens": 0,
+    "cache_hits": 0,
+    "model": "gemini-3.5-flash-lite",
+    "elapsed_seconds": 71.233,
+    "cost": 0.004877,
+    "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+  },
+  "stopped_reason": "profile_disagreements=1"
+}

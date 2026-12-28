@@ -1,0 +1,1 @@
+PARTIAL: network outage (getaddrinfo failed) from turn S07 onward. W-C superseded by a later complete run; W-A and W-B here are complete.

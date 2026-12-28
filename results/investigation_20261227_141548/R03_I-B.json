@@ -1,0 +1,968 @@
+{
+  "strategy": "I-B iterative_issue_driven",
+  "question_id": "R03",
+  "issues": [
+    "Whether the payment date correction in Horizon Assemblies' response from 28 March 2026 to 30 March 2026 under payment reference TXN-CEDAR-17 is verified by bank statement entries [matter-a-response | v2 | 252:412, matter-a-response | v2 | 755:969, matter-a-meeting | v2 | 530:641]",
+    "Whether the no-dues certificate signed on 29 March 2026 was executed voluntarily or under pressure, and whether it prevents further payment claims or arbitration [matter-a-petition | v1 | 488:902, matter-a-response | v2 | 413:607, matter-a-meeting | v2 | 926:1107]",
+    "Whether dispatching a demand letter is authorized prior to checking the bank material and reviewing the letter [matter-a-meeting | v2 | 1598:1784]"
+  ],
+  "competing_interpretations": [
+    {
+      "position": "The respondent argues that the payment of INR 480,000 was completed in full on 30 March 2026 under payment reference TXN-CEDAR-17, and that the no-dues certificate dated 29 March 2026 was signed voluntarily, ending the payment dispute.",
+      "evidence_document_ids": [
+        "matter-a-response | v2"
+      ],
+      "weaknesses": "The response contains no bank statement and records no court finding resolving the conflicting accounts."
+    },
+    {
+      "position": "The petitioner asserts that it received only INR 80,000 out of INR 480,000, that INR 400,000 remains unpaid, and that the no-dues certificate was demanded under pressure before the release of remaining payment and is not voluntary.",
+      "evidence_document_ids": [
+        "matter-a-petition | v1"
+      ],
+      "weaknesses": "The petition does not state the date of the INR 80,000 receipt and contains no court finding confirming the allegations."
+    },
+    {
+      "position": "The respondent asserts that invoice INV-2026-017 for INR 480,000 was fully paid on 30 March 2026 under payment reference TXN-CEDAR-17, and that the no-dues certificate was signed voluntarily.",
+      "evidence_document_ids": [
+        "matter-a-response | v2"
+      ],
+      "weaknesses": "The response contains no bank statement or independent verification establishing that the payment actually occurred."
+    },
+    {
+      "position": "The petitioner asserts that only INR 80,000 was received, INR 400,000 remains unpaid, and the no-dues certificate was signed under pressure before the release of the remaining payment.",
+      "evidence_document_ids": [
+        "matter-a-petition"
+      ],
+      "weaknesses": "The petition does not state the date of the INR 80,000 receipt and relies on untested assertions."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Horizon Assemblies responded concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000.",
+      "label": "supported",
+      "issue": "Invoice and purchase order details",
+      "evidence": [
+        {
+          "document_id": "matter-a-response | v2",
+          "source_version": "v1",
+          "start": 121,
+          "end": 251
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": false,
+        "problems": [
+          "matter-a-response | v2 version 'v1' is not a court text or a client document permitted for this question"
+        ]
+      },
+      "support_check": "not_run_no_readable_citation",
+      "support_evidence": {
+        "sent": [],
+        "excluded": [
+          {
+            "document_id": "matter-a-response | v2",
+            "source_version": "v1",
+            "start": 121,
+            "end": 251,
+            "reason": "citation could not be read"
+          }
+        ]
+      },
+      "support_check_reason": "None of the claim's citations could be read, so there was nothing to check it against."
+    },
+    {
+      "text": "Horizon Assemblies stated in its revised response that INR 480,000 was paid on 30 March 2026 under payment reference TXN-CEDAR-17.",
+      "label": "supported",
+      "issue": "Payment date correction",
+      "evidence": [
+        {
+          "document_id": "matter-a-response | v2",
+          "source_version": "v1",
+          "start": 252,
+          "end": 412
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": false,
+        "problems": [
+          "matter-a-response | v2 version 'v1' is not a court text or a client document permitted for this question"
+        ]
+      },
+      "support_check": "not_run_no_readable_citation",
+      "support_evidence": {
+        "sent": [],
+        "excluded": [
+          {
+            "document_id": "matter-a-response | v2",
+            "source_version": "v1",
+            "start": 252,
+            "end": 412,
+            "reason": "citation could not be read"
+          }
+        ]
+      },
+      "support_check_reason": "None of the claim's citations could be read, so there was nothing to check it against."
+    },
+    {
+      "text": "The revised response corrects the payment date stated in version v1 from 28 March 2026 to 30 March 2026, but does not independently establish that payment occurred.",
+      "label": "supported",
+      "issue": "Verification of payment date",
+      "evidence": [
+        {
+          "document_id": "matter-a-response | v2",
+          "source_version": "v1",
+          "start": 755,
+          "end": 969
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": false,
+        "problems": [
+          "matter-a-response | v2 version 'v1' is not a court text or a client document permitted for this question"
+        ]
+      },
+      "support_check": "not_run_no_readable_citation",
+      "support_evidence": {
+        "sent": [],
+        "excluded": [
+          {
+            "document_id": "matter-a-response | v2",
+            "source_version": "v1",
+            "start": 755,
+            "end": 969,
+            "reason": "citation could not be read"
+          }
+        ]
+      },
+      "support_check_reason": "None of the claim's citations could be read, so there was nothing to check it against."
+    },
+    {
+      "text": "The client representative Meera stated she has not yet checked the bank statement entries herself.",
+      "label": "supported",
+      "issue": "Bank statement verification",
+      "evidence": [
+        {
+          "document_id": "matter-a-meeting | v2",
+          "source_version": "v1",
+          "start": 404,
+          "end": 528
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": false,
+        "problems": [
+          "matter-a-meeting | v2 version 'v1' is not a court text or a client document permitted for this question"
+        ]
+      },
+      "support_check": "not_run_no_readable_citation",
+      "support_evidence": {
+        "sent": [],
+        "excluded": [
+          {
+            "document_id": "matter-a-meeting | v2",
+            "source_version": "v1",
+            "start": 404,
+            "end": 528,
+            "reason": "citation could not be read"
+          }
+        ]
+      },
+      "support_check_reason": "None of the claim's citations could be read, so there was nothing to check it against."
+    },
+    {
+      "text": "Dispatch of a demand letter is not yet authorised and is held for review until bank material is checked.",
+      "label": "supported",
+      "issue": "Authorisation of demand letter",
+      "evidence": [
+        {
+          "document_id": "matter-a-meeting | v2",
+          "source_version": "v1",
+          "start": 1598,
+          "end": 1784
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": false,
+        "problems": [
+          "matter-a-meeting | v2 version 'v1' is not a court text or a client document permitted for this question"
+        ]
+      },
+      "support_check": "not_run_no_readable_citation",
+      "support_evidence": {
+        "sent": [],
+        "excluded": [
+          {
+            "document_id": "matter-a-meeting | v2",
+            "source_version": "v1",
+            "start": 1598,
+            "end": 1784,
+            "reason": "citation could not be read"
+          }
+        ]
+      },
+      "support_check_reason": "None of the claim's citations could be read, so there was nothing to check it against."
+    },
+    {
+      "text": "Horizon Assemblies corrected its response version to state that payment of INR 480,000 was made on 30 March 2026 under reference TXN-CEDAR-17, changing the date from 28 March 2026 stated in the initial version.",
+      "label": "supported",
+      "issue": "Payment date correction in respondent filings",
+      "evidence": [
+        {
+          "document_id": "matter-a-response | v1",
+          "source_version": "v1",
+          "start": 252,
+          "end": 412
+        },
+        {
+          "document_id": "matter-a-response | v2",
+          "source_version": "v2",
+          "start": 252,
+          "end": 412
+        },
+        {
+          "document_id": "matter-a-response | v2",
+          "source_version": "v2",
+          "start": 755,
+          "end": 969
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-response | v1",
+            "source_version": "v1",
+            "start": 252,
+            "end": 412,
+            "title": "HORIZON ASSEMBLIES - RESPONSE V1"
+          },
+          {
+            "document_id": "matter-a-response | v2",
+            "source_version": "v2",
+            "start": 252,
+            "end": 412,
+            "title": "HORIZON ASSEMBLIES - RESPONSE V2"
+          },
+          {
+            "document_id": "matter-a-response | v2",
+            "source_version": "v2",
+            "start": 755,
+            "end": 969,
+            "title": "HORIZON ASSEMBLIES - RESPONSE V2"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The passages in version v1, version v2, and the correction note in v2 directly support that Horizon Assemblies changed the reported payment date from 28 March 2026 to 30 March 2026 for the INR 480,000 payment under reference TXN-CEDAR-17.",
+        "assertions": [
+          {
+            "text": "Horizon Assemblies corrected its response version",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "This revised response corrects the payment date stated in R2 of version v1",
+            "quote_found": true
+          },
+          {
+            "text": "payment of INR 480,000 was made on 30 March 2026 under reference TXN-CEDAR-17",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It states that INR 480,000 was paid on 30 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.",
+            "quote_found": true
+          },
+          {
+            "text": "the initial version stated the payment date as 28 March 2026",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It states that INR 480,000 was paid on 28 March 2026.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "The client representative Meera stated during the meeting on 7 April 2026 that she would obtain bank statement entries and payment advice by 10 April 2026.",
+      "label": "supported",
+      "issue": "Bank material retrieval",
+      "evidence": [
+        {
+          "document_id": "matter-a-meeting | v2",
+          "source_version": "v2",
+          "start": 767,
+          "end": 924
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-meeting | v2",
+            "source_version": "v2",
+            "start": 767,
+            "end": 924,
+            "title": "Synthetic client preparation meeting"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "partially_supported",
+        "reason": "The passage supports that Meera stated she would get the bank statement entries and payment advice by 10 April, but does not mention the date of the meeting as 7 April 2026.",
+        "assertions": [
+          {
+            "text": "The client representative Meera stated during the meeting on 7 April 2026",
+            "support": "not_mentioned",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "",
+            "quote_found": false
+          },
+          {
+            "text": "she would obtain bank statement entries and payment advice",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "I'll get the bank statement entries and any payment advice to Nisha",
+            "quote_found": true
+          },
+          {
+            "text": "by 10 April 2026",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "by 10 April.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "partially_supported",
+      "label_after_check": "uncertain"
+    },
+    {
+      "text": "Nisha instructed the team to hold the demand letter for review until checking the bank material, noting that dispatch of the letter is not yet authorised.",
+      "label": "supported",
+      "issue": "Authorisation of demand letter dispatch",
+      "evidence": [
+        {
+          "document_id": "matter-a-meeting | v2",
+          "source_version": "v2",
+          "start": 1598,
+          "end": 1784
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-meeting | v2",
+            "source_version": "v2",
+            "start": 1598,
+            "end": 1784,
+            "title": "Synthetic client preparation meeting"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited passage directly supports both assertions regarding Nisha's instructions and her statement that dispatch has not been authorised.",
+        "assertions": [
+          {
+            "text": "Nisha instructed the team to hold the demand letter for review until checking the bank material",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "Nisha: Hold the letter for review until we've checked the bank material.",
+            "quote_found": true
+          },
+          {
+            "text": "Nisha noted that dispatch of the letter is not yet authorised",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "We haven't authorised dispatch.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "Horizon Assemblies revised its response version 2 to change the payment date from 28 March 2026 to 30 March 2026 under payment reference TXN-CEDAR-17.",
+      "label": "supported",
+      "issue": "Payment Date Correction",
+      "evidence": [
+        {
+          "document_id": "matter-a-response | v2",
+          "source_version": "v2",
+          "start": 252,
+          "end": 412
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-response | v2",
+            "source_version": "v2",
+            "start": 252,
+            "end": 412,
+            "title": "HORIZON ASSEMBLIES - RESPONSE V2"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "partially_supported",
+        "reason": "The passage confirms the payment date of 30 March 2026 and the reference TXN-CEDAR-17 as stated by the respondent, but it does not mention any revision from a previous date of 28 March 2026.",
+        "assertions": [
+          {
+            "text": "Horizon Assemblies revised its response version 2",
+            "support": "not_mentioned",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "",
+            "quote_found": false
+          },
+          {
+            "text": "to change the payment date from 28 March 2026 to 30 March 2026",
+            "support": "not_mentioned",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "",
+            "quote_found": false
+          },
+          {
+            "text": "INR 480,000 was paid on 30 March 2026",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": false,
+            "quote": "It states that INR 480,000 was paid on 30 March 2026.",
+            "quote_found": true
+          },
+          {
+            "text": "under payment reference TXN-CEDAR-17",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": false,
+            "quote": "It identi\ufb01es the payment reference as TXN-CEDAR-17.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "partially_supported",
+      "label_after_check": "uncertain"
+    },
+    {
+      "text": "Dispatching a demand letter is not yet authorized because Nisha instructed to hold the letter for review until the bank material has been checked.",
+      "label": "supported",
+      "issue": "Demand Letter Authorization",
+      "evidence": [
+        {
+          "document_id": "matter-a-meeting",
+          "source_version": "v2",
+          "start": 1598,
+          "end": 1784
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-meeting",
+            "source_version": "v2",
+            "start": 1598,
+            "end": 1784,
+            "title": "Synthetic client preparation meeting"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The passages directly support that Nisha instructed to hold the letter for review until the bank material is checked and that dispatch has not been authorized.",
+        "assertions": [
+          {
+            "text": "Dispatching a demand letter is not yet authorized.",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "We haven't authorised dispatch.",
+            "quote_found": true
+          },
+          {
+            "text": "Nisha instructed to hold the letter for review until the bank material has been checked.",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": true,
+            "quote": "Hold the letter for review until we've checked the bank material.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    }
+  ],
+  "missing_evidence": [
+    "Bank statement entries confirming whether payment TXN-CEDAR-17 of INR 480,000 was received on 30 March 2026 or 28 March 2026",
+    "A readable copy of the signed no-dues certificate",
+    "Payment advice records",
+    "Bank statement entries confirming whether payment reference TXN-CEDAR-17 corresponds to INR 480,000 received by Aster Components",
+    "A readable copy of the signed no-dues certificate to identify who holds it and verify its precise terms",
+    "Contemporaneous written communications or letters between Aster Components and Horizon Assemblies regarding the conditions under which the no-dues certificate was signed",
+    "Bank statement entries and payment advice from the client",
+    "A readable copy of the signed no-dues certificate"
+  ],
+  "recommended_next_steps": [
+    "Obtain bank statement entries and payment advice from the client finance folder by 10 April 2026",
+    "Prepare the short research note on the certificate issue by 11 April 2026",
+    "Review the draft demand letter only after checking the bank material",
+    "Obtain and review the bank statement entries and payment advice from the client representative by 10 April 2026",
+    "Locate and inspect a readable copy of the signed no-dues certificate",
+    "Prepare a short research note by 11 April 2026 analyzing judicial precedents on voluntary versus coerced execution of no-dues certificates and their impact on arbitration",
+    "Obtain bank statement entries and any payment advice by 10 April 2026 to verify payment reference TXN-CEDAR-17.",
+    "Prepare the short research note on the disputed certificate by 11 April 2026.",
+    "Locate and review a readable copy of the signed no-dues certificate."
+  ],
+  "evidence_calls": [
+    {
+      "query": "Whether the payment date correction in Horizon Assemblies' response from 28 March 2026 to 30 March 2026 under payment reference TXN-CEDAR-17 is verified by bank statement entries [matter-a-response | v2 | 252:412, matter-a-response | v2 | 755:969, matter-a-meeting | v2 | 530:641]",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-71a194b827fe7b96",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-122e8bffe47141a6",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-2b81e6d39b3451b3",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 13312,
+      "chunks_retrieved": 5,
+      "expanded": 5,
+      "duplicates_removed": 2,
+      "sent": [
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 49234,
+          "end": 50101
+        },
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 50103,
+          "end": 50460
+        },
+        {
+          "document_id": "sc-122e8bffe47141a6",
+          "source_version": "rag_plain",
+          "start": 49091,
+          "end": 50381
+        },
+        {
+          "document_id": "sc-122e8bffe47141a6",
+          "source_version": "rag_plain",
+          "start": 50383,
+          "end": 51989
+        },
+        {
+          "document_id": "sc-2b81e6d39b3451b3",
+          "source_version": "rag_plain",
+          "start": 34887,
+          "end": 36521
+        },
+        {
+          "document_id": "sc-2b81e6d39b3451b3",
+          "source_version": "rag_plain",
+          "start": 36523,
+          "end": 36939
+        },
+        {
+          "document_id": "sc-2b81e6d39b3451b3",
+          "source_version": "rag_plain",
+          "start": 36941,
+          "end": 37540
+        },
+        {
+          "document_id": "sc-2b81e6d39b3451b3",
+          "source_version": "rag_plain",
+          "start": 37542,
+          "end": 38683
+        },
+        {
+          "document_id": "sc-122e8bffe47141a6",
+          "source_version": "rag_plain",
+          "start": 46835,
+          "end": 47724
+        },
+        {
+          "document_id": "sc-122e8bffe47141a6",
+          "source_version": "rag_plain",
+          "start": 47726,
+          "end": 49089
+        },
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 46822,
+          "end": 47810
+        },
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 47812,
+          "end": 48101
+        },
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 48103,
+          "end": 49065
+        },
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 49067,
+          "end": 49075
+        },
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 49077,
+          "end": 49232
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    },
+    {
+      "query": "Whether the no-dues certificate signed on 29 March 2026 was executed voluntarily or under pressure, and whether it prevents further payment claims or arbitration [matter-a-petition | v1 | 488:902, matter-a-response | v2 | 413:607, matter-a-meeting | v2 | 926:1107]",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-d49d61fc4803b680",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 14313,
+      "chunks_retrieved": 5,
+      "expanded": 5,
+      "duplicates_removed": 2,
+      "sent": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47155,
+          "end": 47699
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47701,
+          "end": 48526
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 48528,
+          "end": 48743
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 48745,
+          "end": 49129
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 49131,
+          "end": 49837
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 45550,
+          "end": 46318
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 46320,
+          "end": 47153
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57264,
+          "end": 58867
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 58869,
+          "end": 60750
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 20393,
+          "end": 20857
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 20859,
+          "end": 21060
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 21062,
+          "end": 21346
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 21348,
+          "end": 23396
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13569,
+          "end": 13802
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13804,
+          "end": 14814
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 14816,
+          "end": 16332
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    },
+    {
+      "query": "Whether dispatching a demand letter is authorized prior to checking the bank material and reviewing the letter [matter-a-meeting | v2 | 1598:1784]",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-2844eb1ef658b157",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-71a194b827fe7b96",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-45e5c37cca63743f",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 15535,
+      "chunks_retrieved": 5,
+      "expanded": 5,
+      "duplicates_removed": 0,
+      "sent": [
+        {
+          "document_id": "sc-2844eb1ef658b157",
+          "source_version": "rag_plain",
+          "start": 6406,
+          "end": 7094
+        },
+        {
+          "document_id": "sc-2844eb1ef658b157",
+          "source_version": "rag_plain",
+          "start": 7096,
+          "end": 7321
+        },
+        {
+          "document_id": "sc-2844eb1ef658b157",
+          "source_version": "rag_plain",
+          "start": 7323,
+          "end": 7638
+        },
+        {
+          "document_id": "sc-2844eb1ef658b157",
+          "source_version": "rag_plain",
+          "start": 7640,
+          "end": 7746
+        },
+        {
+          "document_id": "sc-2844eb1ef658b157",
+          "source_version": "rag_plain",
+          "start": 7748,
+          "end": 8759
+        },
+        {
+          "document_id": "sc-2844eb1ef658b157",
+          "source_version": "rag_plain",
+          "start": 8761,
+          "end": 8823
+        },
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 49234,
+          "end": 50101
+        },
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 50103,
+          "end": 50460
+        },
+        {
+          "document_id": "sc-45e5c37cca63743f",
+          "source_version": "rag_plain",
+          "start": 75548,
+          "end": 77203
+        },
+        {
+          "document_id": "sc-45e5c37cca63743f",
+          "source_version": "rag_plain",
+          "start": 77205,
+          "end": 79488
+        },
+        {
+          "document_id": "sc-6d3bed30d71b7af9",
+          "source_version": "rag_plain",
+          "start": 60722,
+          "end": 62523
+        },
+        {
+          "document_id": "sc-6d3bed30d71b7af9",
+          "source_version": "rag_plain",
+          "start": 62525,
+          "end": 64050
+        },
+        {
+          "document_id": "sc-2844eb1ef658b157",
+          "source_version": "rag_plain",
+          "start": 2416,
+          "end": 4243
+        },
+        {
+          "document_id": "sc-2844eb1ef658b157",
+          "source_version": "rag_plain",
+          "start": 4245,
+          "end": 4860
+        },
+        {
+          "document_id": "sc-2844eb1ef658b157",
+          "source_version": "rag_plain",
+          "start": 4862,
+          "end": 6330
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    }
+  ],
+  "usage": {
+    "model_calls": 10,
+    "failed_model_calls": 1,
+    "tool_calls": 0,
+    "input_tokens": 23536,
+    "output_tokens": 4090,
+    "thinking_tokens": 0,
+    "cache_hits": 0,
+    "model": "gemini-3.5-flash-lite",
+    "elapsed_seconds": 23.891,
+    "cost": 0.00399,
+    "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+  },
+  "stopped_reason": "completed",
+  "verification": {
+    "max_support_checks_per_pass": 6,
+    "max_support_evidence_chars": 12000,
+    "support_check_counts": {
+      "not_run_no_readable_citation": 5,
+      "checked": 5
+    },
+    "support_verdict_counts": {
+      "supported": 3,
+      "partially_supported": 2
+    }
+  },
+  "wall_seconds": 41.1
+}

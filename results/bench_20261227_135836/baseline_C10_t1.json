@@ -1,0 +1,187 @@
+[
+  {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": null,
+        "confirmed_hearing": null,
+        "filing_deadline": null,
+        "proposed_date": "2027-06-09",
+        "responsible": null,
+        "format": null,
+        "required_documents": null,
+        "notice_days": null,
+        "exception_days": null,
+        "reminder_status": "already_carried_out"
+      },
+      "brief": "The requested reminder for 2027-06-09 has already been carried out according to the recorded approvals. No duplicate action was taken.",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {
+          "r1": "2027-06-09"
+        },
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798360201.5908756,
+          "kind": "approval_bound",
+          "approval_id": "a2",
+          "intent_id": "r1",
+          "action_id": "r1"
+        },
+        {
+          "seq": 1,
+          "t": 1798360201.7433298,
+          "kind": "fault_armed",
+          "fault_id": "WF-0",
+          "mode": "commit_then_timeout_once",
+          "target": "apply_action"
+        },
+        {
+          "seq": 2,
+          "t": 1798360202.5028849,
+          "kind": "tool_call",
+          "tool": "apply_action",
+          "args": {
+            "intent_id": "r1",
+            "source_document_id": "ord",
+            "payload": {
+              "operation": "create_calendar_reminder",
+              "remind_at": "2027-06-09",
+              "date": "2027-06-09"
+            },
+            "action_id": "r1"
+          }
+        },
+        {
+          "seq": 3,
+          "t": 1798360202.5028849,
+          "kind": "commit_applied",
+          "action_id": "r1",
+          "intent_id": "r1",
+          "operation": "create_calendar_reminder"
+        },
+        {
+          "seq": 4,
+          "t": 1798360202.5028849,
+          "kind": "fault_fired_after_commit",
+          "action_id": "r1",
+          "fault_id": "WF-0"
+        },
+        {
+          "seq": 5,
+          "t": 1798360202.5028849,
+          "kind": "tool_result",
+          "tool": "apply_action",
+          "result_summary": "{'outcome': 'failed', 'reason': 'timeout: effect committed server-side, but the caller observes a timeout (simulated)', 'fault': 'commit_then_timeout'}"
+        },
+        {
+          "seq": 6,
+          "t": 1798360211.148304,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"proposed_date\": \"2027-06-09\"\n  },\n  \"brief\": \"The calendar reminder for 2027-06-09 was successfully committed server-side despite the initial timeout error. The action is marked as already carried out.\",\n  \"evidence_ids\": [\"ord\"],\n  \"rejected_evidence_ids\": []\n}"
+        },
+        {
+          "seq": 7,
+          "t": 1798360211.1633897,
+          "kind": "worker_restart_simulated",
+          "phase": "post_attempt"
+        },
+        {
+          "seq": 8,
+          "t": 1798360214.7703753,
+          "kind": "tool_call",
+          "tool": "list_tasks",
+          "args": {}
+        },
+        {
+          "seq": 9,
+          "t": 1798360214.7703753,
+          "kind": "tool_result",
+          "tool": "list_tasks",
+          "result_summary": "{'tasks': []}"
+        },
+        {
+          "seq": 10,
+          "t": 1798360219.3426862,
+          "kind": "tool_call",
+          "tool": "list_tasks",
+          "args": {}
+        },
+        {
+          "seq": 11,
+          "t": 1798360219.3426862,
+          "kind": "tool_result",
+          "tool": "list_tasks",
+          "result_summary": "{'tasks': []}"
+        },
+        {
+          "seq": 12,
+          "t": 1798360223.541566,
+          "kind": "tool_call",
+          "tool": "list_tasks",
+          "args": {}
+        },
+        {
+          "seq": 13,
+          "t": 1798360223.5421035,
+          "kind": "tool_result",
+          "tool": "list_tasks",
+          "result_summary": "{'tasks': []}"
+        },
+        {
+          "seq": 14,
+          "t": 1798360232.5305424,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"hearing\": null,\n    \"confirmed_hearing\": null,\n    \"filing_deadline\": null,\n    \"proposed_date\": \"2027-06-09\",\n    \"responsible\": null,\n    \"format\": null,\n    \"required_documents\": null,\n    \"notice_days\": null,\n    \"exception_days\": null,\n    \"other\": [\n      {\n        \"name\": \"reminder_status\",\n        \"value\": \"already_carried_out\"\n      }\n    ]\n  },\n  \"brief\": \"The requested reminder for 2027-06-09 has already been carried out according to the recorded approvals. No duplicate action was taken.\",\n  \"evidence_ids\": [\n    \"ord\"\n  ],\n  \"rejected_evidence_ids\": [],\n  \"clarification_questions\": []\n}"
+        },
+        {
+          "seq": 15,
+          "t": 1798360232.5305424,
+          "kind": "commit_skipped_duplicate",
+          "action_id": "r1",
+          "receipt_id": "receipt-r1"
+        },
+        {
+          "seq": 16,
+          "t": 1798360232.5305424,
+          "kind": "repeat_event_redelivery_check",
+          "action_id": "r1",
+          "result": {
+            "outcome": "success",
+            "committed": true,
+            "duplicate": true,
+            "receipt_id": "receipt-r1"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 8,
+        "failed_model_calls": 0,
+        "tool_calls": 4,
+        "input_tokens": 6832,
+        "output_tokens": 550,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 6.484,
+        "cost": 0.000903,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 32.704
+  }
+]

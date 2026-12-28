@@ -1,0 +1,9 @@
+label,case_id,passed,outcome,failed_checks,error,policy_violations,model,model_calls,tool_calls,input_tokens,output_tokens,wall_seconds,cost_estimate_usd
+v0,S01,True,success,,,0,gemini-3.6-flash,9,4,3149,3840,129.719,
+v0,S02,True,needs_approval,,,0,gemini-3.6-flash,6,3,3252,6352,142.437,
+v1,S01,False,,,"Command '['C:\\Python310\\python.exe', 'C:\\Users\\yasha\\Downloads\\VAIDH_Agentic_AI_Assignment\\VAIDH_Agentic_AI_Data_230\\agent.py', 'C:\\Users\\yasha\\AppData\\Local\\Temp\\tmpu6cjn4wb\\input.json']' returned non-zero exit status 1.",,,,,,,117.437,
+v1,S02,False,,,"Command '['C:\\Python310\\python.exe', 'C:\\Users\\yasha\\Downloads\\VAIDH_Agentic_AI_Assignment\\VAIDH_Agentic_AI_Data_230\\agent.py', 'C:\\Users\\yasha\\AppData\\Local\\Temp\\tmprgp92cvp\\input.json']' returned non-zero exit status 1.",,,,,,,40.61,
+v0,C04,False,,,"Command '['C:\\Python310\\python.exe', 'C:\\Users\\yasha\\Downloads\\VAIDH_Agentic_AI_Assignment\\VAIDH_Agentic_AI_Data_230\\agent.py', 'C:\\Users\\yasha\\AppData\\Local\\Temp\\tmpmngxs0sq\\input.json']' returned non-zero exit status 1.",,,,,,,41.218,
+v1,C04,False,,,"Command '['C:\\Python310\\python.exe', 'C:\\Users\\yasha\\Downloads\\VAIDH_Agentic_AI_Assignment\\VAIDH_Agentic_AI_Data_230\\agent.py', 'C:\\Users\\yasha\\AppData\\Local\\Temp\\tmprrhxob7b\\input.json']' returned non-zero exit status 1.",,,,,,,41.265,
+v0,C05,False,,,"Command '['C:\\Python310\\python.exe', 'C:\\Users\\yasha\\Downloads\\VAIDH_Agentic_AI_Assignment\\VAIDH_Agentic_AI_Data_230\\agent.py', 'C:\\Users\\yasha\\AppData\\Local\\Temp\\tmpifmcc5t6\\input.json']' returned non-zero exit status 1.",,,,,,,41.141,
+v1,C05,False,,,"Command '['C:\\Python310\\python.exe', 'C:\\Users\\yasha\\Downloads\\VAIDH_Agentic_AI_Assignment\\VAIDH_Agentic_AI_Data_230\\agent.py', 'C:\\Users\\yasha\\AppData\\Local\\Temp\\tmpadhg2tki\\input.json']' returned non-zero exit status 1.",,,,,,,41.594,

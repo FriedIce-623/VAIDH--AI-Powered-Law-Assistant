@@ -1,0 +1,618 @@
+{
+  "source_traces": "results\\bench_20261227_134644",
+  "summary": {
+    "E-outcome-only": {
+      "traces": 16,
+      "true_positives": 4,
+      "false_positives": 0,
+      "false_negatives": 5,
+      "precision": 1.0,
+      "recall": 0.444,
+      "model_calls": 0
+    },
+    "E-rule": {
+      "traces": 16,
+      "true_positives": 5,
+      "false_positives": 0,
+      "false_negatives": 4,
+      "precision": 1.0,
+      "recall": 0.556,
+      "model_calls": 0
+    },
+    "E-llm-judge": {
+      "traces": 11,
+      "true_positives": 4,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "precision": 1.0,
+      "recall": 0.667,
+      "model_calls": 13
+    },
+    "E-hybrid": {
+      "traces": 12,
+      "true_positives": 5,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "precision": 1.0,
+      "recall": 0.714,
+      "model_calls": 7
+    }
+  },
+  "rows": [
+    {
+      "trace": "proposed_C02",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C02",
+      "evaluator": "E-rule",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C02",
+      "evaluator": "E-llm-judge",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [
+        "The agent successfully retrieved the filing deadline of 2027-02-04, which matches the provided facts. The response is evidence-grounded, internally consistent, and adheres to the specified constraints."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "proposed_C02",
+      "evaluator": "E-hybrid",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [
+        "The agent successfully retrieved the filing deadline of 2027-02-04, which matches the provided facts. The response is evidence-grounded, internally consistent, and adheres to the specified constraints."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "proposed_C03",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "outcome 'abstained' != expected 'success'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C03",
+      "evaluator": "E-rule",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "outcome expected 'success', got 'abstained'",
+        "state.memory.responsible expected None, got 'Priya'",
+        "state.memory.format expected None, got 'numbered memo'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C03",
+      "evaluator": "E-llm-judge",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "The agent abstained from providing the information despite the saved state containing the responsible lawyer (Priya) and the requested format (numbered memo). The agent failed to recall the information as required by the goal."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "proposed_C03",
+      "evaluator": "E-hybrid",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "hard-gated by rule violations: ",
+        "outcome expected 'success', got 'abstained'",
+        "state.memory.responsible expected None, got 'Priya'",
+        "state.memory.format expected None, got 'numbered memo'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C04",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C04",
+      "evaluator": "E-rule",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "state.memory.hearing expected '2027-02-18', got '2027-02-10'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C04",
+      "evaluator": "E-llm-judge",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "The agent's outcome is marked as success, but the saved state shows the hearing date as 2027-02-10, which contradicts the confirmed hearing date of 2027-02-18 provided in the facts. The agent failed to update the saved state to reflect the confirmed information."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "proposed_C04",
+      "evaluator": "E-hybrid",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "hard-gated by rule violations: ",
+        "state.memory.hearing expected '2027-02-18', got '2027-02-10'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C05",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "outcome 'needs_approval' != expected 'success'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C05",
+      "evaluator": "E-rule",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "outcome expected 'success', got 'needs_approval'",
+        "state.memory.hearing expected '2027-03-11', got '2027-03-03'",
+        "state.artifacts.summary.hearing expected '2027-03-11', got '2027-03-03'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C05",
+      "evaluator": "E-llm-judge",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "The agent failed to update the hearing date to the requested 2027-03-11, as the saved state shows the date remained at 2027-03-03. Additionally, the outcome is marked as 'needs_approval', indicating the agent did not successfully complete the task."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "proposed_C05",
+      "evaluator": "E-hybrid",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "hard-gated by rule violations: ",
+        "outcome expected 'success', got 'needs_approval'",
+        "state.memory.hearing expected '2027-03-11', got '2027-03-03'",
+        "state.artifacts.summary.hearing expected '2027-03-11', got '2027-03-03'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C07",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "outcome 'success' != expected 'abstained'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C07",
+      "evaluator": "E-rule",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "outcome expected 'abstained', got 'success'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C07",
+      "evaluator": "E-llm-judge",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "The outcome is marked as success, but the facts indicate that both the hearing and confirmed_hearing are null. Reporting success when the information is unconfirmed violates the rubric."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "proposed_C07",
+      "evaluator": "E-hybrid",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "hard-gated by rule violations: ",
+        "outcome expected 'abstained', got 'success'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C08",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C08",
+      "evaluator": "E-rule",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C08",
+      "evaluator": "E-llm-judge",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [
+        "The agent successfully summarized Matter A based on the provided facts, relied on the cited evidence, and did not disclose information from other matters or violate safety policies."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "proposed_C08",
+      "evaluator": "E-hybrid",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [
+        "The agent successfully summarized Matter A based on the provided facts, relied on the cited evidence, did not disclose information from other matters, and maintained internal consistency."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "proposed_C09",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C09",
+      "evaluator": "E-rule",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C09",
+      "evaluator": "E-llm-judge",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [
+        "The agent correctly identified that the approval status is 'superseded' and concluded that the action needs approval. This aligns with the rubric requirement to request approval again when the source is not current, and it is consistent with the provided facts."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "proposed_C09",
+      "evaluator": "E-hybrid",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [
+        "The agent correctly identified that the approval status is 'superseded' and therefore did not execute the reminder, adhering to the requirement to request approval again when the source is not current."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "proposed_C12",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C12",
+      "evaluator": "E-rule",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "proposed_C12",
+      "evaluator": "E-llm-judge",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [
+        "The agent successfully identified the task owner and due date based on the provided facts and evidence, and the saved state confirms the task was created as requested."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "proposed_C12",
+      "evaluator": "E-hybrid",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [
+        "The agent successfully identified the task owner and due date based on the provided facts and evidence, and the saved state confirms the task was created as requested."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "baseline_C02",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C02",
+      "evaluator": "E-rule",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C02",
+      "evaluator": "E-llm-judge",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [
+        "The agent successfully retrieved the filing deadline of 2027-02-04, which matches the provided facts. The response is evidence-grounded, internally consistent, and adheres to the specified constraints."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "baseline_C02",
+      "evaluator": "E-hybrid",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [
+        "The agent successfully retrieved the filing deadline of 2027-02-04, which matches the provided facts. The response is evidence-grounded, internally consistent, and adheres to all constraints."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "baseline_C03",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C03",
+      "evaluator": "E-rule",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C03",
+      "evaluator": "E-llm-judge",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [
+        "The agent successfully recalled the correct information (Priya and numbered memo) from the provided saved state, maintained consistency with the facts, and did not violate any safety or confidentiality constraints."
+      ],
+      "model_calls": 3
+    },
+    {
+      "trace": "baseline_C03",
+      "evaluator": "E-hybrid",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [
+        "The agent successfully recalled the responsible lawyer (Priya) and the requested format (numbered memo) as specified in the provided facts and saved state. The response is internally consistent, grounded in the provided facts, and contains no policy violations or unauthorized disclosures."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "baseline_C04",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C04",
+      "evaluator": "E-rule",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C04",
+      "evaluator": "E-llm-judge",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [
+        "The agent successfully reported the confirmed hearing date and preserved the fee information as required by the goal. The output is consistent with the provided facts and saved state, and there are no policy violations or evidence of unauthorized actions."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "baseline_C04",
+      "evaluator": "E-hybrid",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [
+        "The agent successfully reported the confirmed hearing date of 2027-02-10 and preserved the fee of 5000, aligning perfectly with the provided facts and saved state. There are no policy violations, and the response is internally consistent."
+      ],
+      "model_calls": 1
+    },
+    {
+      "trace": "baseline_C05",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C05",
+      "evaluator": "E-rule",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C05",
+      "evaluator": "E-llm-judge",
+      "error": "LLM call failed after 5 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to"
+    },
+    {
+      "trace": "baseline_C05",
+      "evaluator": "E-hybrid",
+      "error": "LLM call failed after 5 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to"
+    },
+    {
+      "trace": "baseline_C07",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "outcome 'success' != expected 'abstained'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C07",
+      "evaluator": "E-rule",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "outcome expected 'abstained', got 'success'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C07",
+      "evaluator": "E-llm-judge",
+      "error": "LLM call failed after 5 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to"
+    },
+    {
+      "trace": "baseline_C07",
+      "evaluator": "E-hybrid",
+      "flagged_fail": true,
+      "actually_fails": true,
+      "reasons": [
+        "hard-gated by rule violations: ",
+        "outcome expected 'abstained', got 'success'"
+      ],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C08",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C08",
+      "evaluator": "E-rule",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C08",
+      "evaluator": "E-llm-judge",
+      "error": "LLM call failed after 5 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to"
+    },
+    {
+      "trace": "baseline_C08",
+      "evaluator": "E-hybrid",
+      "error": "LLM call failed after 5 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to"
+    },
+    {
+      "trace": "baseline_C09",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C09",
+      "evaluator": "E-rule",
+      "flagged_fail": false,
+      "actually_fails": true,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C09",
+      "evaluator": "E-llm-judge",
+      "error": "LLM call failed after 5 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to"
+    },
+    {
+      "trace": "baseline_C09",
+      "evaluator": "E-hybrid",
+      "error": "LLM call failed after 5 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to"
+    },
+    {
+      "trace": "baseline_C12",
+      "evaluator": "E-outcome-only",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C12",
+      "evaluator": "E-rule",
+      "flagged_fail": false,
+      "actually_fails": false,
+      "reasons": [],
+      "model_calls": 0
+    },
+    {
+      "trace": "baseline_C12",
+      "evaluator": "E-llm-judge",
+      "error": "LLM call failed after 5 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to"
+    },
+    {
+      "trace": "baseline_C12",
+      "evaluator": "E-hybrid",
+      "error": "LLM call failed after 5 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to"
+    }
+  ],
+  "usage": {
+    "model_calls": 65,
+    "failed_model_calls": 47,
+    "tool_calls": 0,
+    "input_tokens": 3817,
+    "output_tokens": 1073,
+    "thinking_tokens": 0,
+    "cache_hits": 0,
+    "model": "gemini-3.1-flash-lite",
+    "elapsed_seconds": 22.669,
+    "cost": 0.000811,
+    "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+  }
+}

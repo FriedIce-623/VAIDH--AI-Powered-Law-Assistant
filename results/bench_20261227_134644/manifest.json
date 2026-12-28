@@ -1,0 +1,52 @@
+{
+  "started": "2026-12-27 13:46:44 +0530",
+  "cases": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "repeat": 1,
+  "command": [
+    "run_benchmark.py"
+  ],
+  "timeout_seconds": 180,
+  "sha256": {
+    "core/config.py": "21e44d03c1d200614a4447f5d781e95d507da86ce3b62128a0c657e0d4c20ff4",
+    "core/evaluators.py": "7343c0bd34e97bdd79e9d78babca7bec795acc5a3048fb04e5431918605be5ac",
+    "core/fake_llm.py": "54b3496e746257b994b28b3ae38f58894f03940ab332978528479af2e1ad3219",
+    "core/impact_graph.py": "ee3cd6dbe33e1d42143651f0777d25115b95a39517f164748ce6845279230525",
+    "core/investigate.py": "c6a69620bf8e349aee7b5257ad8156f058f1c6de0b24c2f63caca2ea32df829f",
+    "core/llm_gateway.py": "de8f8dc48f40639abc3703d684bd6935e2b194039898eab2c4561d4aaa6df2ef",
+    "core/memory.py": "0aa1ffdbd0accdf366d48758349a8a05bdb8a99a112088acc97048c167a2bc20",
+    "core/optimizer.py": "4da72bc6bddd0d5536959b87bca5f744a010a53e99c6c0977b462a7b99c3d756",
+    "core/orchestrator.py": "0d2140a51eb1eb9d7ff467bc5b7dfe961f52dfad0ad37cb440d39b60965b403b",
+    "core/permissions.py": "11feb6b3e51393709be8ac0ddb5342e2be75395e30fee6e844e7f54a969c8e0c",
+    "core/results_logging.py": "14dc0e0cbf3c8ad05bed26a0048b36455725f0c2a540b207b82dcb06baf5f1d4",
+    "core/retrieval.py": "f99847dea58bc31620d17e4c22b0777f3123c3a4fc3694e4fc2e872c9e8ec0a8",
+    "core/smoke_test.py": "5839c94e12975ebd66ed9774c30e906e9935008b8de53aeade1d427cb0384199",
+    "core/state_store.py": "f4dcea61f392b3ec5b8ab3ca520836126ab2cdc72a98072c51c633c3e28e073d",
+    "core/tools.py": "78908128d4e32edb1a538866b188ce7380820e2c239b10f1f2ed68997d37ab2f",
+    "core/units.py": "1ed3de7b81a0dfc2702e890922f5127d39cfd61988e76dc15bdadd8ed4bb885a",
+    "core/workflow.py": "d32a7c12140d6dd0dcba60cb7e8c59c141b955030bdf4ed8897edde95a2b76a7",
+    "core/__init__.py": "1451c19e8455f9dd98f580b8a97a37da7a76c17187ac05cc34995d5bcf276bb0",
+    "adapters/common_adapter.py": "6a9a685c6140edbcde2d47239b14137202a1aa29eabfaa220d880bc805e25610",
+    "adapters/research_runner.py": "2bed531a8d7f39a6faa3420b64ff2634d3e5a6e52b4c686b4cfbf13435a3d471",
+    "adapters/run_task5_experiments.py": "42e12936a00722733efea0d5527c0a052d94efed21f82bb0c2d711ddb66bd495",
+    "adapters/story_runner.py": "647f158069caada9f3fa22786854380c08f437d0d5f486a415295c2258080b7f",
+    "adapters/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "agent.py": "d2bc71a6059e4e54a5ccda8330c23f832df42dccd8f132c88e04df6725337a39",
+    "baseline.py": "f8d1c9c4994a309988f03d63acb7bb7c265f484aadad688cae212875edb695be",
+    "common/check.py": "952d52f0f65468940e88511dff948d70a858f6660d894b0301a652e7d2df0f96",
+    "common/cases.json": "2ba56e25dcee5000271e7ab26adbb94e6259658468638409c7f033e2ecb5e6a3",
+    "common/expected.json": "21b8143f10768e0881793cde2cc1c85cd848451acbb08ee74e3f657d143d14d5"
+  }
+}

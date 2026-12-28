@@ -1,0 +1,816 @@
+{
+  "strategy": "I-B iterative_issue_driven",
+  "question_id": "R02",
+  "issues": [
+    "Whether financial difficulty necessarily invalidates a full-and-final settlement or no-dues certificate",
+    "Whether the no-dues certificate dated 29 March 2026 was signed voluntarily or under pressure",
+    "Whether the invoice amount of INR 480,000 under purchase order PO-2026-17 was fully paid by Horizon Assemblies"
+  ],
+  "competing_interpretations": [
+    {
+      "position": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement.",
+      "evidence_document_ids": [
+        "matter-a-petition",
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "The retrieved case law dictates that each case must be considered on its own facts rather than applying a per se invalidation rule, establishing that financial pressure or bargaining imbalance is a factor to prove coercion or undue influence rather than an automatic voiding mechanism."
+    },
+    {
+      "position": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "The judgments establish that financial pressure and the need to discharge bank liabilities are relevant factors showing an unequal bargaining position, but the Supreme Court explicitly held that each case is required to be considered on its own facts and such a case must be made out and proved before the forum."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Aster Components claims INR 400,000 remains unpaid under purchase order PO-2026-17 out of an invoice total of INR 480,000.",
+      "label": "supported",
+      "issue": "Outstanding payment dispute",
+      "evidence": [
+        {
+          "document_id": "matter-a-petition",
+          "source_version": "v1",
+          "start": 116,
+          "end": 330
+        },
+        {
+          "document_id": "matter-a-petition",
+          "source_version": "v1",
+          "start": 331,
+          "end": 487
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-petition",
+            "source_version": "v1",
+            "start": 116,
+            "end": 330,
+            "title": "ASTER COMPONENTS - PETITION"
+          },
+          {
+            "document_id": "matter-a-petition",
+            "source_version": "v1",
+            "start": 331,
+            "end": 487,
+            "title": "ASTER COMPONENTS - PETITION"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The passages support that Aster Components claims payment under purchase order PO-2026-17 and that INR 400,000 remains unpaid, while the invoice total of INR 480,000 is directly stated in the document.",
+        "assertions": [
+          {
+            "text": "Aster Components claims INR 400,000 remains unpaid under purchase order PO-2026-17",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "P1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17.",
+            "quote_found": true
+          },
+          {
+            "text": "Out of an invoice total of INR 480,000",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "Invoice INV-2026-017 is for INR 480,000.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "Horizon Assemblies asserts that payment was completed in full for INR 480,000 on 30 March 2026 under payment reference TXN-CEDAR-17.",
+      "label": "supported",
+      "issue": "Full and final payment defense",
+      "evidence": [
+        {
+          "document_id": "matter-a-response",
+          "source_version": "v2",
+          "start": 252,
+          "end": 412
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-response",
+            "source_version": "v2",
+            "start": 252,
+            "end": 412,
+            "title": "HORIZON ASSEMBLIES - RESPONSE V2"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited passage from the Horizon Assemblies response document directly supports each component of the claim as a statement made by the respondent, matching the payment completion, amount, date, and reference number.",
+        "assertions": [
+          {
+            "text": "Payment was completed in full",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "The respondent says payment was completed in full.",
+            "quote_found": true
+          },
+          {
+            "text": "The payment amount was INR 480,000",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It states that INR 480,000 was paid on 30 March 2026.",
+            "quote_found": true
+          },
+          {
+            "text": "The payment was made on 30 March 2026",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It states that INR 480,000 was paid on 30 March 2026.",
+            "quote_found": true
+          },
+          {
+            "text": "The payment reference was TXN-CEDAR-17",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It identi\ufb01es the payment reference as TXN-CEDAR-17.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "The Supreme Court noted that economic pressure or the reality that a contractor with huge investments cannot afford not to take amounts under bills does not automatically invalidate a discharge voucher, and each case is required to be considered on its own facts.",
+      "label": "supported",
+      "issue": "Validity of no-dues certificates under financial pressure",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47701,
+          "end": 48526
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "start": 47701,
+            "end": 48526,
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "partially_supported",
+        "reason": "The cited passage discusses the ground reality of a contractor making huge investments and being unable to afford not to take amounts under bills, and concludes that each case is required to be considered on its own facts, but it does not mention 'discharge voucher' or that these circumstances do not automatically invalidate one.",
+        "assertions": [
+          {
+            "text": "The Supreme Court noted that economic pressure or the reality that a contractor with huge investments cannot afford not to take amounts under bills does not automatically invalidate a discharge voucher",
+            "support": "not_mentioned",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "",
+            "quote_found": false
+          },
+          {
+            "text": "each case is required to be considered on its own facts",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "Each case, therefore, is required to be considered on its own facts.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "partially_supported",
+      "label_after_check": "uncertain"
+    },
+    {
+      "text": "Financial necessity or pressure from a stronger party due to investments and bank liabilities is a recognized factor that may compel a party to sign a no-demand certificate, but each case must be considered on its own facts.",
+      "label": "supported",
+      "issue": "Whether financial difficulty necessarily invalidates a no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47701,
+          "end": 48526
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "start": 47701,
+            "end": 48526,
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The passages from National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt. Ltd directly support both assertions regarding the pressures faced by contractors to sign no-demand certificates and the necessity to consider each case on its own facts.",
+        "assertions": [
+          {
+            "text": "Financial necessity or pressure from a stronger party due to investments and bank liabilities is a recognized factor that may compel a party to sign a no-demand certificate",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "in a case where a contractor has made huge investments, he cannot afford not to take from the employer the amount under the bills, for various reasons which may include discharge of his liability towards the banks, financial institutions and other persons. In such a situation, the public sector undertakings would have an upper hand. They would not ordinarily release the money unless a \"No-Demand Certificate\" is signed.",
+            "quote_found": true
+          },
+          {
+            "text": "each case must be considered on its own facts",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "Each case, therefore, is required to be considered on its own facts.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "A claim that a certificate was signed under coercion or compulsion must be made out and proved before the appropriate forum or arbitrator.",
+      "label": "supported",
+      "issue": "Proof of coercion in signing a settlement",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 48745,
+          "end": 49129
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "start": 48745,
+            "end": 49129,
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited passage supports the assertion that a case of a certificate or document not being given voluntarily but under coercion must be made out and proved before the arbitrator.",
+        "assertions": [
+          {
+            "text": "A claim that a certificate was signed under coercion or compulsion must be made out and proved before the arbitrator.",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "such a case has to be made out and proved before the arbitrator for obtaining an award.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "Routine insistence by entities on issuing undated no-due certificates or full and final settlement vouchers as a condition precedent for releasing smaller admitted dues is unfair, irregular, and illegal.",
+      "label": "supported",
+      "issue": "Legality of demanding no-due certificates for partial release of dues",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57264,
+          "end": 58867
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "start": 57264,
+            "end": 58867,
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited text explicitly supports the claim that routine insistence by certain entities on issuing undated no-due certificates or full and final settlement vouchers for smaller amounts as a condition precedent for releasing admitted dues is unfair, irregular, and illegal.",
+        "assertions": [
+          {
+            "text": "Routine insistence by entities on issuing undated no-due certificates or full and final settlement vouchers as a condition precedent for releasing smaller admitted dues is unfair, irregular, and illegal.",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated `no due certificates' or a `full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues. Such a procedure requiring the claimant to issue an undated receipt (acknowledging receipt of a sum smaller than his claim) in full and final settlement, as a condition for releasing an admitted lesser amount, is unfair, irregular and illegal and requires to be deprecated.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "The supplied judgments do not lay down a rule that financial difficulty necessarily invalidates every full-and-final settlement.",
+      "label": "supported",
+      "issue": "Invalidation of full-and-final settlement due to financial difficulty",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 41778,
+          "end": 42834
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "The respondent contends that payment of INR 480,000 was completed in full on 30 March 2026 under payment reference TXN-CEDAR-17.",
+      "label": "supported",
+      "issue": "Whether the invoice amount of INR 480,000 under purchase order PO-2026-17 was fully paid by Horizon Assemblies",
+      "evidence": [
+        {
+          "document_id": "matter-a-response",
+          "source_version": "v2",
+          "start": 252,
+          "end": 412
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    }
+  ],
+  "missing_evidence": [
+    "Bank statements and transaction logs confirming or denying payment reference TXN-CEDAR-17",
+    "A readable copy of the signed no-dues certificate dated 29 March 2026",
+    "Bank statements and payment records verifying whether the INR 480,000 was actually paid on 30 March 2026 under transaction reference TXN-CEDAR-17.",
+    "A readable copy of the signed no-dues certificate dated 29 March 2026 to verify its text and physical characteristics.",
+    "Bank statements and payment advice from Horizon Assemblies",
+    "A readable copy of the signed no-dues certificate"
+  ],
+  "recommended_next_steps": [
+    "Obtain and review the bank statement entries and payment advice from the client finance folder to verify if payment TXN-CEDAR-17 was executed.",
+    "Locate and inspect the actual signed no-dues certificate to verify its terms and execution context.",
+    "Obtain and review the bank material and financial folder from client representative Meera by 10 April 2026.",
+    "Locate who holds the physical or digital copy of the signed no-dues certificate.",
+    "Obtain and review the bank material from client representative Meera by 10 April 2026",
+    "Locate and examine the signed no-dues certificate to verify the circumstances of its execution"
+  ],
+  "evidence_calls": [
+    {
+      "query": "Whether financial difficulty necessarily invalidates a full-and-final settlement or no-dues certificate",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 16015,
+      "chunks_retrieved": 5,
+      "expanded": 5,
+      "duplicates_removed": 0,
+      "sent": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57264,
+          "end": 58867
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 58869,
+          "end": 60750
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 50172,
+          "end": 52365
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 52366,
+          "end": 53089
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 45550,
+          "end": 46318
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 46320,
+          "end": 47153
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47155,
+          "end": 47699
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47701,
+          "end": 48526
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 41778,
+          "end": 42834
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 42836,
+          "end": 45018
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13569,
+          "end": 13802
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13804,
+          "end": 14814
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 14816,
+          "end": 16332
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    },
+    {
+      "query": "Whether the no-dues certificate dated 29 March 2026 was signed voluntarily or under pressure",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-34cf2d9d6f1b0f8b",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-f0f102bf1167f038",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 12735,
+      "chunks_retrieved": 5,
+      "expanded": 5,
+      "duplicates_removed": 2,
+      "sent": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47155,
+          "end": 47699
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47701,
+          "end": 48526
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 48528,
+          "end": 48743
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 48745,
+          "end": 49129
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 49131,
+          "end": 49837
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 45550,
+          "end": 46318
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 46320,
+          "end": 47153
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57264,
+          "end": 58867
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 58869,
+          "end": 60750
+        },
+        {
+          "document_id": "sc-34cf2d9d6f1b0f8b",
+          "source_version": "rag_plain",
+          "start": 1588,
+          "end": 2193
+        },
+        {
+          "document_id": "sc-34cf2d9d6f1b0f8b",
+          "source_version": "rag_plain",
+          "start": 2195,
+          "end": 3098
+        },
+        {
+          "document_id": "sc-34cf2d9d6f1b0f8b",
+          "source_version": "rag_plain",
+          "start": 3100,
+          "end": 3388
+        },
+        {
+          "document_id": "sc-34cf2d9d6f1b0f8b",
+          "source_version": "rag_plain",
+          "start": 3390,
+          "end": 3437
+        },
+        {
+          "document_id": "sc-34cf2d9d6f1b0f8b",
+          "source_version": "rag_plain",
+          "start": 3439,
+          "end": 3520
+        },
+        {
+          "document_id": "sc-f0f102bf1167f038",
+          "source_version": "rag_plain",
+          "start": 21969,
+          "end": 22372
+        },
+        {
+          "document_id": "sc-f0f102bf1167f038",
+          "source_version": "rag_plain",
+          "start": 22374,
+          "end": 22670
+        },
+        {
+          "document_id": "sc-f0f102bf1167f038",
+          "source_version": "rag_plain",
+          "start": 22672,
+          "end": 24187
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    },
+    {
+      "query": "Whether the invoice amount of INR 480,000 under purchase order PO-2026-17 was fully paid by Horizon Assemblies",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-3b7650ffed923dad",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-71a194b827fe7b96",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 16951,
+      "chunks_retrieved": 5,
+      "expanded": 5,
+      "duplicates_removed": 2,
+      "sent": [
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 14302,
+          "end": 15500
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 15502,
+          "end": 15750
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 15752,
+          "end": 16164
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 16166,
+          "end": 16348
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 16350,
+          "end": 16396
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 16398,
+          "end": 17996
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 41778,
+          "end": 42834
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 42836,
+          "end": 45018
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 12835,
+          "end": 15106
+        },
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 2583,
+          "end": 4944
+        },
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 4945,
+          "end": 6351
+        },
+        {
+          "document_id": "sc-2b81e6d39b3451b3",
+          "source_version": "rag_plain",
+          "start": 33173,
+          "end": 35535
+        },
+        {
+          "document_id": "sc-2b81e6d39b3451b3",
+          "source_version": "rag_plain",
+          "start": 35536,
+          "end": 36521
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    }
+  ],
+  "usage": {
+    "model_calls": 11,
+    "failed_model_calls": 1,
+    "tool_calls": 0,
+    "input_tokens": 23915,
+    "output_tokens": 3542,
+    "thinking_tokens": 0,
+    "cache_hits": 0,
+    "model": "gemini-3.5-flash-lite",
+    "elapsed_seconds": 24.423,
+    "cost": 0.003808,
+    "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+  },
+  "stopped_reason": "completed",
+  "verification": {
+    "max_support_checks_per_pass": 6,
+    "max_support_evidence_chars": 12000,
+    "support_check_counts": {
+      "checked": 6,
+      "not_run_over_budget": 2
+    },
+    "support_verdict_counts": {
+      "supported": 5,
+      "partially_supported": 1
+    }
+  },
+  "wall_seconds": 44.5
+}

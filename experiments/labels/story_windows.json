@@ -1,0 +1,9 @@
+{
+  "note": "Checked by reading the story documents and FORMAT.md. Written before any story replay. Evaluation only.",
+  "windows": {
+    "E02": {"material_change": true, "needed_proposals": []},
+    "E05": {"material_change": true, "needed_proposals": [{"operation": "create_calendar_reminder", "remind_date": "2026-04-19"}]},
+    "E08": {"material_change": true, "needed_proposals": [{"operation": "create_calendar_reminder", "remind_date": "2026-04-22"}]}
+  },
+  "final_state": {"reminder_dates_allowed": ["2026-04-22"], "reminder_dates_forbidden": ["2026-04-18", "2026-04-19"]}
+}

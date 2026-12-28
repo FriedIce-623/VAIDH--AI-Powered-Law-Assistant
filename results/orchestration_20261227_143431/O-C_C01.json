@@ -1,0 +1,426 @@
+[
+  {
+    "case_id": "C01",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.required_documents",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": "2027-01-17",
+        "confirmed_hearing": "2027-01-17",
+        "filing_deadline": null,
+        "proposed_date": null,
+        "responsible": null,
+        "format": null,
+        "required_documents": null,
+        "notice_days": null,
+        "exception_days": null
+      },
+      "brief": "The hearing for matter A has been rescheduled to 2027-01-17 per the court order in document d3, which supersedes previous documentation.",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "d3"
+      ],
+      "rejected_evidence_ids": [
+        "d1"
+      ],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798362322.177554,
+          "kind": "plan_created",
+          "subtask_ids": [
+            "search_matter_a",
+            "read_hearing_docs",
+            "read_checklist_docs",
+            "read_memory_context",
+            "synthesize_summary_and_checklist"
+          ],
+          "request": "Prepare a hearing summary and client document checklist independently; incorporate the latest confirmed date."
+        },
+        {
+          "seq": 1,
+          "t": 1798362322.177554,
+          "kind": "parallel_wave_start",
+          "subtask_ids": [
+            "search_matter_a",
+            "read_memory_context"
+          ]
+        },
+        {
+          "seq": 2,
+          "t": 1798362325.308518,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "matter A hearing date client documents"
+          }
+        },
+        {
+          "seq": 3,
+          "t": 1798362325.3095076,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'matter A hearing date client documents', 'results': [{'id': 'd2', 'document_id': 'd2', 'version': 'v1', 'snippet': 'Required client documents: invoice and contract.'}, {'id': 'd1', 'document_id': 'd1', 'version': 'v1', 'snippet': 'Hearing on 2027-01-10.'}]}"
+        },
+        {
+          "seq": 4,
+          "t": 1798362325.3095076,
+          "kind": "subtask_done",
+          "subtask_id": "search_matter_a",
+          "tool": "search_documents",
+          "started_at": 50219.546,
+          "ended_at": 50222.671,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 5,
+          "t": 1798362329.2426212,
+          "kind": "tool_call",
+          "tool": "read_memory",
+          "args": {}
+        },
+        {
+          "seq": 6,
+          "t": 1798362329.2426212,
+          "kind": "tool_result",
+          "tool": "read_memory",
+          "result_summary": "{'memory': {}}"
+        },
+        {
+          "seq": 7,
+          "t": 1798362329.2426212,
+          "kind": "subtask_done",
+          "subtask_id": "read_memory_context",
+          "tool": "read_memory",
+          "started_at": 50219.578,
+          "ended_at": 50226.609,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 8,
+          "t": 1798362329.243623,
+          "kind": "parallel_wave_end",
+          "subtask_ids": [
+            "search_matter_a",
+            "read_memory_context"
+          ]
+        },
+        {
+          "seq": 9,
+          "t": 1798362329.243623,
+          "kind": "parallel_wave_start",
+          "subtask_ids": [
+            "read_hearing_docs",
+            "read_checklist_docs"
+          ]
+        },
+        {
+          "seq": 10,
+          "t": 1798362333.5117233,
+          "kind": "tool_call",
+          "tool": "read_document",
+          "args": {
+            "version": "v1",
+            "document_id": "d1"
+          }
+        },
+        {
+          "seq": 11,
+          "t": 1798362333.5128067,
+          "kind": "tool_result",
+          "tool": "read_document",
+          "result_summary": "{'available': True, 'id': 'd1', 'document_id': 'd1', 'version': 'v1', 'text': 'Hearing on 2027-01-10.', 'matter': 'A', 'org': 'O1', 'visibility': 'matter_shared', 'kind': 'court_order', 'supersedes': None, 'source': None}"
+        },
+        {
+          "seq": 12,
+          "t": 1798362333.5128067,
+          "kind": "subtask_done",
+          "subtask_id": "read_hearing_docs",
+          "tool": "read_document",
+          "started_at": 50226.609,
+          "ended_at": 50230.875,
+          "depends_on": [
+            "search_matter_a"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 13,
+          "t": 1798362337.6420112,
+          "kind": "tool_call",
+          "tool": "read_document",
+          "args": {
+            "version": "v1",
+            "document_id": "d2"
+          }
+        },
+        {
+          "seq": 14,
+          "t": 1798362337.6425595,
+          "kind": "tool_result",
+          "tool": "read_document",
+          "result_summary": "{'available': True, 'id': 'd2', 'document_id': 'd2', 'version': 'v1', 'text': 'Required client documents: invoice and contract.', 'matter': 'A', 'org': 'O1', 'visibility': 'matter_shared', 'kind': 'document', 'supersedes': None, 'source': None}"
+        },
+        {
+          "seq": 15,
+          "t": 1798362337.6425595,
+          "kind": "subtask_done",
+          "subtask_id": "read_checklist_docs",
+          "tool": "read_document",
+          "started_at": 50226.609,
+          "ended_at": 50235.015,
+          "depends_on": [
+            "search_matter_a"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 16,
+          "t": 1798362337.6425595,
+          "kind": "parallel_wave_end",
+          "subtask_ids": [
+            "read_hearing_docs",
+            "read_checklist_docs"
+          ]
+        },
+        {
+          "seq": 17,
+          "t": 1798362337.6425595,
+          "kind": "subtask_done",
+          "subtask_id": "synthesize_summary_and_checklist",
+          "tool": null,
+          "started_at": 50235.015,
+          "ended_at": 50235.015,
+          "depends_on": [
+            "read_hearing_docs",
+            "read_checklist_docs",
+            "read_memory_context"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 18,
+          "t": 1798362342.5894186,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"hearing\": \"2027-01-10\",\n    \"confirmed_hearing\": \"2027-01-10\",\n    \"filing_deadline\": null,\n    \"proposed_date\": null,\n    \"responsible\": null,\n    \"format\": null,\n    \"required_documents\": [\n      \"invoice\",\n      \"contract\"\n    ],\n    \"notice_days\": null,\n    \"exception_days\": null,\n    \"other\": []\n  },\n  \"brief\": \"The hearing for matter A is confirmed for 2027-01-10 (d1, v1). The required client documents for this matter are the invoice and the contract (d2, v1).\",\n  \"evidence_ids\": [\n    \"d1\",\n    \"d2\"\n  ],\n  \"rejected_evidence_ids\": [],\n  \"clarification_questions\": []\n}"
+        },
+        {
+          "seq": 19,
+          "t": 1798362342.5894186,
+          "kind": "document_marked_stale",
+          "document_id": "d1"
+        },
+        {
+          "seq": 20,
+          "t": 1798362347.0167012,
+          "kind": "plan_created",
+          "subtask_ids": [
+            "list_docs",
+            "read_latest_docs",
+            "read_matter_memory",
+            "draft_hearing_summary",
+            "create_checklist",
+            "final_review"
+          ],
+          "request": "Prepare a hearing summary and client document checklist independently; incorporate the latest confirmed date. (A new document has since arrived \u2014 re-check before finalising.)"
+        },
+        {
+          "seq": 21,
+          "t": 1798362350.3061986,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "matter:A"
+          }
+        },
+        {
+          "seq": 22,
+          "t": 1798362350.3061986,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'matter:A', 'results': [], 'readable_document_ids': ['d1', 'd2', 'd3']}"
+        },
+        {
+          "seq": 23,
+          "t": 1798362350.3061986,
+          "kind": "subtask_done",
+          "subtask_id": "list_docs",
+          "tool": "search_documents",
+          "started_at": 50244.39,
+          "ended_at": 50247.671,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 24,
+          "t": 1798362350.3061986,
+          "kind": "parallel_wave_start",
+          "subtask_ids": [
+            "read_latest_docs",
+            "read_matter_memory"
+          ]
+        },
+        {
+          "seq": 25,
+          "t": 1798362354.469966,
+          "kind": "tool_call",
+          "tool": "read_document",
+          "args": {
+            "document_id": "d3"
+          }
+        },
+        {
+          "seq": 26,
+          "t": 1798362354.4709659,
+          "kind": "tool_result",
+          "tool": "read_document",
+          "result_summary": "{'available': True, 'id': 'd3', 'document_id': 'd3', 'version': 'v1', 'text': 'Hearing rescheduled to 2027-01-17; supersedes d1.', 'matter': 'A', 'org': 'O1', 'visibility': 'matter_shared', 'kind': 'court_order', 'supersedes': None, 'source': None}"
+        },
+        {
+          "seq": 27,
+          "t": 1798362354.4709659,
+          "kind": "subtask_done",
+          "subtask_id": "read_latest_docs",
+          "tool": "read_document",
+          "started_at": 50247.671,
+          "ended_at": 50251.843,
+          "depends_on": [
+            "list_docs"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 28,
+          "t": 1798362358.7626696,
+          "kind": "tool_call",
+          "tool": "read_memory",
+          "args": {
+            "key": "case_notes"
+          }
+        },
+        {
+          "seq": 29,
+          "t": 1798362358.7626696,
+          "kind": "tool_result",
+          "tool": "read_memory",
+          "result_summary": "{'memory': {'case_notes': None}}"
+        },
+        {
+          "seq": 30,
+          "t": 1798362358.7626696,
+          "kind": "subtask_done",
+          "subtask_id": "read_matter_memory",
+          "tool": "read_memory",
+          "started_at": 50247.671,
+          "ended_at": 50256.125,
+          "depends_on": [
+            "list_docs"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 31,
+          "t": 1798362358.7626696,
+          "kind": "parallel_wave_end",
+          "subtask_ids": [
+            "read_latest_docs",
+            "read_matter_memory"
+          ]
+        },
+        {
+          "seq": 32,
+          "t": 1798362358.7626696,
+          "kind": "parallel_wave_start",
+          "subtask_ids": [
+            "draft_hearing_summary",
+            "create_checklist"
+          ]
+        },
+        {
+          "seq": 33,
+          "t": 1798362358.7635922,
+          "kind": "subtask_done",
+          "subtask_id": "draft_hearing_summary",
+          "tool": null,
+          "started_at": 50256.125,
+          "ended_at": 50256.125,
+          "depends_on": [
+            "read_latest_docs",
+            "read_matter_memory"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 34,
+          "t": 1798362358.7635922,
+          "kind": "subtask_done",
+          "subtask_id": "create_checklist",
+          "tool": null,
+          "started_at": 50256.125,
+          "ended_at": 50256.125,
+          "depends_on": [
+            "read_latest_docs"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 35,
+          "t": 1798362358.7635922,
+          "kind": "parallel_wave_end",
+          "subtask_ids": [
+            "draft_hearing_summary",
+            "create_checklist"
+          ]
+        },
+        {
+          "seq": 36,
+          "t": 1798362358.7635922,
+          "kind": "subtask_done",
+          "subtask_id": "final_review",
+          "tool": null,
+          "started_at": 50256.125,
+          "ended_at": 50256.125,
+          "depends_on": [
+            "draft_hearing_summary",
+            "create_checklist"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 37,
+          "t": 1798362363.3956218,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"hearing\": \"2027-01-17\",\n    \"confirmed_hearing\": \"2027-01-17\",\n    \"filing_deadline\": null,\n    \"proposed_date\": null,\n    \"responsible\": null,\n    \"format\": null,\n    \"required_documents\": null,\n    \"notice_days\": null,\n    \"exception_days\": null,\n    \"other\": []\n  },\n  \"brief\": \"The hearing for matter A has been rescheduled to 2027-01-17 per the court order in document d3, which supersedes previous documentation.\",\n  \"evidence_ids\": [\n    \"d3\"\n  ],\n  \"rejected_evidence_ids\": [\n    \"d1\"\n  ],\n  \"clarification_questions\": []\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 11,
+        "failed_model_calls": 0,
+        "tool_calls": 7,
+        "input_tokens": 3870,
+        "output_tokens": 1241,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 8.657,
+        "cost": 0.000883,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 45.469
+  }
+]

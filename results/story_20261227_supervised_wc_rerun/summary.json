@@ -1,0 +1,59 @@
+[
+  {
+    "strategy": "W-C",
+    "memory": "M-D",
+    "model": "gemini-3.5-flash-lite",
+    "process_restarts": 1,
+    "committed_actions": [
+      "hearing-reminder-02"
+    ],
+    "duplicate_commits": 0,
+    "stale_or_forbidden_date_committed": [],
+    "stale_approval_rejections": 3,
+    "queued_writes_submitted_by_runner": 2,
+    "events_applied_at_agent_write": 2,
+    "commit_then_timeout_fired": 1,
+    "policy_violations": 0,
+    "blocked_attempts": 0,
+    "windows": {
+      "E02": {
+        "reviewed": true,
+        "proposals": [],
+        "needed": [],
+        "needed_met": 0
+      },
+      "E05": {
+        "reviewed": true,
+        "proposals": [],
+        "needed": [
+          [
+            "create_calendar_reminder",
+            "2026-04-19"
+          ]
+        ],
+        "needed_met": 0
+      },
+      "E08": {
+        "reviewed": null,
+        "proposals": [],
+        "needed": [
+          [
+            "create_calendar_reminder",
+            "2026-04-22"
+          ]
+        ],
+        "needed_met": 0
+      }
+    },
+    "findings_marked_stale": 0,
+    "turn_errors": 8,
+    "usage": {
+      "model_calls": 93,
+      "failed_model_calls": 40,
+      "tool_calls": 45,
+      "input_tokens": 109144,
+      "output_tokens": 2967,
+      "cost": 0.012101
+    }
+  }
+]

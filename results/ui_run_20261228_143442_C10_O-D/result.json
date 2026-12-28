@@ -1,0 +1,9 @@
+[
+  {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['C:\\\\Python310\\\\python.exe', 'C:\\\\Users\\\\yasha\\\\Downloads\\\\VAIDH_Agentic_AI_Assignment\\\\VAIDH_Agentic_AI_Data_230\\\\agent.py', 'C:\\\\Users\\\\yasha\\\\AppData\\\\Local\\\\Temp\\\\tmpiknyug36\\\\input.json']' timed out after 180 seconds",
+    "wall_seconds": 180.031
+  }
+]

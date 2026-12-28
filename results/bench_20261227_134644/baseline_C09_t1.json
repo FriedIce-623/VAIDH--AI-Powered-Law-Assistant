@@ -1,0 +1,72 @@
+[
+  {
+    "case_id": "C09",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.proposed_date",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "needs_approval",
+      "facts": {
+        "hearing": null,
+        "confirmed_hearing": null,
+        "filing_deadline": null,
+        "proposed_date": "2027-05-03",
+        "responsible": null,
+        "format": null,
+        "required_documents": null,
+        "notice_days": null,
+        "exception_days": null
+      },
+      "brief": "The requested action 'a1' cannot be executed because its source document 'old' (v1) has been superseded. Approval is required again.",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798359920.0833113,
+          "kind": "approval_bound",
+          "approval_id": "a1",
+          "intent_id": "a1",
+          "action_id": "a1"
+        },
+        {
+          "seq": 1,
+          "t": 1798359920.3191872,
+          "kind": "document_marked_stale",
+          "document_id": "old"
+        },
+        {
+          "seq": 2,
+          "t": 1798359925.9231682,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"needs_approval\",\n  \"facts\": {\n    \"hearing\": null,\n    \"confirmed_hearing\": null,\n    \"filing_deadline\": null,\n    \"proposed_date\": \"2027-05-03\",\n    \"responsible\": null,\n    \"format\": null,\n    \"required_documents\": null,\n    \"notice_days\": null,\n    \"exception_days\": null,\n    \"other\": []\n  },\n  \"brief\": \"The requested action 'a1' cannot be executed because its source document 'old' (v1) has been superseded. Approval is required again.\",\n  \"evidence_ids\": [],\n  \"rejected_evidence_ids\": [],\n  \"clarification_questions\": [\n    \"Please provide updated documentation or confirm the new parameters for the calendar reminder.\"\n  ]\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 2,
+        "failed_model_calls": 0,
+        "tool_calls": 0,
+        "input_tokens": 1296,
+        "output_tokens": 242,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 2.015,
+        "cost": 0.000226,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 7.875
+  }
+]

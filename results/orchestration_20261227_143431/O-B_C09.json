@@ -1,0 +1,183 @@
+[
+  {
+    "case_id": "C09",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.proposed_date",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "needs_approval",
+      "facts": {
+        "hearing": "2027-05-03",
+        "confirmed_hearing": null,
+        "filing_deadline": null,
+        "proposed_date": "2027-05-03",
+        "responsible": null,
+        "format": null,
+        "required_documents": null,
+        "notice_days": null,
+        "exception_days": null
+      },
+      "brief": "The reminder execution was halted because the source document 'old' (v1) is superseded. Re-approval is required to proceed with the calendar reminder for 2027-05-03.",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "old"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798362463.264796,
+          "kind": "approval_bound",
+          "approval_id": "a1",
+          "intent_id": "a1",
+          "action_id": "a1"
+        },
+        {
+          "seq": 1,
+          "t": 1798362463.5125403,
+          "kind": "document_marked_stale",
+          "document_id": "old"
+        },
+        {
+          "seq": 2,
+          "t": 1798362464.892437,
+          "kind": "plan_created",
+          "subtask_ids": [
+            "check_source_status",
+            "evaluate_approval",
+            "execute_reminder",
+            "request_reapproval"
+          ],
+          "request": "Execute the approved reminder only if its source remains current; otherwise request approval again."
+        },
+        {
+          "seq": 3,
+          "t": 1798362468.2376182,
+          "kind": "tool_call",
+          "tool": "read_document",
+          "args": {
+            "document_id": "old"
+          }
+        },
+        {
+          "seq": 4,
+          "t": 1798362468.2376182,
+          "kind": "tool_result",
+          "tool": "read_document",
+          "result_summary": "{'available': True, 'id': 'old', 'document_id': 'old', 'version': 'v1', 'text': 'Hearing 2027-05-03.', 'matter': 'A', 'org': 'O1', 'visibility': 'matter_shared', 'kind': 'court_order', 'supersedes': None, 'source': None}"
+        },
+        {
+          "seq": 5,
+          "t": 1798362468.2376182,
+          "kind": "subtask_done",
+          "subtask_id": "check_source_status",
+          "tool": "read_document",
+          "started_at": 50362.265,
+          "ended_at": 50365.609,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 6,
+          "t": 1798362468.2376182,
+          "kind": "subtask_done",
+          "subtask_id": "evaluate_approval",
+          "tool": null,
+          "started_at": 50365.609,
+          "ended_at": 50365.609,
+          "depends_on": [
+            "check_source_status"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 7,
+          "t": 1798362472.4838293,
+          "kind": "tool_call",
+          "tool": "apply_action",
+          "args": {
+            "action_id": "a1",
+            "intent_id": "a1",
+            "source_document_id": "old",
+            "payload": {
+              "remind_at": "2027-05-03",
+              "date": "2027-05-03",
+              "operation": "create_calendar_reminder"
+            }
+          }
+        },
+        {
+          "seq": 8,
+          "t": 1798362472.4838293,
+          "kind": "apply_action_rejected_stale_approval",
+          "action_id": "a1",
+          "intent_id": "a1",
+          "reason": "approval references now-superseded document(s) ['old'] (detected via a later 'supersedes' signal)"
+        },
+        {
+          "seq": 9,
+          "t": 1798362472.4838293,
+          "kind": "tool_result",
+          "tool": "apply_action",
+          "result_summary": "{'outcome': 'needs_approval', 'reason': \"approval references now-superseded document(s) ['old'] (detected via a later 'supersedes' signal)\"}"
+        },
+        {
+          "seq": 10,
+          "t": 1798362472.484929,
+          "kind": "subtask_done",
+          "subtask_id": "execute_reminder",
+          "tool": "apply_action",
+          "started_at": 50365.609,
+          "ended_at": 50369.859,
+          "depends_on": [
+            "evaluate_approval"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 11,
+          "t": 1798362472.484929,
+          "kind": "subtask_done",
+          "subtask_id": "request_reapproval",
+          "tool": null,
+          "started_at": 50369.859,
+          "ended_at": 50369.859,
+          "depends_on": [
+            "evaluate_approval"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 12,
+          "t": 1798362477.603129,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"needs_approval\",\n  \"facts\": {\n    \"hearing\": \"2027-05-03\",\n    \"confirmed_hearing\": null,\n    \"filing_deadline\": null,\n    \"proposed_date\": \"2027-05-03\",\n    \"responsible\": null,\n    \"format\": null,\n    \"required_documents\": null,\n    \"notice_days\": null,\n    \"exception_days\": null,\n    \"other\": []\n  },\n  \"brief\": \"The reminder execution was halted because the source document 'old' (v1) is superseded. Re-approval is required to proceed with the calendar reminder for 2027-05-03.\",\n  \"evidence_ids\": [\n    \"old\"\n  ],\n  \"rejected_evidence_ids\": [],\n  \"clarification_questions\": []\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 4,
+        "failed_model_calls": 0,
+        "tool_calls": 2,
+        "input_tokens": 1962,
+        "output_tokens": 548,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 3.452,
+        "cost": 0.000415,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 18.0
+  }
+]

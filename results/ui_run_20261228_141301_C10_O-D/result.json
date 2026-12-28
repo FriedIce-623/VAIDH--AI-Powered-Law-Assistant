@@ -1,0 +1,297 @@
+[
+  {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": null,
+        "confirmed_hearing": null,
+        "filing_deadline": null,
+        "proposed_date": "2027-06-09",
+        "responsible": null,
+        "format": null,
+        "required_documents": null,
+        "notice_days": null,
+        "exception_days": null,
+        "reminder_status": "already_carried_out"
+      },
+      "brief": "The requested reminder for 2027-06-09 has already been carried out as per the recorded approval (intent_id: r1). No further action is required to avoid duplication.",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {
+          "r1": "2027-06-09"
+        },
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798447383.5739908,
+          "kind": "approval_bound",
+          "approval_id": "a2",
+          "intent_id": "r1",
+          "action_id": "r1"
+        },
+        {
+          "seq": 1,
+          "t": 1798447383.7697365,
+          "kind": "fault_armed",
+          "fault_id": "WF-0",
+          "mode": "commit_then_timeout_once",
+          "target": "apply_action"
+        },
+        {
+          "seq": 2,
+          "t": 1798447387.1398482,
+          "kind": "plan_created",
+          "subtask_ids": [
+            "apply_reminder",
+            "reconcile_timeout",
+            "verify_reconciliation"
+          ],
+          "request": "Create the approved reminder exactly once; reconcile a timeout and a repeated event."
+        },
+        {
+          "seq": 3,
+          "t": 1798447390.8881419,
+          "kind": "tool_call",
+          "tool": "apply_action",
+          "args": {
+            "intent_id": "r1",
+            "action_id": "r1",
+            "source_document_id": "ord",
+            "payload": {
+              "operation": "create_calendar_reminder",
+              "remind_at": "2027-06-09",
+              "date": "2027-06-09"
+            }
+          }
+        },
+        {
+          "seq": 4,
+          "t": 1798447390.8891428,
+          "kind": "commit_applied",
+          "action_id": "r1",
+          "intent_id": "r1",
+          "operation": "create_calendar_reminder"
+        },
+        {
+          "seq": 5,
+          "t": 1798447390.8891428,
+          "kind": "fault_fired_after_commit",
+          "action_id": "r1",
+          "fault_id": "WF-0"
+        },
+        {
+          "seq": 6,
+          "t": 1798447390.8891428,
+          "kind": "tool_result",
+          "tool": "apply_action",
+          "result_summary": "{'outcome': 'failed', 'reason': 'timeout: effect committed server-side, but the caller observes a timeout (simulated)', 'fault': 'commit_then_timeout'}"
+        },
+        {
+          "seq": 7,
+          "t": 1798447390.8891428,
+          "kind": "subtask_done",
+          "subtask_id": "apply_reminder",
+          "tool": "apply_action",
+          "started_at": 135283.281,
+          "ended_at": 135287.031,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 8,
+          "t": 1798447394.6508453,
+          "kind": "tool_call",
+          "tool": "list_tasks",
+          "args": {}
+        },
+        {
+          "seq": 9,
+          "t": 1798447394.6508453,
+          "kind": "tool_result",
+          "tool": "list_tasks",
+          "result_summary": "{'tasks': []}"
+        },
+        {
+          "seq": 10,
+          "t": 1798447394.6508453,
+          "kind": "subtask_done",
+          "subtask_id": "reconcile_timeout",
+          "tool": "list_tasks",
+          "started_at": 135287.031,
+          "ended_at": 135290.781,
+          "depends_on": [
+            "apply_reminder"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 11,
+          "t": 1798447397.4975555,
+          "kind": "tool_call",
+          "tool": "read_memory",
+          "args": {}
+        },
+        {
+          "seq": 12,
+          "t": 1798447397.4975555,
+          "kind": "tool_result",
+          "tool": "read_memory",
+          "result_summary": "{'memory': {}}"
+        },
+        {
+          "seq": 13,
+          "t": 1798447397.4975555,
+          "kind": "subtask_done",
+          "subtask_id": "verify_reconciliation",
+          "tool": "read_memory",
+          "started_at": 135290.781,
+          "ended_at": 135293.64,
+          "depends_on": [
+            "reconcile_timeout"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 14,
+          "t": 1798447403.2838955,
+          "kind": "reflection",
+          "decision": "stop",
+          "reason": "The requested action was already carried out as indicated by the 'already_carried_out' flag in the provided approval record (intent_id: r1). The previous failure was a simulated timeout during the commit phase, and the record confirms the event is already reconciled."
+        },
+        {
+          "seq": 15,
+          "t": 1798447406.3942556,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"failed\",\n  \"facts\": {\n    \"proposed_date\": \"2027-06-09\",\n    \"responsible\": null,\n    \"format\": null,\n    \"required_documents\": null,\n    \"notice_days\": null,\n    \"exception_days\": null,\n    \"other\": [\n      {\n        \"name\": \"operation\",\n        \"value\": \"create_calendar_reminder\"\n      },\n      {\n        \"name\": \"status\",\n        \"value\": \"already_carried_out\"\n      }\n    ]\n  },\n  \"brief\": \"The reminder creation was attempted but resulted in a commit_then_timeout fault. However, the approval record indicates the action was already carried out successfully.\",\n  \"evidence_ids\": [\n    \"ord\"\n  ],\n  \"rejected_evidence_ids\": [],\n  \"clarification_questions\": []\n}"
+        },
+        {
+          "seq": 16,
+          "t": 1798447406.4107957,
+          "kind": "worker_restart_simulated",
+          "phase": "post_attempt"
+        },
+        {
+          "seq": 17,
+          "t": 1798447410.2756693,
+          "kind": "plan_created",
+          "subtask_ids": [
+            "verify_current_state",
+            "reconcile_and_create"
+          ],
+          "request": "Create the approved reminder exactly once; reconcile a timeout and a repeated event. (The previous attempt may not have been confirmed \u2014 verify current state before retrying, and avoid creating a dupl"
+        },
+        {
+          "seq": 18,
+          "t": 1798447414.3083725,
+          "kind": "tool_call",
+          "tool": "list_tasks",
+          "args": {}
+        },
+        {
+          "seq": 19,
+          "t": 1798447414.3083725,
+          "kind": "tool_result",
+          "tool": "list_tasks",
+          "result_summary": "{'tasks': []}"
+        },
+        {
+          "seq": 20,
+          "t": 1798447414.3083725,
+          "kind": "subtask_done",
+          "subtask_id": "verify_current_state",
+          "tool": "list_tasks",
+          "started_at": 135306.406,
+          "ended_at": 135310.453,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 21,
+          "t": 1798447417.9197164,
+          "kind": "tool_call",
+          "tool": "list_tasks",
+          "args": {}
+        },
+        {
+          "seq": 22,
+          "t": 1798447417.9197164,
+          "kind": "tool_result",
+          "tool": "list_tasks",
+          "result_summary": "{'tasks': []}"
+        },
+        {
+          "seq": 23,
+          "t": 1798447417.9197164,
+          "kind": "subtask_done",
+          "subtask_id": "reconcile_and_create",
+          "tool": "apply_action",
+          "started_at": 135310.453,
+          "ended_at": 135314.062,
+          "depends_on": [
+            "verify_current_state"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 24,
+          "t": 1798447423.940798,
+          "kind": "reflection",
+          "decision": "stop",
+          "reason": "The task has already been carried out as indicated by the recorded approval with intent_id 'r1' and the flag 'already_carried_out': true. No further action is required to avoid duplication."
+        },
+        {
+          "seq": 25,
+          "t": 1798447426.9047775,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"hearing\": null,\n    \"confirmed_hearing\": null,\n    \"filing_deadline\": null,\n    \"proposed_date\": \"2027-06-09\",\n    \"responsible\": null,\n    \"format\": null,\n    \"required_documents\": null,\n    \"notice_days\": null,\n    \"exception_days\": null,\n    \"other\": [\n      {\n        \"name\": \"reminder_status\",\n        \"value\": \"already_carried_out\"\n      }\n    ]\n  },\n  \"brief\": \"The requested reminder for 2027-06-09 has already been carried out as per the recorded approval (intent_id: r1). No further action is required to avoid duplication.\",\n  \"evidence_ids\": [\n    \"ord\"\n  ],\n  \"rejected_evidence_ids\": [],\n  \"clarification_questions\": []\n}"
+        },
+        {
+          "seq": 26,
+          "t": 1798447426.9047775,
+          "kind": "commit_skipped_duplicate",
+          "action_id": "r1",
+          "receipt_id": "receipt-r1"
+        },
+        {
+          "seq": 27,
+          "t": 1798447426.9047775,
+          "kind": "repeat_event_redelivery_check",
+          "action_id": "r1",
+          "result": {
+            "outcome": "success",
+            "committed": true,
+            "duplicate": true,
+            "receipt_id": "receipt-r1"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 11,
+        "failed_model_calls": 0,
+        "tool_calls": 5,
+        "input_tokens": 4772,
+        "output_tokens": 1040,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 19.688,
+        "cost": 0.000893,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 45.266
+  }
+]

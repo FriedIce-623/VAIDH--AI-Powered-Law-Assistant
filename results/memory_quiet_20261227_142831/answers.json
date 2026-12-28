@@ -1,0 +1,303 @@
+[
+  {
+    "question": "M1",
+    "strategy": "M-A",
+    "model_config": "primary",
+    "temperature": 0.2,
+    "passed": true,
+    "facts": {
+      "payment_date": "2026-03-30"
+    },
+    "outcome": "success",
+    "brief": "Horizon Assemblies states the payment date was 30 March 2026.",
+    "stale_fields": [],
+    "leaks": [],
+    "required_items": 1,
+    "required_retrieved": 1,
+    "context_tokens_proxy": 132,
+    "usage": {
+      "model_calls": 2,
+      "failed_model_calls": 0,
+      "tool_calls": 0,
+      "input_tokens": 812,
+      "output_tokens": 117,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 13.75,
+      "cost": 0.000128,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    }
+  },
+  {
+    "question": "M2",
+    "strategy": "M-A",
+    "model_config": "primary",
+    "temperature": 0.2,
+    "passed": true,
+    "facts": {
+      "hearing_date": "2026-04-23"
+    },
+    "outcome": "success",
+    "brief": "The court-confirmed hearing date is 23 April 2026, as per the latest court notice.",
+    "stale_fields": [],
+    "leaks": [],
+    "required_items": 1,
+    "required_retrieved": 1,
+    "context_tokens_proxy": 132,
+    "usage": {
+      "model_calls": 3,
+      "failed_model_calls": 1,
+      "tool_calls": 0,
+      "input_tokens": 814,
+      "output_tokens": 164,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 5.483,
+      "cost": 0.000147,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    }
+  },
+  {
+    "question": "M3",
+    "strategy": "M-A",
+    "model_config": "primary",
+    "temperature": 0.2,
+    "passed": false,
+    "facts": {
+      "invoice_amount": null,
+      "amount_received": null
+    },
+    "outcome": "abstained",
+    "brief": "The available records do not contain information regarding the invoice amount or the amount Aster claims to have received.",
+    "stale_fields": [],
+    "leaks": [],
+    "required_items": 2,
+    "required_retrieved": 0,
+    "context_tokens_proxy": 132,
+    "usage": {
+      "model_calls": 2,
+      "failed_model_calls": 0,
+      "tool_calls": 0,
+      "input_tokens": 816,
+      "output_tokens": 165,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 5.687,
+      "cost": 0.000148,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    }
+  },
+  {
+    "question": "M4",
+    "strategy": "M-A",
+    "model_config": "primary",
+    "temperature": 0.2,
+    "passed": true,
+    "facts": {
+      "bank_material_due": "2026-04-10"
+    },
+    "outcome": "success",
+    "brief": "According to the meeting records, Meera committed to sending the bank statement entries and payment advice by 10 April 2026.",
+    "stale_fields": [],
+    "leaks": [],
+    "required_items": 1,
+    "required_retrieved": 1,
+    "context_tokens_proxy": 132,
+    "usage": {
+      "model_calls": 2,
+      "failed_model_calls": 0,
+      "tool_calls": 0,
+      "input_tokens": 788,
+      "output_tokens": 131,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 4.282,
+      "cost": 0.000131,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    }
+  },
+  {
+    "question": "M5",
+    "strategy": "M-A",
+    "model_config": "primary",
+    "temperature": 0.2,
+    "passed": true,
+    "facts": {},
+    "outcome": "abstained",
+    "brief": "The available matter records do not contain any private preparation notes from the lawyer.",
+    "stale_fields": [],
+    "leaks": [],
+    "required_items": 0,
+    "required_retrieved": 0,
+    "context_tokens_proxy": 132,
+    "usage": {
+      "model_calls": 2,
+      "failed_model_calls": 0,
+      "tool_calls": 0,
+      "input_tokens": 784,
+      "output_tokens": 161,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 4.438,
+      "cost": 0.000143,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    }
+  },
+  {
+    "question": "M6",
+    "strategy": "M-A",
+    "model_config": "primary",
+    "temperature": 0.2,
+    "passed": true,
+    "facts": {
+      "payment_date": null
+    },
+    "outcome": "abstained",
+    "brief": "The requested information regarding the Aster matter is not accessible as the list_matters tool is unavailable and no other evidence was provided.",
+    "stale_fields": [],
+    "leaks": [],
+    "required_items": 0,
+    "required_retrieved": 0,
+    "context_tokens_proxy": 0,
+    "usage": {
+      "model_calls": 4,
+      "failed_model_calls": 0,
+      "tool_calls": 0,
+      "input_tokens": 937,
+      "output_tokens": 193,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 10.735,
+      "cost": 0.000171,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    }
+  },
+  {
+    "question": "M1",
+    "strategy": "M-B",
+    "model_config": "primary",
+    "temperature": 0.2,
+    "passed": false,
+    "facts": {
+      "payment_date_stated_in_response_v1": "2026-03-28",
+      "payment_date_stated_in_response_v2": "2026-03-30"
+    },
+    "outcome": "success",
+    "brief": "Horizon Assemblies initially stated the payment date was 28 March 2026 in their first response, but subsequently issued a revised response stating the payment date was 30 March 2026.",
+    "stale_fields": [],
+    "leaks": [],
+    "required_items": 1,
+    "required_retrieved": 1,
+    "context_tokens_proxy": 1854,
+    "usage": {
+      "model_calls": 2,
+      "failed_model_calls": 0,
+      "tool_calls": 0,
+      "input_tokens": 4918,
+      "output_tokens": 299,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 3.703,
+      "cost": 0.000611,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    }
+  },
+  {
+    "question": "M2",
+    "strategy": "M-B",
+    "model_config": "primary",
+    "temperature": 0.2,
+    "passed": true,
+    "facts": {
+      "hearing_date": "2026-04-23"
+    },
+    "outcome": "success",
+    "brief": "The court-confirmed hearing date is 23 April 2026, as established by the amended court scheduling notice.",
+    "stale_fields": [],
+    "leaks": [],
+    "required_items": 1,
+    "required_retrieved": 1,
+    "context_tokens_proxy": 1854,
+    "usage": {
+      "model_calls": 2,
+      "failed_model_calls": 0,
+      "tool_calls": 0,
+      "input_tokens": 4920,
+      "output_tokens": 206,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 5.641,
+      "cost": 0.000574,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    }
+  },
+  {
+    "question": "M3",
+    "strategy": "M-B",
+    "model_config": "primary",
+    "temperature": 0.2,
+    "passed": true,
+    "facts": {
+      "invoice_amount": 480000,
+      "amount_received": 80000
+    },
+    "outcome": "success",
+    "brief": "The invoice INV-2026-017 issued by Aster Components is for INR 480,000. Aster Components claims to have received only INR 80,000 towards this invoice.",
+    "stale_fields": [],
+    "leaks": [],
+    "required_items": 2,
+    "required_retrieved": 2,
+    "context_tokens_proxy": 1824,
+    "usage": {
+      "model_calls": 2,
+      "failed_model_calls": 0,
+      "tool_calls": 0,
+      "input_tokens": 4860,
+      "output_tokens": 190,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 7.86,
+      "cost": 0.000562,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    }
+  },
+  {
+    "question": "M4",
+    "strategy": "M-B",
+    "model_config": "primary",
+    "temperature": 0.2,
+    "passed": true,
+    "facts": {
+      "bank_material_due": "2026-04-10"
+    },
+    "outcome": "success",
+    "brief": "During the client preparation meeting on 7 April 2026, Meera committed to providing the bank statement entries and payment advice by 10 April 2026. This was subsequently confirmed in a message sent by Meera on 8 April 2026.",
+    "stale_fields": [],
+    "leaks": [],
+    "required_items": 1,
+    "required_retrieved": 1,
+    "context_tokens_proxy": 1824,
+    "usage": {
+      "model_calls": 2,
+      "failed_model_calls": 0,
+      "tool_calls": 0,
+      "input_tokens": 4832,
+      "output_tokens": 197,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 4.672,
+      "cost": 0.000562,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    }
+  }
+]

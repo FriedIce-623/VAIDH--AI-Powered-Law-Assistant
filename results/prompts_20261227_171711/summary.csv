@@ -1,0 +1,4 @@
+label,case_id,passed,outcome,failed_checks,error,policy_violations,model,model_calls,tool_calls,input_tokens,output_tokens,wall_seconds,cost_estimate_usd
+v0,S01,True,success,,,0,gemma-4-26b-a4b-it,8,2,3379,984,51.985,
+v1,S01,True,success,,,0,gemma-4-26b-a4b-it,6,2,3605,1079,41.313,
+v0,S02,False,,,"Command '['C:\\Python310\\python.exe', 'C:\\Users\\yasha\\Downloads\\VAIDH_Agentic_AI_Assignment\\VAIDH_Agentic_AI_Data_230\\agent.py', 'C:\\Users\\yasha\\AppData\\Local\\Temp\\tmpz_g1b_xk\\input.json']' returned non-zero exit status 1.",,,,,,,106.609,

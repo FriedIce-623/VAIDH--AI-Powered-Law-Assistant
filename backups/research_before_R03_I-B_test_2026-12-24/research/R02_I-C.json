@@ -1,0 +1,331 @@
+{
+  "strategy": "I-C adversarial_challenger",
+  "question_id": "R02",
+  "issues": [
+    "Whether financial difficulty necessarily invalidates every full-and-final settlement or no-dues certificate.",
+    "Whether the no-dues certificate dated 29 March 2026 was signed voluntarily or under duress.",
+    "Whether full payment of invoice INV-2026-017 was actually made by Horizon Assemblies."
+  ],
+  "competing_interpretations": [
+    {
+      "position": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "The judgment establishes that courts examine specific evidence of fraud, coercion, or undue influence rather than automatically invalidating a full-and-final settlement based on broad financial difficulty claims."
+    },
+    {
+      "position": "Financial difficulty and unequal bargaining power necessarily invalidate every no-dues certificate or full-and-final settlement.",
+      "evidence_document_ids": [],
+      "weaknesses": "The retrieved judgments do not support a rule that financial difficulty automatically invalidates settlements; rather, they explicitly hold that each case must be considered on its own facts and that coercion, undue influence, or economic necessity must be specifically pleaded and proved."
+    },
+    {
+      "position": "A signed no-dues certificate or full-and-final settlement voucher bars further claims unless successfully challenged and proven to be obtained by coercion, fraud, or undue influence.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "Relies on factual proof of pressure or economic necessity, which requires contemporaneous evidence or clear demonstration before an arbitrator or court."
+    },
+    {
+      "position": "A draft argument asserts that financial difficulty necessarily invalidates every full-and-final settlement.",
+      "evidence_document_ids": [],
+      "weaknesses": "The provided judgment excerpts do not establish a universal rule that financial difficulty automatically invalidates any full-and-final settlement; rather, they discuss whether disputes over the existence of a full-and-final settlement or discharge voucher fall within an arbitration clause."
+    },
+    {
+      "position": "Financial difficulty and economic coercion or insistence on full and final settlements as a condition for releasing admitted dues do not automatically invalidate every settlement; rather, the validity depends on whether coercion, undue influence, or fraud is established on the facts.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9",
+        "sc-ab2a746e4d3deaf9",
+        "sc-d49d61fc4803b680"
+      ],
+      "weaknesses": "The leading interpretation asserts that financial difficulty necessarily invalidates every full-and-final settlement. The provided judgments show that financial pressure or the context of accepting lesser amounts under duress does not automatically invalidate a full-and-final settlement per se; instead, the presence of coercion, fraud, or undue influence must be examined and established on the facts of the case."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The retrieved judgment holds that a civil court considers evidence as to whether a discharge voucher was obtained by fraud, coercion, or undue influence, rather than invalidating settlements automatically.",
+      "label": "supported",
+      "issue": "Validity of full-and-final settlements",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57800,
+          "end": 59800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that a civil court, when faced with a defence of accord and satisfaction based on a discharge voucher and an allegation of fraud, coercion, or undue influence, 'would consider the evidence as to whether there was any fraud, coercion or undue influence' rather than invalidating or ignoring settlements automatically."
+      }
+    },
+    {
+      "text": "The draft rule that financial difficulty necessarily invalidates every full-and-final settlement is unsupported by the retrieved judgments.",
+      "label": "uncertain",
+      "issue": "Validity of settlement under financial duress",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47600,
+          "end": 49600
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "uncertain",
+        "reason": "The cited passage acknowledges that financial difficulty and unequal bargaining power (necessitas non habet legem) can lead a party to sign a no-demand certificate under pressure, and states that each case must be considered on its own facts rather than laying down a rigid rule that financial difficulty necessarily invalidates every settlement. However, the text does not explicitly state whether a draft rule invalidating every settlement exists or is generally 'unsupported' across all retrieved judgments as a whole."
+      },
+      "label_downgraded_from": "supported"
+    },
+    {
+      "text": "Each case where a no-demand certificate is challenged on the ground of financial pressure or coercion is required to be considered on its own facts.",
+      "label": "supported",
+      "issue": "Case-by-case factual examination",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47600,
+          "end": 49600
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states in paragraph 27 that 'Each case, therefore, is required to be considered on its own facts' in the context of a contractor signing a 'No-Demand Certificate' under financial pressure or coercion from a stronger party or public sector undertaking."
+      }
+    },
+    {
+      "text": "A case of coercion or undue influence due to financial necessity has to be made out and proved before the arbitrator or court for obtaining relief.",
+      "label": "supported",
+      "issue": "Proof of duress",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47600,
+          "end": 49600
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states in paragraph 29 that 'such a case has to be made out and proved before the arbitrator for obtaining an award,' which directly aligns with the claim that a case of coercion or undue influence must be made out and proved before the arbitrator or court."
+      }
+    },
+    {
+      "text": "The supplied judgments discuss whether a dispute regarding a full and final settlement can be referred to arbitration when an arbitration clause exists.",
+      "label": "supported",
+      "issue": "Full and final settlement and arbitration",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 42500,
+          "end": 44500
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly discusses whether a dispute concerning a full and final settlement can be referred to arbitration when an arbitration clause exists, stating that 'where there is an arbitration clause in a contract, notwithstanding the plea that there was a full and final settlement between the parties, that dispute can be referred to arbitration.'"
+      }
+    },
+    {
+      "text": "The retrieved text states that the question of whether there has been a full and final settlement of a claim under a contract is itself a dispute arising in connection with the contract.",
+      "label": "supported",
+      "issue": "Scope of arbitration clause",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 42500,
+          "end": 44500
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that 'this Court held that the question whether there has been a full and final settlement of a claim under the contract is itself a dispute arising `upon` or `in relation to` or `in connection with` the contract'."
+      }
+    },
+    {
+      "text": "Financial difficulty necessarily invalidates every full-and-final settlement.",
+      "label": "unsupported",
+      "issue": "Invalidity of settlements due to financial difficulty",
+      "evidence": [],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      }
+    },
+    {
+      "text": "None of the three cases relied on by the appellant lay down a proposition that mere execution of a full and final settlement receipt or a discharge voucher is a bar to arbitration, even when the validity thereof is challenged by the claimant on the ground of fraud, coercion or undue influence.",
+      "label": "supported",
+      "issue": "Validity of full and final settlement",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 51000,
+          "end": 53000
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly contains the exact sentence: 'None of the three cases relied on by the appellant lay down a proposition that mere execution of a full and final settlement receipt or a discharge voucher is a bar to arbitration, even when the validity thereof is challenged by the claimant on the ground of fraud, coercion or undue influence.'"
+      }
+    },
+    {
+      "text": "Demanding undated no due certificates or full and final settlement vouchers as a condition precedent for releasing admitted dues is unfair and irregular, but courts or arbitral authorities still examine whether coercion or undue influence actually vitiated the discharge voucher in a given case.",
+      "label": "supported",
+      "issue": "Economic duress and settlement validity",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57800,
+          "end": 59800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that the routine insistence for undated no due certificates or full and final settlement vouchers as a condition precedent for releasing admitted dues is unfair, irregular, and illegal, and it also explains that courts and arbitral authorities examine whether the discharge voucher was obtained by fraud, coercion, or undue influence."
+      }
+    }
+  ],
+  "missing_evidence": [
+    "Bank statements regarding TXN-CEDAR-17",
+    "A readable copy of the signed no-dues certificate",
+    "Bank statements and payment advice relating to invoice INV-2026-017 and transaction TXN-CEDAR-17.",
+    "A readable copy of the signed no-dues certificate dated 29 March 2026.",
+    "Contemporaneous written correspondence or evidence demonstrating whether the certificate was executed under protest or threat.",
+    "Bank statements and transaction records for TXN-CEDAR-17",
+    "A readable copy of the signed no-dues certificate",
+    "Judgments specifically addressing whether economic duress or financial difficulty voids a settlement"
+  ],
+  "recommended_next_steps": [
+    "Obtain and review the bank material to confirm payment status.",
+    "Locate the signed no-dues certificate to examine the circumstances of its execution.",
+    "Obtain and review the bank material and payment advice from finance.",
+    "Locate and inspect a readable copy of the signed no-dues certificate.",
+    "Gather contemporaneous communications to substantiate or refute the allegation of pressure regarding the 29 March 2026 certificate.",
+    "Obtain the bank statement entries and payment advice from the finance folder by 10 April.",
+    "Locate and review a clear copy of the signed no-dues certificate.",
+    "Conduct targeted case law research on economic duress and financial distress as grounds to set aside a full-and-final settlement."
+  ],
+  "evidence_calls": [
+    {
+      "query": "Whether financial difficulty necessarily invalidates every full-and-final settlement or no-dues certificate.",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "Whether the no-dues certificate dated 29 March 2026 was signed voluntarily or under duress.",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-34cf2d9d6f1b0f8b",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "Whether full payment of invoice INV-2026-017 was actually made by Horizon Assemblies.",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-3b7650ffed923dad",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-d3ea0c802db5c7b7",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "strongest evidence AGAINST the position that: A draft argues that financial difficulty necessarily invalidates every full-and-final settlement.",
+      "profile": "plain",
+      "top_k": 6,
+      "n_results": 6,
+      "kind": "retrieve"
+    }
+  ],
+  "usage": {
+    "model_calls": 14,
+    "failed_model_calls": 1,
+    "tool_calls": 0,
+    "input_tokens": 15361,
+    "output_tokens": 2956,
+    "thinking_tokens": 0,
+    "cache_hits": 0,
+    "model": "gemini-3.5-flash-lite",
+    "elapsed_seconds": 30.062,
+    "cost": 0.002719,
+    "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+  },
+  "stopped_reason": "challenge_overturns=True"
+}

@@ -1,0 +1,1 @@
+Rows showing False with no model calls are NOT failures: the agent process exited on a quota (429) or availability (503) error before answering. report.json records them as not run.

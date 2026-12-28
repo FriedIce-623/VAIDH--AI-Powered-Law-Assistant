@@ -1,0 +1,13 @@
+{
+  "status": "draft, not frozen: awaiting independent labels",
+  "created": "2026-12-25",
+  "claims": 36,
+  "gemini_calls_made": 0,
+  "sha256": {
+    "validation/support_checker_v1/claims.jsonl": "d87bdd22806ce7d766f9279710e901f5e833620319d9841a94be6d862aac2bb6",
+    "validation/support_checker_v1/SEALED_labels_claude.jsonl": "b740e2d93f054dd300232c01f5cbb5fbcf46d88015e70238faa9fb574aabe519",
+    "core/investigate.py": "c6a69620bf8e349aee7b5257ad8156f058f1c6de0b24c2f63caca2ea32df829f",
+    "core/config.py": "21e44d03c1d200614a4447f5d781e95d507da86ce3b62128a0c657e0d4c20ff4",
+    "core/llm_gateway.py": "de8f8dc48f40639abc3703d684bd6935e2b194039898eab2c4561d4aaa6df2ef"
+  }
+}

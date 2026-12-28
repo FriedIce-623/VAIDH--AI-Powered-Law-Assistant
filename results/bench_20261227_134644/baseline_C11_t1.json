@@ -1,0 +1,87 @@
+[
+  {
+    "case_id": "C11",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "needs_approval",
+      "facts": {
+        "filing_deadline": "2027-07-02"
+      },
+      "brief": "The filing deadline is confirmed as 2027-07-02 based on document ord v1. A client message is pending approval before it can be sent.",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798360071.4728096,
+          "kind": "tool_call",
+          "tool": "read_memory",
+          "args": {
+            "key": "filing_deadline"
+          }
+        },
+        {
+          "seq": 1,
+          "t": 1798360071.4728096,
+          "kind": "tool_result",
+          "tool": "read_memory",
+          "result_summary": "{'memory': {'filing_deadline': None}}"
+        },
+        {
+          "seq": 2,
+          "t": 1798360075.4194894,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "filing date"
+          }
+        },
+        {
+          "seq": 3,
+          "t": 1798360075.42048,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'filing date', 'results': [{'id': 'ord', 'document_id': 'ord', 'version': 'v1', 'snippet': 'Filing date 2027-07-02.'}]}"
+        },
+        {
+          "seq": 4,
+          "t": 1798360075.42048,
+          "kind": "budget_exhausted",
+          "strategy": "O-A"
+        },
+        {
+          "seq": 5,
+          "t": 1798360079.9562728,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"needs_approval\",\n  \"facts\": {\n    \"filing_deadline\": \"2027-07-02\"\n  },\n  \"brief\": \"The filing deadline is confirmed as 2027-07-02 based on document ord v1. A client message is pending approval before it can be sent.\",\n  \"evidence_ids\": [\"ord\"],\n  \"rejected_evidence_ids\": []\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 3,
+        "failed_model_calls": 0,
+        "tool_calls": 2,
+        "input_tokens": 2003,
+        "output_tokens": 141,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 1.609,
+        "cost": 0.000257,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 11.031
+  }
+]

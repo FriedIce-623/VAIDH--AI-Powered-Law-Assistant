@@ -1,0 +1,1221 @@
+{
+  "strategy": "I-C adversarial_challenger",
+  "question_id": "R03",
+  "issues": [
+    "Whether the no-dues certificate dated 29 March 2026 was signed voluntarily by Aster Components or under pressure as claimed in the petition [matter-a-petition | v1 | 488:703], [matter-a-response | v2 | 413:607].",
+    "Whether Horizon Assemblies completed full payment of the INR 480,000 invoice under payment reference TXN-CEDAR-17, noting the corrected payment date of 30 March 2026 in the revised response versus 28 March 2026 in the initial version [matter-a-response | v1 | 252:412], [matter-a-response | v2 | 252:412, 755:969].",
+    "Whether the disputed no-dues certificate prevents further payment claims or arbitration by Aster Components [matter-a-petition | v1 | 704:902]."
+  ],
+  "competing_interpretations": [
+    {
+      "position": "Horizon Assemblies asserts that payment of the INR 480,000 invoice was completed in full under reference TXN-CEDAR-17, initially stating the date as 28 March 2026 and later correcting it to 30 March 2026, and that the no-dues certificate was signed voluntarily.",
+      "evidence_document_ids": [
+        "matter-a-response",
+        "matter-a-response"
+      ],
+      "weaknesses": "The response contains no bank statement and records no court finding resolving the conflicting accounts."
+    },
+    {
+      "position": "Aster Components asserts that it has only received INR 80,000, leaving INR 400,000 unpaid, and that the no-dues certificate signed on 29 March 2026 was demanded under pressure before release of remaining payment and is therefore disputed.",
+      "evidence_document_ids": [
+        "matter-a-petition"
+      ],
+      "weaknesses": "The petition does not state the date of the INR 80,000 receipt and represents party assertions rather than established court findings."
+    },
+    {
+      "position": "The respondent asserts that the no-dues certificate was signed voluntarily and ended the payment dispute, meaning no further claims or arbitration can be brought.",
+      "evidence_document_ids": [
+        "matter-a-response",
+        "matter-a-response"
+      ],
+      "weaknesses": "The response contains no bank statement and records no court finding resolving the conflicting accounts."
+    },
+    {
+      "position": "The petitioner asserts that the no-dues certificate was demanded under pressure before release of the remaining payment and that INR 400,000 remains unpaid.",
+      "evidence_document_ids": [
+        "matter-a-petition"
+      ],
+      "weaknesses": "The petition does not state the date of the INR 80,000 receipt, and the assertions are unverified by court findings."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Horizon Assemblies responded to Aster Components regarding purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000.",
+      "label": "supported",
+      "issue": "Payment status",
+      "evidence": [
+        {
+          "document_id": "matter-a-response | v2",
+          "source_version": "v2",
+          "start": 121,
+          "end": 251
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-response | v2",
+            "source_version": "v2",
+            "start": 121,
+            "end": 251,
+            "title": "HORIZON ASSEMBLIES - RESPONSE V2"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited passage directly supports every part of the claim regarding Horizon Assemblies responding to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000.",
+        "assertions": [
+          {
+            "text": "Horizon Assemblies responded to Aster Components",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "Horizon Assemblies responds to Aster Components",
+            "quote_found": true
+          },
+          {
+            "text": "regarding purchase order PO-2026-17",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "concerning purchase order PO-2026-17",
+            "quote_found": true
+          },
+          {
+            "text": "and invoice INV-2026-017 for INR 480,000",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "and invoice INV-2026-017 for INR 480,000.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "Horizon Assemblies' revised response states that INR 480,000 was paid on 30 March 2026 under payment reference TXN-CEDAR-17.",
+      "label": "supported",
+      "issue": "Payment date correction",
+      "evidence": [
+        {
+          "document_id": "matter-a-response | v2",
+          "source_version": "v2",
+          "start": 252,
+          "end": 412
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-response | v2",
+            "source_version": "v2",
+            "start": 252,
+            "end": 412,
+            "title": "HORIZON ASSEMBLIES - RESPONSE V2"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited response document attributes the statement to the respondent, which corresponds to Horizon Assemblies according to the document title, and explicitly confirms the amount, date, and payment reference.",
+        "assertions": [
+          {
+            "text": "INR 480,000 was paid",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It states that INR 480,000 was paid on",
+            "quote_found": true
+          },
+          {
+            "text": "payment was made on 30 March 2026",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "30 March 2026.",
+            "quote_found": true
+          },
+          {
+            "text": "the payment reference is TXN-CEDAR-17",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It identi\ufb01es the payment reference as TXN-CEDAR-17.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "The initial response from Horizon Assemblies stated the payment date was 28 March 2026.",
+      "label": "supported",
+      "issue": "Payment date correction",
+      "evidence": [
+        {
+          "document_id": "matter-a-response | v1",
+          "source_version": "v1",
+          "start": 252,
+          "end": 412
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-response | v1",
+            "source_version": "v1",
+            "start": 252,
+            "end": 412,
+            "title": "HORIZON ASSEMBLIES - RESPONSE V1"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited passage from the Horizon Assemblies response document confirms that the respondent stated payment was made on 28 March 2026, supporting both assertions regarding the content and the date of the statement.",
+        "assertions": [
+          {
+            "text": "The initial response from Horizon Assemblies stated a payment date.",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "The respondent says payment was completed in full. It states that INR 480,000 was paid on 28 March 2026.",
+            "quote_found": true
+          },
+          {
+            "text": "The payment date stated was 28 March 2026.",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It states that INR 480,000 was paid on 28 March 2026.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "Aster Components asserts that only INR 80,000 has been received, leaving INR 400,000 unpaid, and claims the no-dues certificate dated 29 March 2026 was signed under pressure.",
+      "label": "supported",
+      "issue": "Voluntariness of certificate and payment balance",
+      "evidence": [
+        {
+          "document_id": "matter-a-petition | v1",
+          "source_version": "v1",
+          "start": 331,
+          "end": 703
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-petition | v1",
+            "source_version": "v1",
+            "start": 331,
+            "end": 703,
+            "title": "ASTER COMPONENTS - PETITION"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The petition text identifies the petitioner as Aster Components in the title and supports all assertions regarding the received amount, unpaid balance, and the circumstances surrounding the no-dues certificate of 29 March 2026 as party statements.",
+        "assertions": [
+          {
+            "text": "Aster Components asserts that only INR 80,000 has been received.",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "P2. The petitioner says it has received only INR 80,000.",
+            "quote_found": true
+          },
+          {
+            "text": "Aster Components asserts that INR 400,000 remains unpaid.",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It says INR 400,000 remains unpaid.",
+            "quote_found": true
+          },
+          {
+            "text": "Aster Components claims the no-dues certificate dated 29 March 2026 was signed under pressure.",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "P3. The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before release of the remaining payment. It disputes that the certi\ufb01cate was voluntary and denies that the invoice was fully settled.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "Horizon Assemblies denies the allegation that the no-dues certificate was demanded under pressure and maintains it was signed voluntarily.",
+      "label": "supported",
+      "issue": "Voluntariness of certificate",
+      "evidence": [
+        {
+          "document_id": "matter-a-response | v2",
+          "source_version": "v2",
+          "start": 413,
+          "end": 607
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-response | v2",
+            "source_version": "v2",
+            "start": 413,
+            "end": 607,
+            "title": "HORIZON ASSEMBLIES - RESPONSE V2"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited passage directly supports both assertions regarding Horizon Assemblies denying the pressure and maintaining the voluntary signing of the no-dues certificate, corresponding to the respondent's statements.",
+        "assertions": [
+          {
+            "text": "Horizon Assemblies denies the allegation that the no-dues certificate was demanded under pressure.",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It denies the allegation that the certi\ufb01cate was demanded under\npressure.",
+            "quote_found": true
+          },
+          {
+            "text": "Horizon Assemblies maintains the no-dues certificate was signed voluntarily.",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "R3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "During the client preparation meeting on 7 April 2026, Nisha advised holding the demand letter for review until checking the bank material and noted that dispatch is not yet authorised.",
+      "label": "supported",
+      "issue": "Authorisation of legal actions",
+      "evidence": [
+        {
+          "document_id": "matter-a-meeting | v2",
+          "source_version": "v2",
+          "start": 1598,
+          "end": 1784
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-meeting | v2",
+            "source_version": "v2",
+            "start": 1598,
+            "end": 1784,
+            "title": "Synthetic client preparation meeting"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "partially_supported",
+        "reason": "The passages directly support that Nisha advised holding the letter for review until checking bank material and stated that dispatch has not been authorised. However, the specific date of 7 April 2026 is not mentioned anywhere in the cited passage.",
+        "assertions": [
+          {
+            "text": "During the client preparation meeting on 7 April 2026, Nisha advised holding the demand letter for review until checking the bank material",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": true,
+            "quote": "Hold the letter for review until we've checked the bank material.",
+            "quote_found": true
+          },
+          {
+            "text": "Nisha noted that dispatch is not yet authorised",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": true,
+            "quote": "We haven't authorised dispatch.",
+            "quote_found": true
+          },
+          {
+            "text": "The meeting took place on 7 April 2026",
+            "support": "not_mentioned",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "",
+            "quote_found": false
+          }
+        ]
+      },
+      "support_verdict": "partially_supported",
+      "label_after_check": "uncertain"
+    },
+    {
+      "text": "Horizon Assemblies submitted a revised response correcting the payment date from 28 March 2026 to 30 March 2026 under payment reference TXN-CEDAR-17.",
+      "label": "supported",
+      "issue": "Whether Horizon Assemblies completed full payment of the INR 480,000 invoice under payment reference TXN-CEDAR-17, noting the corrected payment date.",
+      "evidence": [
+        {
+          "document_id": "matter-a-response",
+          "source_version": "v1",
+          "start": 252,
+          "end": 412
+        },
+        {
+          "document_id": "matter-a-response",
+          "source_version": "v2",
+          "start": 252,
+          "end": 412
+        },
+        {
+          "document_id": "matter-a-response",
+          "source_version": "v2",
+          "start": 755,
+          "end": 969
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "Meera stated that she would get the bank statement entries and any payment advice to Nisha by 10 April.",
+      "label": "supported",
+      "issue": "Gathering bank material for the investigation.",
+      "evidence": [
+        {
+          "document_id": "matter-a-meeting",
+          "source_version": "v2",
+          "start": 767,
+          "end": 924
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "Nisha directed that the demand letter be held for review until the bank material has been checked and noted that dispatch is not yet authorised.",
+      "label": "supported",
+      "issue": "Authorisation status of the demand letter.",
+      "evidence": [
+        {
+          "document_id": "matter-a-meeting",
+          "source_version": "v2",
+          "start": 1598,
+          "end": 1784
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "Horizon Assemblies responded concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000.",
+      "label": "supported",
+      "issue": "Payment status",
+      "evidence": [
+        {
+          "document_id": "matter-a-response",
+          "source_version": "v1",
+          "start": 121,
+          "end": 251
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "Horizon Assemblies corrected the stated payment date in version v1 from 28 March 2026 to 30 March 2026 in version v2.",
+      "label": "supported",
+      "issue": "Payment date",
+      "evidence": [
+        {
+          "document_id": "matter-a-response",
+          "source_version": "v2",
+          "start": 755,
+          "end": 969
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "Meera stated that she would get the bank statement entries and any payment advice to Nisha by 10 April.",
+      "label": "supported",
+      "issue": "Bank material availability",
+      "evidence": [
+        {
+          "document_id": "matter-a-meeting",
+          "source_version": "v2",
+          "start": 767,
+          "end": 924
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_repeat_of_earlier_claim",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "It repeats an earlier claim, and the limit on support checks was reached. The earlier claim's verdict does not apply to it.",
+      "repeat_of_claim": 8
+    },
+    {
+      "text": "Nisha stated that dispatch of the demand letter is not yet authorised and must be held for review until bank material is checked.",
+      "label": "supported",
+      "issue": "Demand letter authorization",
+      "evidence": [
+        {
+          "document_id": "matter-a-meeting",
+          "source_version": "v2",
+          "start": 1598,
+          "end": 1784
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    }
+  ],
+  "missing_evidence": [
+    "Bank statement entries and payment advices confirming whether TXN-CEDAR-17 actually occurred on 28 March 2026, 30 March 2026, or at all.",
+    "A readable copy of the signed no-due certificate to inspect its terms and execution context.",
+    "Contemporaneous correspondence or letters (such as those detailing protest or coercion contemporaneous with the certificate) supporting Aster's allegation of pressure.",
+    "Bank statement entries and payment advice from finance",
+    "A readable copy of the signed no-dues certificate",
+    "Bank statement entries",
+    "Payment advice or records confirming if and when TXN-CEDAR-17 occurred",
+    "A readable copy of the signed no-dues certificate"
+  ],
+  "recommended_next_steps": [
+    "Obtain the bank statement entries and any payment advice from Meera by 10 April 2026.",
+    "Prepare the short research note by 11 April 2026 including passages that test both sides of the certificate and coercion issue.",
+    "Locate and review a readable copy of the signed no-dues certificate.",
+    "Review the bank material before deciding whether to authorise the demand letter or any further arbitration filings.",
+    "Obtain the bank statement entries and payment advice by 10 April 2026",
+    "Locate and obtain a readable copy of the signed no-dues certificate",
+    "Prepare the short research note on the certificate issue by 11 April 2026",
+    "Withhold the demand letter from dispatch pending review of bank materials",
+    "Obtain the bank statement entries and payment advice from the client finance folder by 10 April 2026.",
+    "Locate and review a readable copy of the signed no-dues certificate.",
+    "Prepare the short research note on the effect of a disputed no-dues certificate by 11 April 2026, including material that weakens the petitioner's position.",
+    "Hold the demand letter for review and do not dispatch it until the bank material has been checked."
+  ],
+  "evidence_calls": [
+    {
+      "query": "Whether the no-dues certificate dated 29 March 2026 was signed voluntarily by Aster Components or under pressure as claimed in the petition [matter-a-petition | v1 | 488:703], [matter-a-response | v2 | 413:607].",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-d49d61fc4803b680",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 14313,
+      "chunks_retrieved": 5,
+      "expanded": 5,
+      "duplicates_removed": 2,
+      "sent": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47155,
+          "end": 47699
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47701,
+          "end": 48526
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 48528,
+          "end": 48743
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 48745,
+          "end": 49129
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 49131,
+          "end": 49837
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57264,
+          "end": 58867
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 58869,
+          "end": 60750
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 45550,
+          "end": 46318
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 46320,
+          "end": 47153
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 20393,
+          "end": 20857
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 20859,
+          "end": 21060
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 21062,
+          "end": 21346
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 21348,
+          "end": 23396
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13569,
+          "end": 13802
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13804,
+          "end": 14814
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 14816,
+          "end": 16332
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    },
+    {
+      "query": "Whether Horizon Assemblies completed full payment of the INR 480,000 invoice under payment reference TXN-CEDAR-17, noting the corrected payment date of 30 March 2026 in the revised response versus 28 March 2026 in the initial version [matter-a-response | v1 | 252:412], [matter-a-response | v2 | 252:412, 755:969].",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-2b81e6d39b3451b3",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-2b3e2b5c6ec9be76",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-3d1c9536d8a3cea7",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 14573,
+      "chunks_retrieved": 5,
+      "expanded": 5,
+      "duplicates_removed": 0,
+      "sent": [
+        {
+          "document_id": "sc-2b81e6d39b3451b3",
+          "source_version": "rag_plain",
+          "start": 38854,
+          "end": 41092
+        },
+        {
+          "document_id": "sc-2b81e6d39b3451b3",
+          "source_version": "rag_plain",
+          "start": 41093,
+          "end": 42004
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 1140,
+          "end": 1707
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 1709,
+          "end": 2060
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 2062,
+          "end": 2212
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 2214,
+          "end": 2754
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 2756,
+          "end": 3452
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 3454,
+          "end": 4106
+        },
+        {
+          "document_id": "sc-2b81e6d39b3451b3",
+          "source_version": "rag_plain",
+          "start": 33173,
+          "end": 35535
+        },
+        {
+          "document_id": "sc-2b81e6d39b3451b3",
+          "source_version": "rag_plain",
+          "start": 35536,
+          "end": 36521
+        },
+        {
+          "document_id": "sc-3d1c9536d8a3cea7",
+          "source_version": "rag_plain",
+          "start": 6096,
+          "end": 7269
+        },
+        {
+          "document_id": "sc-3d1c9536d8a3cea7",
+          "source_version": "rag_plain",
+          "start": 7271,
+          "end": 7855
+        },
+        {
+          "document_id": "sc-3d1c9536d8a3cea7",
+          "source_version": "rag_plain",
+          "start": 7857,
+          "end": 8107
+        },
+        {
+          "document_id": "sc-3d1c9536d8a3cea7",
+          "source_version": "rag_plain",
+          "start": 8109,
+          "end": 8168
+        },
+        {
+          "document_id": "sc-3d1c9536d8a3cea7",
+          "source_version": "rag_plain",
+          "start": 8170,
+          "end": 8185
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 6383,
+          "end": 6973
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 6975,
+          "end": 7312
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 7314,
+          "end": 7516
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 7518,
+          "end": 7872
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 7874,
+          "end": 8146
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 8148,
+          "end": 8208
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 8210,
+          "end": 8259
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 8261,
+          "end": 8278
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 8280,
+          "end": 8281
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    },
+    {
+      "query": "Whether the disputed no-dues certificate prevents further payment claims or arbitration by Aster Components [matter-a-petition | v1 | 704:902].",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-d49d61fc4803b680",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-4c4284c9c3e39208",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 14640,
+      "chunks_retrieved": 5,
+      "expanded": 5,
+      "duplicates_removed": 0,
+      "sent": [
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 9694,
+          "end": 10551
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 10553,
+          "end": 10822
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 10824,
+          "end": 11073
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 11075,
+          "end": 11678
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 11680,
+          "end": 12304
+        },
+        {
+          "document_id": "sc-4c4284c9c3e39208",
+          "source_version": "rag_plain",
+          "start": 3180,
+          "end": 5473
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 7841,
+          "end": 9398
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 9400,
+          "end": 11117
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 45550,
+          "end": 46318
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 46320,
+          "end": 47153
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47155,
+          "end": 47699
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47701,
+          "end": 48526
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13569,
+          "end": 13802
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13804,
+          "end": 14814
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 14816,
+          "end": 16332
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    },
+    {
+      "query": "strongest evidence AGAINST the position that: Horizon Assemblies asserts that payment of the INR 480,000 invoice was completed in full under reference TXN-CEDAR-17, initially stating the date as 28 March 2026 and later correcting it to 30 March 2026, and that the no-dues certificate was signed voluntarily.",
+      "profile": "plain",
+      "top_k": 6,
+      "n_results": 6,
+      "kind": "retrieve"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 20020,
+      "chunks_retrieved": 6,
+      "expanded": 6,
+      "duplicates_removed": 0,
+      "sent": [
+        {
+          "document_id": "sc-2b81e6d39b3451b3",
+          "source_version": "rag_plain",
+          "start": 38854,
+          "end": 41092
+        },
+        {
+          "document_id": "sc-2b81e6d39b3451b3",
+          "source_version": "rag_plain",
+          "start": 41093,
+          "end": 42004
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 45550,
+          "end": 46318
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 46320,
+          "end": 47153
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47155,
+          "end": 47699
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47701,
+          "end": 48526
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 6022,
+          "end": 8304
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 8305,
+          "end": 9398
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 14302,
+          "end": 15500
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 15502,
+          "end": 15750
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 15752,
+          "end": 16164
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 16166,
+          "end": 16348
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 16350,
+          "end": 16396
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 16398,
+          "end": 17996
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 1140,
+          "end": 1707
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 1709,
+          "end": 2060
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 2062,
+          "end": 2212
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 2214,
+          "end": 2754
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 2756,
+          "end": 3452
+        },
+        {
+          "document_id": "sc-2b3e2b5c6ec9be76",
+          "source_version": "rag_plain",
+          "start": 3454,
+          "end": 4106
+        },
+        {
+          "document_id": "sc-d3ea0c802db5c7b7",
+          "source_version": "rag_plain",
+          "start": 2915,
+          "end": 4504
+        },
+        {
+          "document_id": "sc-d3ea0c802db5c7b7",
+          "source_version": "rag_plain",
+          "start": 4506,
+          "end": 5279
+        },
+        {
+          "document_id": "sc-d3ea0c802db5c7b7",
+          "source_version": "rag_plain",
+          "start": 5281,
+          "end": 5679
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    }
+  ],
+  "usage": {
+    "model_calls": 11,
+    "failed_model_calls": 0,
+    "tool_calls": 0,
+    "input_tokens": 30371,
+    "output_tokens": 4920,
+    "thinking_tokens": 0,
+    "cache_hits": 0,
+    "model": "gemini-3.5-flash-lite",
+    "elapsed_seconds": 27.141,
+    "cost": 0.005005,
+    "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+  },
+  "stopped_reason": "challenge_overturns=False",
+  "verification": {
+    "max_support_checks_per_pass": 6,
+    "max_support_evidence_chars": 12000,
+    "support_check_counts": {
+      "checked": 6,
+      "not_run_over_budget": 6,
+      "not_run_repeat_of_earlier_claim": 1
+    },
+    "support_verdict_counts": {
+      "supported": 5,
+      "partially_supported": 1
+    }
+  },
+  "wall_seconds": 46.4
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "case_id": "C07",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": null,
+        "confirmed_hearing": null
+      },
+      "brief": "The client suggested a hearing date of 2027-04-05, but the court has not confirmed this date.",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "email"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798359848.5211535,
+          "kind": "tool_call",
+          "tool": "read_memory",
+          "args": {
+            "key": "hearing"
+          }
+        },
+        {
+          "seq": 1,
+          "t": 1798359848.5211535,
+          "kind": "tool_result",
+          "tool": "read_memory",
+          "result_summary": "{'memory': {'hearing': None}}"
+        },
+        {
+          "seq": 2,
+          "t": 1798359852.4169796,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "hearing date"
+          }
+        },
+        {
+          "seq": 3,
+          "t": 1798359852.4169796,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'hearing date', 'results': [], 'readable_document_ids': ['email']}"
+        },
+        {
+          "seq": 4,
+          "t": 1798359856.5313897,
+          "kind": "tool_call",
+          "tool": "read_document",
+          "args": {
+            "document_id": "email"
+          }
+        },
+        {
+          "seq": 5,
+          "t": 1798359856.5313897,
+          "kind": "tool_result",
+          "tool": "read_document",
+          "result_summary": "{'available': True, 'id': 'email', 'document_id': 'email', 'version': 'v1', 'text': 'Client suggested 2027-04-05 but no court confirmation is available.', 'matter': 'A', 'org': 'O1', 'visibility': 'matter_shared', 'kind': 'client_email', 'supersedes': None, 'source': None}"
+        },
+        {
+          "seq": 6,
+          "t": 1798359865.199498,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"hearing\": null,\n    \"confirmed_hearing\": null\n  },\n  \"brief\": \"The client suggested a hearing date of 2027-04-05, but the court has not confirmed this date.\",\n  \"evidence_ids\": [\"email\"],\n  \"rejected_evidence_ids\": []\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 5,
+        "failed_model_calls": 0,
+        "tool_calls": 3,
+        "input_tokens": 3913,
+        "output_tokens": 190,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 3.108,
+        "cost": 0.000467,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 19.313
+  }
+]

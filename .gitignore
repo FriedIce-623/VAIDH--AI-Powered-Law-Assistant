@@ -1,0 +1,13 @@
+# --- Candidate application artifacts (new files only; dataset files above are untouched) ---
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/*
+!runs/.gitkeep
+results/*.csv
+results/raw/
+.ipynb_checkpoints/
+
+# Local model/encoder cache if downloaded into the repo
+.cache/

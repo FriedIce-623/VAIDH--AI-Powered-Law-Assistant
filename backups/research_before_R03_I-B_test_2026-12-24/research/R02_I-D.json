@@ -1,0 +1,804 @@
+{
+  "strategy": "I-D dual_profile_ensemble",
+  "question_id": "R02",
+  "issues": [
+    "The evidentiary threshold required to prove that a no-dues certificate was signed under coercion rather than voluntarily.",
+    "The impact of conflicting payment records and the absence of independent bank verification on the validity of a purported full-and-final settlement.",
+    "The legal significance of the timing of a no-dues certificate execution relative to the actual date of payment receipt.",
+    "Whether financial distress or economic duress constitutes a sufficient legal basis to invalidate a signed no-dues certificate or full-and-final settlement agreement.",
+    "Whether the existence of a signed no-dues certificate creates a rebuttable presumption of settlement that shifts the burden of proof to the party claiming non-payment."
+  ],
+  "competing_interpretations": [
+    {
+      "position": "A signed no-dues certificate or full-and-final settlement is not an absolute bar to further claims if the claimant can prove it was obtained through coercion, fraud, or undue influence.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "The mere assertion of coercion is insufficient; the claimant must provide evidence to support the allegation, and courts will examine the specific facts of the case to determine if the settlement was truly voluntary."
+    },
+    {
+      "position": "Financial distress or the requirement of a no-dues certificate as a condition precedent for releasing admitted dues is considered unfair and illegal.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "While the practice is deprecated, the legal validity of a specific settlement remains a factual inquiry into whether the claimant was actually compelled or if the document represents a genuine accord and satisfaction."
+    },
+    {
+      "position": "Financial necessity or pressure from a stronger party can invalidate a no-dues certificate.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "The court explicitly states that such a case must be 'made out and proved' before an arbitrator, meaning financial pressure does not automatically invalidate the document."
+    },
+    {
+      "position": "The burden of proof for undue influence lies with the party challenging the document.",
+      "evidence_document_ids": [
+        "sc-64aee658f87c97d9"
+      ],
+      "weaknesses": "This principle is drawn from probate law regarding wills and may require further verification to ensure it applies to commercial no-dues certificates."
+    },
+    {
+      "position": "A signed no-dues certificate is not automatically binding if obtained under economic duress or as a condition precedent for releasing admitted dues.",
+      "evidence_document_ids": [
+        "sc-efbf193a24e75f12",
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "The determination of whether duress exists is highly fact-specific and requires evidence of the claimant's financial state and the employer's conduct."
+    },
+    {
+      "position": "Contractual clauses may explicitly bar further claims once a no-claim certificate is signed, potentially limiting the scope for challenging the settlement.",
+      "evidence_document_ids": [
+        "sc-efbf193a24e75f12"
+      ],
+      "weaknesses": "Such clauses may be subject to judicial scrutiny regarding their fairness and the circumstances under which the certificate was signed."
+    },
+    {
+      "position": "Financial difficulty or economic duress does not automatically invalidate a full-and-final settlement; the validity of such a settlement depends on whether the claimant can prove the document was obtained through fraud, coercion, or undue influence.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "The interpretation requires a factual determination of whether the specific circumstances of the signing constitute legal coercion or undue influence, which is a high evidentiary burden."
+    },
+    {
+      "position": "Requiring a claimant to sign a 'no-dues certificate' for a sum smaller than the claim as a condition precedent for releasing admitted dues is inherently unfair and illegal.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "This principle applies specifically to the practice of withholding admitted dues to force the signing of a settlement; it does not necessarily apply if the full amount is disputed or if the settlement is reached without such a condition precedent."
+    },
+    {
+      "position": "A party seeking to invalidate a no-dues certificate or settlement agreement must provide more than a bald plea of coercion or duress; they must prima facie establish the claim with material on record.",
+      "evidence_document_ids": [
+        "sc-abaf0e20b5b849c1"
+      ],
+      "weaknesses": "The standard of what constitutes sufficient 'material' to establish prima facie coercion is not exhaustively defined in the provided text."
+    },
+    {
+      "position": "The validity of a settlement agreement or discharge voucher is a threshold issue that must be determined by the appointing authority at the stage of arbitration appointment.",
+      "evidence_document_ids": [
+        "sc-abaf0e20b5b849c1"
+      ],
+      "weaknesses": "The provided text does not explicitly address whether financial distress alone qualifies as 'coercion' or 'duress' sufficient to invalidate such agreements."
+    },
+    {
+      "position": "Financial difficulty or economic pressure necessarily invalidates a no-dues certificate.",
+      "evidence_document_ids": [],
+      "weaknesses": "The provided judgments do not support the existence of a rule that financial difficulty automatically invalidates a settlement; rather, they emphasize that the validity of a document depends on the specific factual situation and the presence of free will."
+    },
+    {
+      "position": "The validity of a no-dues certificate is a fact-specific inquiry where the burden of proving undue influence rests on the party alleging it.",
+      "evidence_document_ids": [
+        "sc-64aee658f87c97d9"
+      ],
+      "weaknesses": "The judgments focus primarily on the execution of Wills and attestation requirements under the Evidence Act, meaning their application to commercial no-dues certificates requires further legal analogy."
+    },
+    {
+      "position": "A signed no-dues certificate or discharge voucher creates a prima facie case of settlement, requiring the party challenging it to provide material evidence of fraud, coercion, or undue influence to proceed.",
+      "evidence_document_ids": [
+        "sc-abaf0e20b5b849c1"
+      ],
+      "weaknesses": "The threshold for what constitutes 'material' to establish a prima facie case is not exhaustively defined and remains subject to judicial discretion."
+    },
+    {
+      "position": "Admissions made in documents may be challenged if the maker can demonstrate they were signed under circumstances that negate their binding effect, such as extreme distress or shock.",
+      "evidence_document_ids": [
+        "sc-737608da632f41d1"
+      ],
+      "weaknesses": "Courts may reject such claims if the admission is 'unequivocal and unconditional' and lacks a 'cogent' explanation for withdrawal."
+    },
+    {
+      "position": "Financial difficulty or unequal bargaining power renders a full-and-final settlement invalid.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "The cited authority notes that the principle of unequal bargaining power may not apply to commercial transactions between businessmen, and it does not establish that financial difficulty alone automatically invalidates a settlement; rather, it requires a finding of fraud, coercion, or undue influence."
+    },
+    {
+      "position": "A full-and-final settlement voucher is valid unless proven to be obtained by fraud, coercion, or undue influence.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "This position requires a factual inquiry into the circumstances of the signing, which may be difficult to prove if the document appears regular on its face."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A signed no-dues certificate or full-and-final settlement voucher does not automatically bar arbitration or further claims if the validity of that document is challenged on grounds of fraud, coercion, or undue influence.",
+      "label": "supported",
+      "issue": "Validity of settlement agreements",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 51000,
+          "end": 53000
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The passage explicitly states that none of the cases relied on by the appellant establish that the execution of a full and final settlement receipt is a bar to arbitration when the validity of that document is challenged by the claimant on the grounds of fraud, coercion, or undue influence."
+      }
+    },
+    {
+      "text": "Requiring a claimant to sign an undated no-dues certificate as a condition precedent for releasing admitted dues is considered unfair, irregular, and illegal.",
+      "label": "supported",
+      "issue": "Coercion in settlement practices",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57800,
+          "end": 59800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that the procedure of requiring a claimant to issue an undated 'no due certificate' or 'full and final settlement voucher' as a condition precedent for releasing admitted dues is 'unfair, irregular and illegal'."
+      }
+    },
+    {
+      "text": "Financial difficulty alone necessarily invalidates every full-and-final settlement.",
+      "label": "unsupported",
+      "issue": "Legal threshold for invalidating settlements",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57800,
+          "end": 59800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "unsupported",
+        "reason": "The cited passage does not state that financial difficulty alone invalidates a full-and-final settlement. Instead, it explains that a court must examine evidence of fraud, coercion, or undue influence to determine if a discharge voucher is invalid, and it specifically criticizes the practice of requiring undated 'no due certificates' as a condition for releasing admitted dues."
+      }
+    },
+    {
+      "text": "Financial difficulty does not automatically invalidate a no-dues certificate; each case must be considered on its own facts.",
+      "label": "supported",
+      "issue": "Validity of no-dues certificate under financial pressure",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 48400,
+          "end": 48600
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that 'Each case, therefore, is required to be considered on its own facts' in the context of a 'No-Demand Certificate', which supports the claim that such certificates are evaluated on a case-by-case basis rather than being automatically invalidated by financial difficulty."
+      }
+    },
+    {
+      "text": "The party alleging that a certificate was signed under coercion bears the burden of proving that claim.",
+      "label": "unsupported",
+      "issue": "Burden of proof for coercion",
+      "evidence": [
+        {
+          "document_id": "sc-64aee658f87c97d9",
+          "source_version": "rag_plain",
+          "start": 8200,
+          "end": 8400
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "unsupported",
+        "reason": "The provided passage discusses Section 69 of the Act regarding the proof of documents when no attesting witness can be found; it contains no mention of coercion or the burden of proof regarding allegations of coercion."
+      },
+      "label_downgraded_from": "supported"
+    },
+    {
+      "text": "Financial difficulty necessarily invalidates every full-and-final settlement.",
+      "label": "unsupported",
+      "issue": "Validity of settlement",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 48600,
+          "end": 48800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "unsupported",
+        "reason": "The cited passage acknowledges that a person may succumb to pressure due to a stronger party, but it does not establish a legal rule that financial difficulty necessarily invalidates every full-and-final settlement. Furthermore, the passage is cut off before the court provides its definitive holding on the matter."
+      }
+    },
+    {
+      "text": "Financial difficulty does not necessarily invalidate every full-and-final settlement; rather, each case must be considered on its own facts.",
+      "label": "supported",
+      "issue": "Validity of settlement under financial pressure",
+      "evidence": [
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 10200,
+          "end": 11000
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      }
+    },
+    {
+      "text": "Courts will ignore a discharge voucher if it is found to have been obtained by fraud, coercion, or undue influence.",
+      "label": "supported",
+      "issue": "Effect of coercion on settlement validity",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 59000,
+          "end": 59800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      }
+    },
+    {
+      "text": "Requiring a claimant to issue an undated no-due certificate as a condition for releasing admitted dues is considered unfair and illegal.",
+      "label": "supported",
+      "issue": "Legality of conditional settlement practices",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 58000,
+          "end": 58800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      }
+    },
+    {
+      "text": "Financial difficulty does not necessarily invalidate every full-and-final settlement; courts must examine evidence of fraud, coercion, or undue influence.",
+      "label": "supported",
+      "issue": "Validity of settlement under financial pressure",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 58600,
+          "end": 59200
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      }
+    },
+    {
+      "text": "A procedure requiring a claimant to issue an undated receipt for a sum smaller than the claim as a condition for releasing admitted dues is illegal.",
+      "label": "supported",
+      "issue": "Legality of conditional no-dues certificates",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 58300,
+          "end": 58600
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      }
+    },
+    {
+      "text": "The draft's argument that financial difficulty necessarily invalidates every full-and-final settlement is a correct statement of law.",
+      "label": "unsupported",
+      "issue": "Validity of settlement under financial pressure",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 58600,
+          "end": 59200
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      }
+    },
+    {
+      "text": "A bald plea of fraud, coercion, duress, or undue influence is insufficient to invalidate a settlement agreement; the party asserting it must prima facie establish the claim with material on record.",
+      "label": "unsupported",
+      "issue": "Threshold for invalidating settlement agreements",
+      "evidence": [
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "start": 29450,
+          "end": 29750
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "unsupported",
+        "reason": "The provided passage discusses the scope of arbitration clauses and the issue of discharge vouchers, but it does not contain any statement regarding the requirements for invalidating a settlement agreement based on fraud, coercion, duress, or undue influence."
+      },
+      "label_downgraded_from": "supported"
+    },
+    {
+      "text": "Financial difficulty necessarily invalidates every full-and-final settlement.",
+      "label": "unsupported",
+      "issue": "Effect of financial distress on settlement validity",
+      "evidence": [
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "start": 29200,
+          "end": 29450
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "unsupported",
+        "reason": "The provided passage discusses the recording of mutual rights and obligations and the receipt of final payment without objection, but it does not state that financial difficulty invalidates such settlements; in fact, it does not mention financial difficulty at all."
+      }
+    },
+    {
+      "text": "The burden of proof for a plea of undue influence lies on the party raising the objection, not the party relying on the document.",
+      "label": "unsupported",
+      "issue": "Burden of proof for coercion/undue influence",
+      "evidence": [
+        {
+          "document_id": "sc-64aee658f87c97d9",
+          "source_version": "rag_metadata",
+          "start": 7600,
+          "end": 7800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "unsupported",
+        "reason": "The provided passage discusses the court's duty to consider relevant factors when granting probate of a will and mentions that proof of execution depends on circumstances, but it does not address the burden of proof regarding a plea of undue influence."
+      },
+      "label_downgraded_from": "supported"
+    },
+    {
+      "text": "Financial difficulty is a sufficient legal ground to automatically invalidate any full-and-final settlement.",
+      "label": "unsupported",
+      "issue": "Validity of settlements under financial duress",
+      "evidence": [],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      }
+    },
+    {
+      "text": "The determination of whether a document was signed voluntarily depends on the specific factual circumstances of each case.",
+      "label": "unsupported",
+      "issue": "Evidentiary threshold for voluntary execution",
+      "evidence": [
+        {
+          "document_id": "sc-64aee658f87c97d9",
+          "source_version": "rag_metadata",
+          "start": 15300,
+          "end": 15500
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "unsupported",
+        "reason": "The provided passage discusses the requirements for proving the execution of a will under Section 68 of the Evidence Act, 1872, but it does not contain any statement regarding the determination of voluntary signature or the necessity of examining specific factual circumstances for that purpose."
+      },
+      "label_downgraded_from": "supported"
+    },
+    {
+      "text": "Financial difficulty does not automatically invalidate a full-and-final settlement; a party must prima facie establish claims of fraud, coercion, duress, or undue influence with material on record.",
+      "label": "uncertain",
+      "issue": "Validity of settlement agreements",
+      "evidence": [
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "start": 29400,
+          "end": 30200
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "uncertain",
+        "reason": "The cited passage confirms that a discharge voucher or settlement agreement can be challenged on the grounds of fraud, coercion, duress, or undue influence, and that these must be determined prima facie at the Section 11 stage. However, the passage does not contain any mention of 'financial difficulty' or whether such difficulty does or does not invalidate a settlement."
+      },
+      "label_downgraded_from": "supported"
+    },
+    {
+      "text": "A bald plea of coercion or fraud is insufficient to invalidate a settlement agreement.",
+      "label": "unsupported",
+      "issue": "Burden of proof for challenging settlements",
+      "evidence": [
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "start": 30000,
+          "end": 30200
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "unsupported",
+        "reason": "The provided passage discusses the requirement for a dispute to be bona fide and credible in the context of arbitration, but it does not contain any mention of settlement agreements, coercion, or fraud."
+      },
+      "label_downgraded_from": "supported"
+    },
+    {
+      "text": "The assertion that financial difficulty necessarily invalidates every full-and-final settlement is not supported by the provided judgments.",
+      "label": "supported",
+      "issue": "Validity of settlements under financial pressure",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "start": 57800,
+          "end": 59800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      }
+    },
+    {
+      "text": "Courts will ignore a discharge voucher if it is found to have been obtained by fraud, coercion, or undue influence.",
+      "label": "supported",
+      "issue": "Effect of coercion on settlement validity",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "start": 57800,
+          "end": 59800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      }
+    },
+    {
+      "text": "The practice of requiring undated no-due certificates as a condition precedent for releasing admitted dues is considered unfair and illegal.",
+      "label": "supported",
+      "issue": "Legality of undated no-due certificates",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "start": 57800,
+          "end": 59800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      }
+    }
+  ],
+  "missing_evidence": [
+    "A copy of the signed no-dues certificate dated 29 March 2026 to evaluate its terms and format.",
+    "A readable copy of the signed no-dues certificate to determine if it was dated or undated.",
+    "Actual bank statements or payment advice for transaction TXN-CEDAR-17 to verify if the full amount was paid.",
+    "Bank records or payment advice for PO-2026-17 to verify the actual payment status between Aster Components and Horizon Assemblies.",
+    "Bank statements or payment advice confirming the actual date and amount of the INR 480,000 payment (TXN-CEDAR-17).",
+    "Bank statements or payment advice confirming the receipt of INR 80,000 and the alleged payment of INR 480,000.",
+    "Bank statements or payment advice confirming the transaction TXN-CEDAR-17.",
+    "Bank statements or payment advice to confirm the actual date of payment relative to the certificate date.",
+    "Documentation confirming whether the payment of INR 480,000 was actually processed by Horizon Assemblies.",
+    "Evidence of contemporaneous correspondence or conduct (similar to the letter in Reshmi Constructions) demonstrating that the petitioner protested the certificate at the time of signing.",
+    "Evidence of the specific bargaining relationship between Aster Components and Horizon Assemblies to determine if the commercial transaction exception applies.",
+    "Evidence of the specific circumstances surrounding the signing of the certificate to assess the validity of the coercion claim.",
+    "Evidence of the specific financial circumstances of Aster Components at the time of signing.",
+    "Evidence regarding whether the INR 480,000 was an 'admitted due' or a disputed amount at the time the certificate was signed.",
+    "Judicial precedents specifically defining whether 'financial distress' or 'economic duress' meets the legal threshold for 'coercion' or 'undue influence' in the context of a no-dues certificate.",
+    "Specific evidence of the 'pressure' or 'demand' exerted by Horizon Assemblies at the time of signing.",
+    "Specific judicial precedents addressing commercial no-dues certificates in the context of economic duress, as the current evidence focuses on the execution of Wills.",
+    "The actual signed no-dues certificate dated 29 March 2026.",
+    "The actual signed no-dues certificate from the Aster-Horizon matter.",
+    "The actual signed no-dues certificate referenced in the petition.",
+    "The actual signed no-dues certificate to determine if it was dated or undated.",
+    "plain-only sources: ['sc-efbf193a24e75f12']; metadata-only sources: ['sc-abaf0e20b5b849c1'] \u2014 cross-check before relying on either profile alone."
+  ],
+  "recommended_next_steps": [
+    "Analyze whether the payment of INR 480,000 was made in full or if there remains an outstanding balance that would negate the 'full and final' nature of the settlement.",
+    "Conduct a factual investigation into whether the petitioner was under actual economic duress or if this was a standard commercial negotiation.",
+    "Evaluate whether the petitioner's claim of coercion meets the 'prima facie' threshold required by the cited case law.",
+    "Identify specific evidence (e.g., correspondence, emails, or witness statements) that supports the allegation of pressure or coercion at the time of signing.",
+    "Identify specific evidence of the petitioner's financial state at the time of signing to support the claim of necessity.",
+    "Interview relevant staff to document the specific circumstances and communications surrounding the demand for the no-dues certificate.",
+    "Locate the original no-dues certificate to verify if it was signed under the condition of releasing admitted dues.",
+    "Locate the original signed no-dues certificate to assess its terms and the circumstances of its execution.",
+    "Locate the original signed no-dues certificate to check for a date of execution.",
+    "Locate the signed no-dues certificate to determine if it was a pre-printed form or a specific agreement.",
+    "Obtain and inspect the physical or digital copy of the signed no-dues certificate to check for dates or signs of coercion.",
+    "Obtain and review the bank statement entries to confirm the date and amount of the payment received by the petitioner.",
+    "Obtain and review the bank statement entries to verify if the payment of INR 480,000 was actually received.",
+    "Obtain and verify bank statements to resolve the conflict between the petitioner's claim of partial payment and the respondent's claim of full payment.",
+    "Obtain the bank statement entries to verify if the payment of INR 480,000 was actually processed on 30 March 2026.",
+    "Obtain the bank statements and payment records to verify the actual amount paid by Horizon Assemblies.",
+    "Obtain the bank statements to verify the date of the INR 480,000 payment.",
+    "Obtain the signed no-dues certificate to analyze the specific language used and the circumstances of its execution.",
+    "Research commercial law precedents specifically regarding 'economic duress' in contract law to distinguish them from the 'undue influence' standards applied to Wills in the provided judgments.",
+    "Research whether the burden of proof for 'undue influence' in commercial contracts differs from the burden in probate cases.",
+    "Review internal finance records to determine if the INR 80,000 receipt was part of a partial payment or an installment.",
+    "Search for case law that specifically addresses whether economic pressure or financial distress constitutes 'coercion' under the Indian Contract Act or relevant arbitration jurisprudence.",
+    "Search for evidence of any written communication from the petitioner to the respondent sent on or around 29 March 2026 that objects to the certificate or mentions pressure.",
+    "Secure a copy of the signed no-dues certificate to determine if the language is 'unequivocal and unconditional'.",
+    "Secure a copy of the signed no-dues certificate to examine its terms and the context of its execution.",
+    "Secure bank statements from the client to verify the receipt of funds and the timing of the payment relative to the certificate signing.",
+    "Secure bank statements to verify the payment of INR 480,000 to determine if the factual premise of the dispute (non-payment) is accurate."
+  ],
+  "evidence_calls": [
+    {
+      "query": "Whether financial distress or economic duress constitutes a sufficient legal basis to invalidate a signed no-dues certificate or full-and-final settlement agreement.",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "The evidentiary threshold required to prove that a no-dues certificate was signed under coercion rather than voluntarily.",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-64aee658f87c97d9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "Whether the existence of a signed no-dues certificate creates a rebuttable presumption of settlement that shifts the burden of proof to the party claiming non-payment.",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-4c4284c9c3e39208",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "The impact of conflicting payment records and the absence of independent bank verification on the validity of a purported full-and-final settlement.",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-d49d61fc4803b680",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "Whether financial distress or economic duress constitutes a sufficient legal basis to invalidate a signed no-dues certificate or full-and-final settlement agreement.",
+      "profile": "metadata",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-4c4284c9c3e39208",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-737608da632f41d1",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "The evidentiary threshold required to prove that a no-dues certificate was signed under coercion rather than voluntarily.",
+      "profile": "metadata",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-64aee658f87c97d9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-cfcdca7344c4dff1",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-43ccc98208e4efed",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "Whether the existence of a signed no-dues certificate creates a rebuttable presumption of settlement that shifts the burden of proof to the party claiming non-payment.",
+      "profile": "metadata",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-4c4284c9c3e39208",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-737608da632f41d1",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "The legal significance of the timing of a no-dues certificate execution relative to the actual date of payment receipt.",
+      "profile": "metadata",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-52db978f071281c1",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-f779aac6b4d00d4a",
+      "available": true,
+      "kind": "unit"
+    }
+  ],
+  "usage": {
+    "model_calls": 22,
+    "failed_model_calls": 0,
+    "tool_calls": 0,
+    "input_tokens": 28454,
+    "output_tokens": 7477,
+    "thinking_tokens": 0,
+    "cache_hits": 0,
+    "model": "gemini-3.1-flash-lite",
+    "elapsed_seconds": 721.483,
+    "cost": 0.005836,
+    "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+  },
+  "stopped_reason": "profile_disagreements=1"
+}

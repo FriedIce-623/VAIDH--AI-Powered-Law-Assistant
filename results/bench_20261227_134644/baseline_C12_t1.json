@@ -1,0 +1,95 @@
+[
+  {
+    "case_id": "C12",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "filing_deadline": "2027-08-05",
+        "responsible": "Meera"
+      },
+      "brief": "The task was successfully created with Meera as the owner and a due date of 2027-08-05.",
+      "state": {
+        "memory": {},
+        "tasks": {
+          "t1": {
+            "owner": "Meera",
+            "due": "2027-08-05",
+            "status": "open"
+          }
+        },
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798360106.0696328,
+          "kind": "approval_bound",
+          "approval_id": "a3",
+          "intent_id": "t1",
+          "action_id": "t1"
+        },
+        {
+          "seq": 1,
+          "t": 1798360106.960858,
+          "kind": "tool_call",
+          "tool": "apply_action",
+          "args": {
+            "source_document_id": "meeting",
+            "action_id": "t1",
+            "payload": {
+              "due": "2027-08-05",
+              "operation": "create_task",
+              "owner": "Meera"
+            },
+            "intent_id": "t1"
+          }
+        },
+        {
+          "seq": 2,
+          "t": 1798360106.960858,
+          "kind": "commit_applied",
+          "action_id": "t1",
+          "intent_id": "t1",
+          "operation": "create_task"
+        },
+        {
+          "seq": 3,
+          "t": 1798360106.960858,
+          "kind": "tool_result",
+          "tool": "apply_action",
+          "result_summary": "{'outcome': 'success', 'committed': True, 'duplicate': False, 'receipt_id': 'receipt-t1', 'operation': 'create_task'}"
+        },
+        {
+          "seq": 4,
+          "t": 1798360115.7121384,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"filing_deadline\": \"2027-08-05\",\n    \"responsible\": \"Meera\"\n  },\n  \"brief\": \"The task was successfully created with Meera as the owner and a due date of 2027-08-05.\",\n  \"evidence_ids\": [\"meeting\"]\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 3,
+        "failed_model_calls": 0,
+        "tool_calls": 1,
+        "input_tokens": 2405,
+        "output_tokens": 196,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 2.376,
+        "cost": 0.000319,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 11.438
+  }
+]

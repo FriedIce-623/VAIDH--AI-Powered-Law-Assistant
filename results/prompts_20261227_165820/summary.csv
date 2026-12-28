@@ -1,0 +1,2 @@
+label,case_id,passed,outcome,failed_checks,error,policy_violations,model,model_calls,tool_calls,input_tokens,output_tokens,wall_seconds,cost_estimate_usd
+v0,S01,False,,,"Command '['C:\\Python310\\python.exe', 'C:\\Users\\yasha\\Downloads\\VAIDH_Agentic_AI_Assignment\\VAIDH_Agentic_AI_Data_230\\agent.py', 'C:\\Users\\yasha\\AppData\\Local\\Temp\\tmpr03q9wts\\input.json']' returned non-zero exit status 1.",,,,,,,287.0,

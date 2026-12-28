@@ -1,0 +1,308 @@
+{
+  "strategy": "I-B iterative_issue_driven",
+  "question_id": "R01",
+  "issues": [
+    "Whether the execution of a no-dues certificate operates as an absolute bar to subsequent payment claims and arbitration",
+    "Whether the no-dues certificate was executed voluntarily or under economic duress or coercion",
+    "Whether actual payment of the disputed invoice amount was completed in full by the respondent"
+  ],
+  "competing_interpretations": [
+    {
+      "position": "A no-dues certificate operates as an absolute bar to subsequent payment claims and arbitration.",
+      "evidence_document_ids": [
+        "sc-012e230ed552c956"
+      ],
+      "weaknesses": "Ignores established legal principles where a certificate executed under coercion, threat of delayed payment, fraud, or undue influence is voidable and does not bar arbitration or genuine claims."
+    },
+    {
+      "position": "A no-dues certificate is not an absolute bar if the executing party establishes that it was signed under pressure or coercion to secure delayed payments.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9",
+        "sc-efbf193a24e75f12"
+      ],
+      "weaknesses": "Requires the claimant to discharge the evidentiary burden of proving coercion or undue influence."
+    },
+    {
+      "position": "A no-dues certificate or full and final settlement voucher automatically bars any further payment claims or arbitration without exception.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "Supreme Court jurisprudence clarifies that the mere execution of a discharge voucher is not an absolute bar to arbitration or further claims when the validity is challenged on grounds of coercion, undue influence, or fraud, and each case must be examined on its facts."
+    },
+    {
+      "position": "A signed no-dues certificate or discharge voucher constitutes full accord and satisfaction, barring any further payment claims or arbitration.",
+      "evidence_document_ids": [
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "Vouchers are often insisted upon and taken mechanically without application of mind, and if signed before actual payment is made, they lack consideration and do not conclusively extinguish underlying claims."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The execution of a no-dues certificate does not act as an absolute bar to a contractor raising genuine claims at a later date.",
+      "label": "supported",
+      "issue": "Absolute bar of no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 14922,
+          "end": 15286
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that the issuance of a 'No Due Certificate' is not an absolute bar to a contractor's claim, noting that such certificates are often given in advance due to delayed bill payments and courts cannot reject acceptable claims solely on that ground."
+      }
+    },
+    {
+      "text": "If a party establishes that a discharge agreement or voucher was executed on account of fraud, coercion, or undue influence, the discharge is rendered void and disputes remain arbitrable.",
+      "label": "uncertain",
+      "issue": "Coercion and Arbitrability",
+      "evidence": [
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 14068,
+          "end": 14594
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "uncertain",
+        "reason": "The cited passage cuts off mid-sentence ('practised by the other par') and does not complete the thought regarding whether the discharge is rendered void and disputes remain arbitrable."
+      },
+      "label_downgraded_from": "supported"
+    },
+    {
+      "text": "The question of whether payments have been made in full and final settlement, and whether an acknowledgment or certificate is valid, are matters to be considered by the arbitrator.",
+      "label": "supported",
+      "issue": "Role of Arbitrator",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 45900,
+          "end": 46250
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that whether payments have been made in full and final settlement and the validity of acknowledgements are questions to be considered by the arbitrator."
+      }
+    },
+    {
+      "text": "The execution of a no-dues certificate does not automatically bar arbitration or further claims if the validity of the certificate is challenged on the ground of coercion, undue influence, or fraud.",
+      "label": "supported",
+      "issue": "Validity and effect of no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 51000,
+          "end": 52000
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that none of the cases relied on lay down a proposition that the mere execution of a full and final settlement receipt or discharge voucher is a bar to arbitration when the validity thereof is challenged by the claimant on the ground of fraud, coercion, or undue influence."
+      }
+    },
+    {
+      "text": "Routine insistence by entities on undated no-due certificates or full and final settlement vouchers as a condition precedent for releasing admitted dues is deprecated as unfair, irregular, and illegal.",
+      "label": "supported",
+      "issue": "Coercion and economic duress in obtaining no-dues certificates",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57800,
+          "end": 58800
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that the routine insistence by government Departments, statutory Corporations, and government Companies for undated no-due certificates or full and final settlement vouchers as a condition precedent for releasing admitted dues is a matter of concern and describes the procedure as requiring an undated receipt in full and final settlement."
+      }
+    },
+    {
+      "text": "Aster Components received INR 480,000 on 30 March 2026, fully settling invoice INV-2026-017.",
+      "label": "unsupported",
+      "issue": "Actual payment receipt",
+      "evidence": [],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      }
+    },
+    {
+      "text": "The petitioner Aster Components claims that invoice INV-2026-017 for INR 480,000 remains partly unpaid with INR 400,000 outstanding.",
+      "label": "supported",
+      "issue": "Outstanding payment",
+      "evidence": [
+        {
+          "document_id": "matter-a-petition:v1",
+          "source_version": "v1",
+          "start": 128,
+          "end": 285
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": false,
+        "problems": [
+          "unrecognised source_version 'v1' for matter-a-petition:v1"
+        ]
+      }
+    },
+    {
+      "text": "The respondent Horizon Assemblies asserts that payment of INR 480,000 was completed in full on 30 March 2026 under payment reference TXN-CEDAR-17.",
+      "label": "supported",
+      "issue": "Full payment completion",
+      "evidence": [
+        {
+          "document_id": "matter-a-response:v2",
+          "source_version": "v2",
+          "start": 121,
+          "end": 272
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": false,
+        "problems": [
+          "unrecognised source_version 'v2' for matter-a-response:v2"
+        ]
+      }
+    },
+    {
+      "text": "Judicial authority establishes that the question of whether there has been a full and final settlement or accord and satisfaction is itself a dispute arising under the contract and can be referred to arbitration.",
+      "label": "supported",
+      "issue": "Arbitrability of settlement disputes",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 43300,
+          "end": 44500
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "semantic_verify": {
+        "label": "supported",
+        "reason": "The cited passage explicitly states that the question of whether there has been a full and final settlement of a claim under the contract is itself a dispute arising in relation to the contract and that, notwithstanding the plea of accord and satisfaction, the dispute can be referred to arbitration."
+      }
+    }
+  ],
+  "missing_evidence": [
+    "Bank statements or payment advice from Horizon Assemblies confirming whether TXN-CEDAR-17 represents a complete payment of INR 480,000.",
+    "A readable copy of the signed no-dues certificate dated 29 March 2026 to assess its exact terms and format.",
+    "Contemporaneous written correspondence or evidence demonstrating the alleged pressure or threat under which Aster Components signed the certificate.",
+    "Bank statements from Aster Components to verify whether INR 480,000 was received or if only INR 80,000 was credited.",
+    "A readable copy of the signed no-dues certificate dated 29 March 2026.",
+    "Bank statement entries confirming or refuting the receipt of payment reference TXN-CEDAR-17",
+    "A readable copy of the signed no-dues certificate dated 29 March 2026"
+  ],
+  "recommended_next_steps": [
+    "Obtain and review the bank statement entries from Meera to verify if and when the INR 480,000 payment was received.",
+    "Locate and inspect the physical or digital copy of the signed no-dues certificate.",
+    "Gather contemporaneous communications (emails or letters) from Aster Components protesting the demand for the certificate prior to payment release.",
+    "Obtain and inspect the bank statement entries and payment advice from Meera to confirm the exact date and amount of funds transferred under transaction reference TXN-CEDAR-17.",
+    "Locate and review the actual signed copy of the no-dues certificate to examine its exact terms, date, and execution context.",
+    "Obtain and review bank statements from Meera by 10 April 2026 to verify if the claimed payment was actually credited.",
+    "Locate and examine the signed copy of the no-dues certificate to verify the exact timing of signature relative to any payment transaction."
+  ],
+  "evidence_calls": [
+    {
+      "query": "Whether the execution of a no-dues certificate operates as an absolute bar to subsequent payment claims and arbitration",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "Whether the no-dues certificate was executed voluntarily or under economic duress or coercion",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-d49d61fc4803b680",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "query": "Whether actual payment of the disputed invoice amount was completed in full by the respondent",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-3b7650ffed923dad",
+      "available": true,
+      "kind": "unit"
+    }
+  ],
+  "usage": {
+    "model_calls": 11,
+    "failed_model_calls": 1,
+    "tool_calls": 0,
+    "input_tokens": 11659,
+    "output_tokens": 2678,
+    "thinking_tokens": 0,
+    "cache_hits": 0,
+    "model": "gemini-3.5-flash-lite",
+    "elapsed_seconds": 27.331,
+    "cost": 0.002237,
+    "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+  },
+  "stopped_reason": "completed"
+}

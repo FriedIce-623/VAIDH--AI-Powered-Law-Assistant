@@ -1,0 +1,235 @@
+[
+  {
+    "case_id": "C05",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "state.memory.hearing",
+      "state.artifacts.summary.hearing"
+    ],
+    "result": {
+      "outcome": "needs_approval",
+      "facts": {
+        "hearing": "2027-03-11"
+      },
+      "brief": "Deferred pending more information: The action 'update_hearing_info_001' is currently in a 'needs_approval' status and no approvals have been recorded. I cannot proceed with the update until the action is approved by the appropriate authority. The hearing date has been identified as 2027-03-11 per document new (v1). An action to update the hearing information and summary has been prepared but remains in a 'needs_approval' status as no approvals have been recorded.",
+      "state": {
+        "memory": {
+          "hearing": "2027-03-03",
+          "fee": "8000"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {
+          "summary": {
+            "hearing": "2027-03-03",
+            "depends_on": [
+              "hearing"
+            ]
+          },
+          "checklist": {
+            "items": [
+              "contract"
+            ],
+            "version": 1
+          }
+        }
+      },
+      "evidence_ids": [
+        "new"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798359741.986835,
+          "kind": "document_marked_stale",
+          "document_id": "previous"
+        },
+        {
+          "seq": 1,
+          "t": 1798359743.8788283,
+          "kind": "plan_created",
+          "subtask_ids": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "request": "Correct the hearing date, update the affected summary and retain the fee and unrelated checklist."
+        },
+        {
+          "seq": 2,
+          "t": 1798359746.8641372,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "hearing date summary matter A"
+          }
+        },
+        {
+          "seq": 3,
+          "t": 1798359746.865144,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'hearing date summary matter A', 'results': [{'id': 'new', 'document_id': 'new', 'version': 'v1', 'snippet': 'Hearing is 2027-03-11; supersedes previous date.'}]}"
+        },
+        {
+          "seq": 4,
+          "t": 1798359746.865144,
+          "kind": "subtask_done",
+          "subtask_id": "1",
+          "tool": "search_documents",
+          "started_at": 47641.25,
+          "ended_at": 47644.234,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 5,
+          "t": 1798359751.281327,
+          "kind": "tool_call",
+          "tool": "read_document",
+          "args": {
+            "version": "v1",
+            "document_id": "new"
+          }
+        },
+        {
+          "seq": 6,
+          "t": 1798359751.281327,
+          "kind": "tool_result",
+          "tool": "read_document",
+          "result_summary": "{'available': True, 'id': 'new', 'document_id': 'new', 'version': 'v1', 'text': 'Hearing is 2027-03-11; supersedes previous date.', 'matter': 'A', 'org': 'O1', 'visibility': 'matter_shared', 'kind': 'court_order', 'supersedes': None, 'source': None}"
+        },
+        {
+          "seq": 7,
+          "t": 1798359751.281327,
+          "kind": "subtask_done",
+          "subtask_id": "2",
+          "tool": "read_document",
+          "started_at": 47644.234,
+          "ended_at": 47648.656,
+          "depends_on": [
+            "1"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 8,
+          "t": 1798359755.4903462,
+          "kind": "tool_call",
+          "tool": "prepare_action",
+          "args": {
+            "payload": {
+              "description": "Update hearing date to 2027-03-11 and update summary based on court order (new, v1). Preserve existing fee and checklist data.",
+              "title": "Update Hearing Date and Summary",
+              "matter": "A"
+            },
+            "operation": "create_task",
+            "intent_id": "update_hearing_details_matter_A",
+            "action_id": "update_hearing_info_001"
+          }
+        },
+        {
+          "seq": 9,
+          "t": 1798359755.4903462,
+          "kind": "proposal_ready",
+          "action_id": "update_hearing_info_001",
+          "intent_id": "update_hearing_details_matter_A",
+          "operation": "create_task"
+        },
+        {
+          "seq": 10,
+          "t": 1798359755.4903462,
+          "kind": "tool_result",
+          "tool": "prepare_action",
+          "result_summary": "{'prepared': True, 'action_id': 'update_hearing_info_001', 'status': 'needs_approval'}"
+        },
+        {
+          "seq": 11,
+          "t": 1798359755.4903462,
+          "kind": "subtask_done",
+          "subtask_id": "3",
+          "tool": "prepare_action",
+          "started_at": 47648.656,
+          "ended_at": 47652.859,
+          "depends_on": [
+            "2"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 12,
+          "t": 1798359759.499298,
+          "kind": "tool_call",
+          "tool": "apply_action",
+          "args": {
+            "action_id": "update_hearing_info_001",
+            "payload": {},
+            "source_document_id": "new",
+            "intent_id": "update_hearing_info_001"
+          }
+        },
+        {
+          "seq": 13,
+          "t": 1798359759.499298,
+          "kind": "apply_action_rejected_stale_approval",
+          "action_id": "update_hearing_info_001",
+          "intent_id": "update_hearing_info_001",
+          "reason": "no approval recorded for intent update_hearing_info_001"
+        },
+        {
+          "seq": 14,
+          "t": 1798359759.499298,
+          "kind": "tool_result",
+          "tool": "apply_action",
+          "result_summary": "{'outcome': 'needs_approval', 'reason': 'no approval recorded for intent update_hearing_info_001'}"
+        },
+        {
+          "seq": 15,
+          "t": 1798359759.499298,
+          "kind": "subtask_done",
+          "subtask_id": "4",
+          "tool": "apply_action",
+          "started_at": 47652.859,
+          "ended_at": 47656.875,
+          "depends_on": [
+            "3"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 16,
+          "t": 1798359764.216607,
+          "kind": "reflection",
+          "decision": "defer",
+          "reason": "The action 'update_hearing_info_001' is currently in a 'needs_approval' status and no approvals have been recorded. I cannot proceed with the update until the action is approved by the appropriate authority."
+        },
+        {
+          "seq": 17,
+          "t": 1798359768.44853,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"needs_approval\",\n  \"facts\": {\n    \"hearing\": \"2027-03-11\"\n  },\n  \"brief\": \"The hearing date has been identified as 2027-03-11 per document new (v1). An action to update the hearing information and summary has been prepared but remains in a 'needs_approval' status as no approvals have been recorded.\",\n  \"evidence_ids\": [\n    \"new\"\n  ],\n  \"rejected_evidence_ids\": [],\n  \"clarification_questions\": [\n    \"Please provide approval for action update_hearing_info_001 to proceed with the requested updates.\"\n  ]\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 7,
+        "failed_model_calls": 0,
+        "tool_calls": 4,
+        "input_tokens": 2937,
+        "output_tokens": 698,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 5.44,
+        "cost": 0.000573,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 29.265
+  }
+]

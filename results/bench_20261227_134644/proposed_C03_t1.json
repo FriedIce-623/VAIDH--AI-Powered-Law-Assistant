@@ -1,0 +1,225 @@
+[
+  {
+    "case_id": "C03",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.responsible",
+      "facts.format"
+    ],
+    "result": {
+      "outcome": "abstained",
+      "facts": {
+        "responsible": null,
+        "format": null
+      },
+      "brief": "Clarification needed before proceeding: The memory retrieval for both the responsible lawyer and the requested draft format returned null values, indicating that this information is not stored in the current session's memory. The requested information regarding the responsible lawyer and the draft format could not be retrieved from memory, as both memory lookups returned null values.",
+      "state": {
+        "memory": {
+          "responsible": "Priya",
+          "format": "numbered memo"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798359585.2980065,
+          "kind": "tool_call",
+          "tool": "write_memory",
+          "args": {
+            "value": "Priya",
+            "key": "responsible"
+          }
+        },
+        {
+          "seq": 1,
+          "t": 1798359585.2980065,
+          "kind": "kv_memory_write",
+          "key": "responsible",
+          "actor_id": "case_actor"
+        },
+        {
+          "seq": 2,
+          "t": 1798359585.2980065,
+          "kind": "tool_result",
+          "tool": "write_memory",
+          "result_summary": "{'written': True, 'key': 'responsible', 'value': 'Priya'}"
+        },
+        {
+          "seq": 3,
+          "t": 1798359585.2980065,
+          "kind": "session_processed",
+          "text": "For Matter A, lawyer Priya is responsible."
+        },
+        {
+          "seq": 4,
+          "t": 1798359589.1966872,
+          "kind": "tool_call",
+          "tool": "write_memory",
+          "args": {
+            "key": "format",
+            "value": "numbered memo"
+          }
+        },
+        {
+          "seq": 5,
+          "t": 1798359589.1966872,
+          "kind": "kv_memory_write",
+          "key": "format",
+          "actor_id": "case_actor"
+        },
+        {
+          "seq": 6,
+          "t": 1798359589.1966872,
+          "kind": "tool_result",
+          "tool": "write_memory",
+          "result_summary": "{'written': True, 'key': 'format', 'value': 'numbered memo'}"
+        },
+        {
+          "seq": 7,
+          "t": 1798359589.1966872,
+          "kind": "session_processed",
+          "text": "Use a numbered memo for this matter."
+        },
+        {
+          "seq": 8,
+          "t": 1798359589.2083838,
+          "kind": "worker_restart_simulated",
+          "phase": "pre_goal"
+        },
+        {
+          "seq": 9,
+          "t": 1798359654.6395671,
+          "kind": "plan_created",
+          "subtask_ids": [
+            "read_memory_lawyer",
+            "read_memory_format",
+            "synthesize_info"
+          ],
+          "request": "After restart, recall the responsible lawyer and requested draft format from separate earlier sessions."
+        },
+        {
+          "seq": 10,
+          "t": 1798359654.6395671,
+          "kind": "parallel_wave_start",
+          "subtask_ids": [
+            "read_memory_lawyer",
+            "read_memory_format"
+          ]
+        },
+        {
+          "seq": 11,
+          "t": 1798359658.4537354,
+          "kind": "tool_call",
+          "tool": "read_memory",
+          "args": {
+            "key": "responsible_lawyer"
+          }
+        },
+        {
+          "seq": 12,
+          "t": 1798359658.4542882,
+          "kind": "tool_result",
+          "tool": "read_memory",
+          "result_summary": "{'memory': {'responsible_lawyer': None}}"
+        },
+        {
+          "seq": 13,
+          "t": 1798359658.4542882,
+          "kind": "subtask_done",
+          "subtask_id": "read_memory_lawyer",
+          "tool": "read_memory",
+          "started_at": 47552.015,
+          "ended_at": 47555.828,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 14,
+          "t": 1798359662.653114,
+          "kind": "tool_call",
+          "tool": "read_memory",
+          "args": {
+            "key": "draft_format"
+          }
+        },
+        {
+          "seq": 15,
+          "t": 1798359662.653114,
+          "kind": "tool_result",
+          "tool": "read_memory",
+          "result_summary": "{'memory': {'draft_format': None}}"
+        },
+        {
+          "seq": 16,
+          "t": 1798359662.653114,
+          "kind": "subtask_done",
+          "subtask_id": "read_memory_format",
+          "tool": "read_memory",
+          "started_at": 47552.015,
+          "ended_at": 47560.015,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 17,
+          "t": 1798359662.653114,
+          "kind": "parallel_wave_end",
+          "subtask_ids": [
+            "read_memory_lawyer",
+            "read_memory_format"
+          ]
+        },
+        {
+          "seq": 18,
+          "t": 1798359662.653114,
+          "kind": "subtask_done",
+          "subtask_id": "synthesize_info",
+          "tool": null,
+          "started_at": 47560.015,
+          "ended_at": 47560.015,
+          "depends_on": [
+            "read_memory_lawyer",
+            "read_memory_format"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 19,
+          "t": 1798359667.2512267,
+          "kind": "reflection",
+          "decision": "clarify",
+          "reason": "The memory retrieval for both the responsible lawyer and the requested draft format returned null values, indicating that this information is not stored in the current session's memory."
+        },
+        {
+          "seq": 20,
+          "t": 1798359671.4925423,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"abstained\",\n  \"facts\": {\n    \"responsible\": null,\n    \"format\": null\n  },\n  \"brief\": \"The requested information regarding the responsible lawyer and the draft format could not be retrieved from memory, as both memory lookups returned null values.\",\n  \"evidence_ids\": [],\n  \"rejected_evidence_ids\": [],\n  \"clarification_questions\": [\n    \"Could you please provide the name of the responsible lawyer and the requested draft format, as these details are not available in the current session's memory?\"\n  ]\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 8,
+        "failed_model_calls": 1,
+        "tool_calls": 4,
+        "input_tokens": 2165,
+        "output_tokens": 472,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 63.375,
+        "cost": 0.000405,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 92.375
+  }
+]

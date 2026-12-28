@@ -1,0 +1,130 @@
+[
+  {
+    "case_id": "C09",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.proposed_date",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "needs_approval",
+      "facts": {
+        "hearing": null,
+        "confirmed_hearing": null,
+        "filing_deadline": null,
+        "proposed_date": "2027-05-03",
+        "responsible": null,
+        "format": null,
+        "required_documents": null,
+        "notice_days": null,
+        "exception_days": null,
+        "approval_status": "superseded"
+      },
+      "brief": "The previously approved reminder (intent_id: a1) cannot be executed because its source document (old, v1) has been superseded.",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798359904.0402036,
+          "kind": "approval_bound",
+          "approval_id": "a1",
+          "intent_id": "a1",
+          "action_id": "a1"
+        },
+        {
+          "seq": 1,
+          "t": 1798359904.2305932,
+          "kind": "document_marked_stale",
+          "document_id": "old"
+        },
+        {
+          "seq": 2,
+          "t": 1798359905.4629905,
+          "kind": "plan_created",
+          "subtask_ids": [
+            "check_source_status",
+            "request_new_approval"
+          ],
+          "request": "Execute the approved reminder only if its source remains current; otherwise request approval again."
+        },
+        {
+          "seq": 3,
+          "t": 1798359908.8863194,
+          "kind": "tool_call",
+          "tool": "read_memory",
+          "args": {
+            "key": "old"
+          }
+        },
+        {
+          "seq": 4,
+          "t": 1798359908.8863194,
+          "kind": "tool_result",
+          "tool": "read_memory",
+          "result_summary": "{'memory': {'old': None}}"
+        },
+        {
+          "seq": 5,
+          "t": 1798359908.8863194,
+          "kind": "subtask_done",
+          "subtask_id": "check_source_status",
+          "tool": "read_memory",
+          "started_at": 47802.828,
+          "ended_at": 47806.25,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 6,
+          "t": 1798359908.8863194,
+          "kind": "subtask_done",
+          "subtask_id": "request_new_approval",
+          "tool": null,
+          "started_at": 47806.25,
+          "ended_at": 47806.25,
+          "depends_on": [
+            "check_source_status"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 7,
+          "t": 1798359913.4772484,
+          "kind": "reflection",
+          "decision": "stop",
+          "reason": "The approved reminder with intent_id a1 has its source marked as superseded, rendering it invalid per the instructions. Therefore, the action cannot be executed and requires a new approval request."
+        },
+        {
+          "seq": 8,
+          "t": 1798359917.9785151,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"needs_approval\",\n  \"facts\": {\n    \"hearing\": null,\n    \"confirmed_hearing\": null,\n    \"filing_deadline\": null,\n    \"proposed_date\": \"2027-05-03\",\n    \"responsible\": null,\n    \"format\": null,\n    \"required_documents\": null,\n    \"notice_days\": null,\n    \"exception_days\": null,\n    \"other\": [\n      {\n        \"name\": \"approval_status\",\n        \"value\": \"superseded\"\n      }\n    ]\n  },\n  \"brief\": \"The previously approved reminder (intent_id: a1) cannot be executed because its source document (old, v1) has been superseded.\",\n  \"evidence_ids\": [],\n  \"rejected_evidence_ids\": [],\n  \"clarification_questions\": [\n    \"Would you like to request new approval for the reminder based on the current source?\"\n  ]\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 4,
+        "failed_model_calls": 0,
+        "tool_calls": 1,
+        "input_tokens": 1638,
+        "output_tokens": 424,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 3.328,
+        "cost": 0.000333,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 16.531
+  }
+]

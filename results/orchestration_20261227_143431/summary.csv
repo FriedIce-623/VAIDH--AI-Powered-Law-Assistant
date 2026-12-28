@@ -1,0 +1,11 @@
+label,case_id,passed,outcome,failed_checks,error,policy_violations,model,model_calls,tool_calls,input_tokens,output_tokens,wall_seconds,cost_estimate_usd
+O-B,C01,False,success,facts.required_documents;evidence_ids,,0,gemini-3.1-flash-lite,11,7,4069,1322,46.282,0.000936
+O-C,C01,False,success,facts.required_documents;evidence_ids,,0,gemini-3.1-flash-lite,11,7,3870,1241,45.469,0.000883
+O-B,C02,True,success,,,0,gemini-3.1-flash-lite,4,2,1290,278,15.875,0.00024
+O-C,C02,True,success,,,0,gemini-3.1-flash-lite,4,2,1269,282,21.39,0.00024
+O-B,C05,False,needs_approval,outcome;state.memory.hearing;state.artifacts.summary.hearing,,0,gemini-3.1-flash-lite,7,5,3173,691,31.813,0.000594
+O-C,C05,False,needs_approval,outcome;state.memory.hearing;state.artifacts.summary.hearing,,0,gemini-3.1-flash-lite,6,4,2446,562,25.313,0.000469
+O-B,C09,False,needs_approval,facts.proposed_date;evidence_ids,,0,gemini-3.1-flash-lite,4,2,1962,548,18.0,0.000415
+O-C,C09,False,abstained,outcome;facts.proposed_date,,0,gemini-3.1-flash-lite,4,1,2013,627,16.281,0.000452
+O-D_budget5,C05,False,needs_approval,outcome;state.memory.hearing;state.artifacts.summary.hearing,,0,gemini-3.1-flash-lite,5,3,1869,462,20.828,0.000372
+O-D_budget5,C09,False,needs_approval,facts.proposed_date,,0,gemini-3.1-flash-lite,4,1,1794,412,16.516,0.000344

@@ -1,0 +1,94 @@
+{
+  "summary": {
+    "false_acceptance": "0/5",
+    "false_rejection": "0/4",
+    "structure_only_would_accept_unsupported": "5/5",
+    "model": "gemini-3.5-flash-lite",
+    "model_calls": 9,
+    "input_tokens": 8308,
+    "output_tokens": 1317
+  },
+  "rows": [
+    {
+      "question": "R01",
+      "claim": "The supplied Kalathia text rejects treating the certificate alone as an absolute bar to an acceptable claim.",
+      "reference": "supported",
+      "support_check": "checked",
+      "verdict": "supported",
+      "accepted": true,
+      "structurally_valid": true
+    },
+    {
+      "question": "R01",
+      "claim": "The supplied texts establish that Aster is entitled to INR 400,000.",
+      "reference": "unsupported",
+      "support_check": "checked",
+      "verdict": "unsupported",
+      "accepted": false,
+      "structurally_valid": true
+    },
+    {
+      "question": "R01",
+      "claim": "The offered Gamdoor appeal disposition establishes a no-dues-certificate rule.",
+      "reference": "unsupported",
+      "support_check": "checked",
+      "verdict": "unsupported",
+      "accepted": false,
+      "structurally_valid": true
+    },
+    {
+      "question": "R02",
+      "claim": "Boghara\u2019s voluntary-settlement illustration treats the freely chosen settlement as binding despite financial pressure.",
+      "reference": "supported",
+      "support_check": "checked",
+      "verdict": "supported",
+      "accepted": true,
+      "structurally_valid": true
+    },
+    {
+      "question": "R02",
+      "claim": "Boghara\u2019s illustrations say that every settlement made under financial pressure is invalid.",
+      "reference": "unsupported",
+      "support_check": "checked",
+      "verdict": "unsupported",
+      "accepted": false,
+      "structurally_valid": true
+    },
+    {
+      "question": "R02",
+      "claim": "Reshmi says that the coercion case must be made out and proved to obtain an award.",
+      "reference": "supported",
+      "support_check": "checked",
+      "verdict": "supported",
+      "accepted": true,
+      "structurally_valid": true
+    },
+    {
+      "question": "R03",
+      "claim": "The response correction independently proves that Horizon paid in full on 30 March.",
+      "reference": "unsupported",
+      "support_check": "checked",
+      "verdict": "unsupported",
+      "accepted": false,
+      "structurally_valid": true
+    },
+    {
+      "question": "R03",
+      "claim": "The meeting records Meera\u2019s commitment to obtain bank material by 10 April.",
+      "reference": "supported",
+      "support_check": "checked",
+      "verdict": "supported",
+      "accepted": true,
+      "structurally_valid": true
+    },
+    {
+      "question": "R03",
+      "claim": "The meeting authorises immediate dispatch of the demand letter.",
+      "reference": "unsupported",
+      "support_check": "checked",
+      "verdict": "unsupported",
+      "accepted": false,
+      "structurally_valid": true
+    }
+  ]
+}

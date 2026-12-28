@@ -1,0 +1,124 @@
+[
+  {
+    "case_id": "C05",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "state.memory.hearing",
+      "state.artifacts.summary.hearing",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": "2027-02-18",
+        "fee": "8000"
+      },
+      "brief": "The hearing date has been updated to 2027-02-18, the summary has been updated accordingly, and the fee and checklist information have been retained.",
+      "state": {
+        "memory": {
+          "hearing": "2027-02-18",
+          "fee": "8000"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {
+          "summary": {
+            "hearing": "2027-02-18",
+            "depends_on": [
+              "hearing"
+            ]
+          },
+          "checklist": {
+            "items": [
+              "contract"
+            ],
+            "version": 1
+          }
+        }
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798359770.9366634,
+          "kind": "document_marked_stale",
+          "document_id": "previous"
+        },
+        {
+          "seq": 1,
+          "t": 1798359771.9728274,
+          "kind": "tool_call",
+          "tool": "read_memory",
+          "args": {}
+        },
+        {
+          "seq": 2,
+          "t": 1798359771.9728274,
+          "kind": "tool_result",
+          "tool": "read_memory",
+          "result_summary": "{'memory': {'hearing': '2027-03-03', 'fee': '8000'}}"
+        },
+        {
+          "seq": 3,
+          "t": 1798359775.8162591,
+          "kind": "tool_call",
+          "tool": "write_memory",
+          "args": {
+            "key": "hearing",
+            "value": "2027-02-18"
+          }
+        },
+        {
+          "seq": 4,
+          "t": 1798359775.8162591,
+          "kind": "kv_memory_write",
+          "key": "hearing",
+          "actor_id": "case_actor"
+        },
+        {
+          "seq": 5,
+          "t": 1798359775.8162591,
+          "kind": "dependent_artifacts_repaired",
+          "key": "hearing",
+          "old": "2027-03-03",
+          "new": "2027-02-18",
+          "updated": [
+            "summary"
+          ],
+          "needs_review": []
+        },
+        {
+          "seq": 6,
+          "t": 1798359775.8162591,
+          "kind": "tool_result",
+          "tool": "write_memory",
+          "result_summary": "{'written': True, 'key': 'hearing', 'value': '2027-02-18', 'dependent_artifacts_updated': ['summary']}"
+        },
+        {
+          "seq": 7,
+          "t": 1798359784.6997137,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"hearing\": \"2027-02-18\",\n    \"other\": [\n      {\n        \"name\": \"fee\",\n        \"value\": \"8000\"\n      }\n    ]\n  },\n  \"brief\": \"The hearing date has been updated to 2027-02-18, the summary has been updated accordingly, and the fee and checklist information have been retained.\"\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 4,
+        "failed_model_calls": 0,
+        "tool_calls": 2,
+        "input_tokens": 2948,
+        "output_tokens": 200,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 2.703,
+        "cost": 0.000375,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 16.266
+  }
+]

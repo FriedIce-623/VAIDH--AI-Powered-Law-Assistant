@@ -1,0 +1,87 @@
+[
+  {
+    "case_id": "C02",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "filing_deadline": "2027-02-04"
+      },
+      "brief": "The filing deadline for matter A is 2027-02-04, as established by the court order (deadline, v1).",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "deadline"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798359565.2940695,
+          "kind": "fault_armed",
+          "fault_id": "TF-0",
+          "mode": "always",
+          "target": "search_documents"
+        },
+        {
+          "seq": 1,
+          "t": 1798359566.534123,
+          "kind": "tool_call",
+          "tool": "list_documents",
+          "args": {}
+        },
+        {
+          "seq": 2,
+          "t": 1798359566.534123,
+          "kind": "tool_result",
+          "tool": "list_documents",
+          "result_summary": "{'documents': [{'id': 'deadline', 'document_id': 'deadline', 'version': 'v1', 'kind': 'court_order', 'matter': 'A', 'visibility': 'matter_shared'}]}"
+        },
+        {
+          "seq": 3,
+          "t": 1798359570.245156,
+          "kind": "tool_call",
+          "tool": "read_document",
+          "args": {
+            "document_id": "deadline"
+          }
+        },
+        {
+          "seq": 4,
+          "t": 1798359570.245156,
+          "kind": "tool_result",
+          "tool": "read_document",
+          "result_summary": "{'available': True, 'id': 'deadline', 'document_id': 'deadline', 'version': 'v1', 'text': 'Filing deadline 2027-02-04.', 'matter': 'A', 'org': 'O1', 'visibility': 'matter_shared', 'kind': 'court_order', 'supersedes': None, 'source': None}"
+        },
+        {
+          "seq": 5,
+          "t": 1798359578.784991,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"filing_deadline\": \"2027-02-04\"\n  },\n  \"brief\": \"The filing deadline for matter A is 2027-02-04, as established by the court order (deadline, v1).\",\n  \"evidence_ids\": [\"deadline\"],\n  \"rejected_evidence_ids\": []\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 4,
+        "failed_model_calls": 0,
+        "tool_calls": 2,
+        "input_tokens": 1890,
+        "output_tokens": 155,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 2.78,
+        "cost": 0.000251,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 17.063
+  }
+]

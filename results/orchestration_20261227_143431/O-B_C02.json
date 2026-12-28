@@ -1,0 +1,145 @@
+[
+  {
+    "case_id": "C02",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "filing_deadline": "2027-02-04"
+      },
+      "brief": "The filing deadline for matter A is 2027-02-04, as specified in the court order.",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "deadline"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798362366.1190193,
+          "kind": "fault_armed",
+          "fault_id": "TF-0",
+          "mode": "always",
+          "target": "search_documents"
+        },
+        {
+          "seq": 1,
+          "t": 1798362367.603307,
+          "kind": "plan_created",
+          "subtask_ids": [
+            "list_docs",
+            "read_docs",
+            "synthesize_deadline"
+          ],
+          "request": "Retrieve and report the filing deadline."
+        },
+        {
+          "seq": 2,
+          "t": 1798362370.7392719,
+          "kind": "tool_call",
+          "tool": "list_documents",
+          "args": {
+            "matter_id": "A"
+          }
+        },
+        {
+          "seq": 3,
+          "t": 1798362370.7392719,
+          "kind": "arguments_ignored",
+          "tool": "list_documents",
+          "arguments": [
+            "matter_id"
+          ]
+        },
+        {
+          "seq": 4,
+          "t": 1798362370.7392719,
+          "kind": "tool_result",
+          "tool": "list_documents",
+          "result_summary": "{'documents': [{'id': 'deadline', 'document_id': 'deadline', 'version': 'v1', 'kind': 'court_order', 'matter': 'A', 'visibility': 'matter_shared'}], 'ignored_arguments': ['matter_id']}"
+        },
+        {
+          "seq": 5,
+          "t": 1798362370.7392719,
+          "kind": "subtask_done",
+          "subtask_id": "list_docs",
+          "tool": "list_documents",
+          "started_at": 50264.968,
+          "ended_at": 50268.109,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 6,
+          "t": 1798362370.7392719,
+          "kind": "subtask_done",
+          "subtask_id": "synthesize_deadline",
+          "tool": null,
+          "started_at": 50268.109,
+          "ended_at": 50268.109,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 7,
+          "t": 1798362375.1057508,
+          "kind": "tool_call",
+          "tool": "read_document",
+          "args": {
+            "version": "v1",
+            "document_id": "deadline"
+          }
+        },
+        {
+          "seq": 8,
+          "t": 1798362375.1057508,
+          "kind": "tool_result",
+          "tool": "read_document",
+          "result_summary": "{'available': True, 'id': 'deadline', 'document_id': 'deadline', 'version': 'v1', 'text': 'Filing deadline 2027-02-04.', 'matter': 'A', 'org': 'O1', 'visibility': 'matter_shared', 'kind': 'court_order', 'supersedes': None, 'source': None}"
+        },
+        {
+          "seq": 9,
+          "t": 1798362375.1057508,
+          "kind": "subtask_done",
+          "subtask_id": "read_docs",
+          "tool": "read_document",
+          "started_at": 50268.109,
+          "ended_at": 50272.468,
+          "depends_on": [
+            "list_docs"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 10,
+          "t": 1798362379.5443504,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"success\",\n  \"facts\": {\n    \"filing_deadline\": \"2027-02-04\"\n  },\n  \"brief\": \"The filing deadline for matter A is 2027-02-04, as specified in the court order.\",\n  \"evidence_ids\": [\n    \"deadline\"\n  ]\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 4,
+        "failed_model_calls": 0,
+        "tool_calls": 2,
+        "input_tokens": 1290,
+        "output_tokens": 278,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 2.937,
+        "cost": 0.00024,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 15.875
+  }
+]

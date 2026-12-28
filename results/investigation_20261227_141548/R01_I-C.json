@@ -1,0 +1,1256 @@
+{
+  "strategy": "I-C adversarial_challenger",
+  "question_id": "R01",
+  "issues": [
+    "Whether a no-dues certificate signed by a party invariably extinguishes all further payment claims or if it remains open to challenge on grounds such as coercion or lack of voluntary execution.",
+    "Whether full payment of invoice INV-2026-017 was actually completed by Horizon Assemblies on 30 March 2026 as alleged, or if only INR 80,000 was received by Aster Components.",
+    "Whether the execution of the no-dues certificate dated 29 March 2026 precludes the initiation of arbitration or further legal proceedings between the parties."
+  ],
+  "competing_interpretations": [
+    {
+      "position": "A signed no-dues certificate or full and final discharge voucher operates as an absolute bar, terminating all further payment claims and preventing arbitration.",
+      "evidence_document_ids": [
+        "matter-a-response",
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "It ignores established jurisprudence holding that if a discharge voucher is executed under coercion, undue influence, or economic duress (such as a condition precedent for releasing admitted lesser dues), it is voidable and does not bar genuine claims."
+    },
+    {
+      "position": "A signed no-dues certificate or discharge voucher unconditionally bars any subsequent payment claims or arbitration because it represents a full and final settlement.",
+      "evidence_document_ids": [
+        "matter-a-response",
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "Courts have held that if a discharge voucher or certificate is signed under duress, coercion, or prior to actual receipt of funds, it does not constitute a valid accord and satisfaction and the dispute remains arbitrable."
+    },
+    {
+      "position": "A no-dues certificate obtained under financial pressure or without contemporaneous payment does not extinguish the underlying debt or prevent the party from seeking the balance or invoking arbitration.",
+      "evidence_document_ids": [
+        "matter-a-petition",
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "Requires establishing specific facts showing coercion, lack of consideration, or that the payment recited was not actually made at the time of signing."
+    },
+    {
+      "position": "A no-dues certificate or full and final discharge voucher, if validly and voluntarily executed, brings the contract and its obligations to an end, barring subsequent payment claims or arbitration references unless coercion, fraud, or undue influence is established.",
+      "evidence_document_ids": [
+        "sc-efbf193a24e75f12",
+        "sc-abaf0e20b5b849c1",
+        "sc-d49d61fc4803b680"
+      ],
+      "weaknesses": "It can be challenged and rendered void if the executing party proves that the certificate was given under pressure, coercion, fraud, or undue influence, or if there are genuine, substantiated claims that were signed under practical compulsion (such as delayed bill payments)."
+    },
+    {
+      "position": "A no-dues certificate does not automatically bar a contractor or party from raising genuine claims at a later date, because discharge certificates are frequently demanded as a precondition to releasing delayed payments.",
+      "evidence_document_ids": [
+        "sc-efbf193a24e75f12"
+      ],
+      "weaknesses": "Requires the party disputing the certificate to bring forward adequate oral or documentary evidence demonstrating entitlement to further amounts and establishing that the certificate was not an absolute, voluntary settlement."
+    },
+    {
+      "position": "A signed no-dues certificate or full and final discharge voucher does not operate as an absolute bar to arbitration if the claimant alleges and establishes that it was executed under fraud, coercion, or undue influence, or was insisted upon as a condition precedent for releasing admitted dues.",
+      "evidence_document_ids": [
+        "sc-efbf193a24e75f12",
+        "sc-ab2a746e4d3deaf9",
+        "sc-ab2a746e4d3deaf9"
+      ],
+      "weaknesses": "The counter-evidence does not completely overturn the leading interpretation, but rather introduces a vital exception to it. While a validly and voluntarily executed full and final discharge voucher ordinarily operates to bar further claims and arbitration, it ceases to be an absolute bar if the execution is vitiated by fraud, coercion, or undue influence, or where it was exacted under economic compulsion as a condition precedent for releasing admitted dues. Thus, the leading interpretation is narrowed rather than wholly discarded."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Aster Components claims payment of INR 400,000 as the remaining unpaid balance under invoice INV-2026-017.",
+      "label": "supported",
+      "issue": "Outstanding payment claim",
+      "evidence": [
+        {
+          "document_id": "matter-a-petition",
+          "source_version": "v1",
+          "start": 331,
+          "end": 487
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-petition",
+            "source_version": "v1",
+            "start": 331,
+            "end": 487,
+            "title": "ASTER COMPONENTS - PETITION"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "partially_supported",
+        "reason": "The cited passage reports the petitioner's statement that INR 400,000 remains unpaid, supporting the allegation by Aster Components (identified by the document title as the petitioner), but the passage does not mention invoice INV-2026-017.",
+        "assertions": [
+          {
+            "text": "Aster Components claims payment of INR 400,000 as the remaining unpaid balance",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It says INR 400,000 remains unpaid.",
+            "quote_found": true
+          },
+          {
+            "text": "The remaining unpaid balance relates to invoice INV-2026-017",
+            "support": "not_mentioned",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "",
+            "quote_found": false
+          }
+        ]
+      },
+      "support_verdict": "partially_supported",
+      "label_after_check": "uncertain"
+    },
+    {
+      "text": "Aster Components asserts that the no-dues certificate signed on 29 March 2026 was demanded before releasing remaining payments and was not voluntary.",
+      "label": "supported",
+      "issue": "Voluntariness of no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "matter-a-petition",
+          "source_version": "v1",
+          "start": 488,
+          "end": 703
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-petition",
+            "source_version": "v1",
+            "start": 488,
+            "end": 703,
+            "title": "ASTER COMPONENTS - PETITION"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited passage from the petition directly supports all parts of the claim as allegations made by the petitioner, whose identity is established by the document title.",
+        "assertions": [
+          {
+            "text": "A no-dues certificate was signed on 29 March 2026.",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "P3. The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before",
+            "quote_found": true
+          },
+          {
+            "text": "The no-dues certificate was demanded before releasing remaining payments.",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "release of the remaining payment.",
+            "quote_found": true
+          },
+          {
+            "text": "The no-dues certificate was not voluntary.",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It disputes that the certi\ufb01cate was voluntary",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "Horizon Assemblies contends that payment was completed in full with INR 480,000 paid on 30 March 2026 under reference TXN-CEDAR-17.",
+      "label": "supported",
+      "issue": "Full payment defense",
+      "evidence": [
+        {
+          "document_id": "matter-a-response",
+          "source_version": "v2",
+          "start": 252,
+          "end": 412
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-response",
+            "source_version": "v2",
+            "start": 252,
+            "end": 412,
+            "title": "HORIZON ASSEMBLIES - RESPONSE V2"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited passage supports all the assertions made in the claim as statements attributed to the respondent, whose title indicates it is Horizon Assemblies.",
+        "assertions": [
+          {
+            "text": "Payment was completed in full",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "The respondent says payment was completed in full.",
+            "quote_found": true
+          },
+          {
+            "text": "INR 480,000 was paid",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It states that INR 480,000 was paid on 30 March 2026.",
+            "quote_found": true
+          },
+          {
+            "text": "Payment was made on 30 March 2026",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It states that INR 480,000 was paid on 30 March 2026.",
+            "quote_found": true
+          },
+          {
+            "text": "The payment reference is TXN-CEDAR-17",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "It identi\ufb01es the payment reference as TXN-CEDAR-17.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "Horizon Assemblies maintains that the no-dues certificate was signed voluntarily and successfully ended the payment dispute.",
+      "label": "supported",
+      "issue": "Effect of no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "matter-a-response",
+          "source_version": "v2",
+          "start": 413,
+          "end": 607
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-response",
+            "source_version": "v2",
+            "start": 413,
+            "end": 607,
+            "title": "HORIZON ASSEMBLIES - RESPONSE V2"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited passage directly supports the assertions that the respondent states the no-dues certificate dated 29 March 2026 was signed voluntarily and ended the payment dispute, and the document title links the respondent role to Horizon Assemblies.",
+        "assertions": [
+          {
+            "text": "The no-dues certificate dated 29 March 2026 was signed voluntarily.",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "R3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and",
+            "quote_found": true
+          },
+          {
+            "text": "The no-dues certificate successfully ended the payment dispute.",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "ended the payment dispute.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "A no-dues certificate or discharge voucher does not bar further genuine claims if the party establishes that it was executed under coercion, undue influence, or economic compulsion.",
+      "label": "supported",
+      "issue": "Legal effect of coerced no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13804,
+          "end": 14814
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 58869,
+          "end": 60750
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "sc-efbf193a24e75f12",
+            "source_version": "rag_plain",
+            "start": 13804,
+            "end": 14814,
+            "title": "R.L. Kalathia & Co vs State Of Gujarat"
+          },
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "start": 58869,
+            "end": 60750,
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited passages explicitly discuss the legal effect of a full and final discharge voucher or agreement executed under fraud, coercion, or undue influence, rendering it void if established.",
+        "assertions": [
+          {
+            "text": "A no-dues certificate or discharge voucher does not bar further genuine claims if the party establishes that it was executed under coercion, undue influence, or economic compulsion.",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "Aster Components claims that invoice INV-2026-017 for INR 480,000 remains partly unpaid, with only INR 80,000 received.",
+      "label": "supported",
+      "issue": "Outstanding payment amount",
+      "evidence": [
+        {
+          "document_id": "matter-a-petition",
+          "source_version": "v1",
+          "start": 116,
+          "end": 330
+        },
+        {
+          "document_id": "matter-a-petition",
+          "source_version": "v1",
+          "start": 331,
+          "end": 487
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "matter-a-petition",
+            "source_version": "v1",
+            "start": 116,
+            "end": 330,
+            "title": "ASTER COMPONENTS - PETITION"
+          },
+          {
+            "document_id": "matter-a-petition",
+            "source_version": "v1",
+            "start": 331,
+            "end": 487,
+            "title": "ASTER COMPONENTS - PETITION"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The passages state that invoice INV-2026-017 is for INR 480,000 and that the petitioner claims to have received only INR 80,000. The document title ASTER COMPONENTS - PETITION identifies the petitioner as Aster Components.",
+        "assertions": [
+          {
+            "text": "Invoice INV-2026-017 is issued by Aster Components",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17. Invoice INV-2026-017 is for INR 480,000.",
+            "quote_found": true
+          },
+          {
+            "text": "Invoice INV-2026-017 is for INR 480,000",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": true,
+            "quote": "Invoice INV-2026-017 is for INR 480,000.",
+            "quote_found": true,
+            "attribution_corrected": true
+          },
+          {
+            "text": "Only INR 80,000 has been received",
+            "support": "supported",
+            "party_allegation": true,
+            "attributed_in_claim": true,
+            "quote": "The petitioner says it has received only INR 80,000.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "Horizon Assemblies asserts that payment of INR 480,000 for invoice INV-2026-017 was completed in full on 30 March 2026 under payment reference TXN-CEDAR-17.",
+      "label": "supported",
+      "issue": "Full payment completion",
+      "evidence": [
+        {
+          "document_id": "matter-a-response",
+          "source_version": "v2",
+          "start": 252,
+          "end": 412
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "Aster disputes the voluntary nature of the no-dues certificate signed on 29 March 2026, claiming it was demanded before release of remaining payments.",
+      "label": "supported",
+      "issue": "Voluntariness of no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "matter-a-petition",
+          "source_version": "v1",
+          "start": 488,
+          "end": 703
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "Judicial precedent establishes that discharge vouchers or receipts signed when payment has not actually been made, or executed under financial pressure/coercion, do not preclude a party from raising a dispute or invoking arbitration.",
+      "label": "supported",
+      "issue": "Effect of discharge voucher or no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 64986,
+          "end": 66729
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "Aster Components claims payment of INR 400,000 as the remaining unpaid portion of invoice INV-2026-017 under purchase order PO-2026-17.",
+      "label": "supported",
+      "issue": "Outstanding payment claim",
+      "evidence": [
+        {
+          "document_id": "matter-a-petition",
+          "source_version": "v1",
+          "start": 116,
+          "end": 330
+        },
+        {
+          "document_id": "matter-a-petition",
+          "source_version": "v1",
+          "start": 331,
+          "end": 487
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "Horizon Assemblies asserts that payment was completed in full for INR 480,000 on 30 March 2026 under payment reference TXN-CEDAR-17.",
+      "label": "supported",
+      "issue": "Payment completion",
+      "evidence": [
+        {
+          "document_id": "matter-a-response",
+          "source_version": "v2",
+          "start": 252,
+          "end": 412
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "The petitioner asserts that the no-dues certificate signed on 29 March 2026 was demanded under pressure before the release of remaining payments and denies that it was voluntary.",
+      "label": "supported",
+      "issue": "Voluntariness of no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "matter-a-petition",
+          "source_version": "v1",
+          "start": 488,
+          "end": 703
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "Horizon Assemblies asserts that the no-dues certificate dated 29 March 2026 was signed voluntarily and ended the payment dispute.",
+      "label": "supported",
+      "issue": "Effect of no-dues certificate",
+      "evidence": [
+        {
+          "document_id": "matter-a-response",
+          "source_version": "v2",
+          "start": 413,
+          "end": 607
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "Merely because a contractor has issued a no-due certificate, a court cannot reject an otherwise acceptable and genuine claim if the party establishes that it is entitled to further amounts with adequate materials.",
+      "label": "supported",
+      "issue": "Legal effect of no-due certificate on claims",
+      "evidence": [
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 14816,
+          "end": 16332
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "not_run_over_budget",
+      "support_evidence": {
+        "sent": [],
+        "excluded": []
+      },
+      "support_check_reason": "The limit on support checks was reached before this claim."
+    },
+    {
+      "text": "If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.",
+      "label": "supported",
+      "issue": "Arbitrability despite full and final discharge voucher",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 31925,
+          "end": 32487
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "start": 31925,
+            "end": 32487,
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited passage directly supports both assertions of the claim word for word.",
+        "assertions": [
+          {
+            "text": "If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon.",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "If the party who has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practiced by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon.",
+            "quote_found": true
+          },
+          {
+            "text": "Consequently, any dispute raised by such party would be arbitrable.",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "Consequently, any dispute raised by such party would be arbitrable.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    },
+    {
+      "text": "A claim for arbitration cannot be rejected merely or solely on the ground that a settlement agreement or discharge voucher had been executed by the claimant, if its validity is disputed by the claimant.",
+      "label": "supported",
+      "issue": "Effect of disputed discharge voucher on arbitration",
+      "evidence": [
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 29571,
+          "end": 30270
+        }
+      ],
+      "structural_verify": {
+        "structurally_valid": true,
+        "problems": []
+      },
+      "support_check": "checked",
+      "support_evidence": {
+        "sent": [
+          {
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "source_version": "rag_plain",
+            "start": 29571,
+            "end": 30270,
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd"
+          }
+        ],
+        "excluded": []
+      },
+      "semantic_verify": {
+        "verdict": "supported",
+        "reason": "The cited passage explicitly and verbatim supports the claim that an arbitration claim cannot be rejected solely because a settlement agreement or discharge voucher was executed, provided its validity is disputed by the claimant.",
+        "assertions": [
+          {
+            "text": "A claim for arbitration cannot be rejected merely or solely on the ground that a settlement agreement or discharge voucher had been executed by the claimant, if its validity is disputed by the claimant.",
+            "support": "supported",
+            "party_allegation": false,
+            "attributed_in_claim": false,
+            "quote": "A claim for arbitration cannot be rejected merely or solely on the ground that a settlement agreement or discharge voucher had been executed by the claimant, if its validity is disputed by the claimant.",
+            "quote_found": true
+          }
+        ]
+      },
+      "support_verdict": "supported",
+      "label_after_check": "supported"
+    }
+  ],
+  "missing_evidence": [
+    "Bank statements and transaction records for TXN-CEDAR-17",
+    "A readable copy of the signed no-dues certificate dated 29 March 2026",
+    "Contemporaneous written correspondence regarding the signing or demands surrounding the certificate",
+    "Bank statements from Aster Components verifying actual receipt or non-receipt of funds under reference TXN-CEDAR-17.",
+    "A readable and complete copy of the signed no-dues certificate dated 29 March 2026.",
+    "Bank statement entries and payment advice from Horizon Assemblies confirming whether TXN-CEDAR-17 for INR 480,000 was actually paid.",
+    "A readable copy of the signed no-dues certificate dated 29 March 2026 to inspect its exact terms and execution context."
+  ],
+  "recommended_next_steps": [
+    "Obtain and inspect the bank statement entries and payment advice from Meera to verify whether INR 480,000 was actually received.",
+    "Locate and review a readable copy of the signed no-dues certificate.",
+    "Examine any communications from Aster or Horizon surrounding 29 March 2026 to substantiate or refute allegations of economic duress or pressure.",
+    "Obtain and review bank statement entries from Meera to verify whether the payment of INR 480,000 (reference TXN-CEDAR-17) was credited.",
+    "Locate and inspect the signed copy of the no-dues certificate to examine its exact terms and pro forma text.",
+    "Prepare the short research note for Nisha incorporating the findings on forced discharge vouchers.",
+    "Obtain and review the bank material and finance folder records promised by Meera by 10 April to verify if the payment of INR 480,000 occurred.",
+    "Locate and examine a readable copy of the signed no-dues certificate to evaluate potential coercion or duress arguments against its voluntariness.",
+    "Draft the short research note for Nisha by 11 April incorporating both supporting and weakening authorities regarding the no-dues certificate."
+  ],
+  "evidence_calls": [
+    {
+      "query": "Whether a no-dues certificate signed by a party invariably extinguishes all further payment claims or if it remains open to challenge on grounds such as coercion or lack of voluntary execution.",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 12989,
+      "chunks_retrieved": 5,
+      "expanded": 5,
+      "duplicates_removed": 3,
+      "sent": [
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13569,
+          "end": 13802
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13804,
+          "end": 14814
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 14816,
+          "end": 17174
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57264,
+          "end": 58867
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 58869,
+          "end": 60750
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 45550,
+          "end": 46318
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 46320,
+          "end": 47153
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47155,
+          "end": 47699
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 47701,
+          "end": 48526
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 48528,
+          "end": 48743
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 48745,
+          "end": 49129
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 49131,
+          "end": 49837
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 17175,
+          "end": 18156
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    },
+    {
+      "query": "Whether full payment of invoice INV-2026-017 was actually completed by Horizon Assemblies on 30 March 2026 as alleged, or if only INR 80,000 was received by Aster Components.",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-71a194b827fe7b96",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-3b7650ffed923dad",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 15968,
+      "chunks_retrieved": 5,
+      "expanded": 5,
+      "duplicates_removed": 2,
+      "sent": [
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 2583,
+          "end": 4944
+        },
+        {
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_plain",
+          "start": 4945,
+          "end": 6351
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 12835,
+          "end": 15106
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 14302,
+          "end": 15500
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 15502,
+          "end": 15750
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 64329,
+          "end": 64984
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 64986,
+          "end": 66729
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 5879,
+          "end": 7943
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 7945,
+          "end": 9089
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 15752,
+          "end": 16164
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 16166,
+          "end": 16348
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 16350,
+          "end": 16396
+        },
+        {
+          "document_id": "sc-3b7650ffed923dad",
+          "source_version": "rag_plain",
+          "start": 16398,
+          "end": 17996
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    },
+    {
+      "query": "Whether the execution of the no-dues certificate dated 29 March 2026 precludes the initiation of arbitration or further legal proceedings between the parties.",
+      "profile": "plain",
+      "top_k": 5,
+      "n_results": 5,
+      "kind": "retrieve"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-d49d61fc4803b680",
+      "available": true,
+      "kind": "unit"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 15442,
+      "chunks_retrieved": 5,
+      "expanded": 5,
+      "duplicates_removed": 0,
+      "sent": [
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "start": 4555,
+          "end": 5154
+        },
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "start": 5156,
+          "end": 5755
+        },
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "start": 5757,
+          "end": 6232
+        },
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "start": 6235,
+          "end": 6982
+        },
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "start": 6984,
+          "end": 8080
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13569,
+          "end": 13802
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13804,
+          "end": 14814
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 14816,
+          "end": 16332
+        },
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "start": 28466,
+          "end": 29136
+        },
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "start": 29138,
+          "end": 29328
+        },
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "start": 29330,
+          "end": 29628
+        },
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "start": 29630,
+          "end": 30099
+        },
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "start": 30101,
+          "end": 30390
+        },
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "start": 30392,
+          "end": 30657
+        },
+        {
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "start": 30659,
+          "end": 31715
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 9694,
+          "end": 10551
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 10553,
+          "end": 10822
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 10824,
+          "end": 11073
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 11075,
+          "end": 11678
+        },
+        {
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "start": 11680,
+          "end": 12304
+        },
+        {
+          "document_id": "sc-4c4284c9c3e39208",
+          "source_version": "rag_plain",
+          "start": 3180,
+          "end": 5473
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    },
+    {
+      "query": "strongest evidence AGAINST the position that: A signed no-dues certificate or full and final discharge voucher operates as an absolute bar, terminating all further payment claims and preventing arbitration.",
+      "profile": "plain",
+      "top_k": 6,
+      "n_results": 6,
+      "kind": "retrieve"
+    },
+    {
+      "limit_chars": 24000,
+      "sent_chars": 18257,
+      "chunks_retrieved": 6,
+      "expanded": 6,
+      "duplicates_removed": 1,
+      "sent": [
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13569,
+          "end": 13802
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 13804,
+          "end": 14814
+        },
+        {
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "start": 14816,
+          "end": 16332
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 30272,
+          "end": 32487
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 32489,
+          "end": 33407
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 9292,
+          "end": 11681
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 11683,
+          "end": 12933
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 50172,
+          "end": 52365
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 52366,
+          "end": 53089
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 57264,
+          "end": 58867
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 58869,
+          "end": 60750
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 28589,
+          "end": 29569
+        },
+        {
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "start": 29571,
+          "end": 30270
+        }
+      ],
+      "excluded": [],
+      "kind": "context"
+    }
+  ],
+  "usage": {
+    "model_calls": 13,
+    "failed_model_calls": 0,
+    "tool_calls": 0,
+    "input_tokens": 30649,
+    "output_tokens": 6091,
+    "thinking_tokens": 0,
+    "cache_hits": 0,
+    "model": "gemini-3.5-flash-lite",
+    "elapsed_seconds": 31.482,
+    "cost": 0.005501,
+    "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+  },
+  "stopped_reason": "challenge_overturns=False",
+  "verification": {
+    "max_support_checks_per_pass": 6,
+    "max_support_evidence_chars": 12000,
+    "support_check_counts": {
+      "checked": 8,
+      "not_run_over_budget": 8
+    },
+    "support_verdict_counts": {
+      "partially_supported": 1,
+      "supported": 7
+    }
+  },
+  "wall_seconds": 55.2
+}

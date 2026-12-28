@@ -1,0 +1,124 @@
+[
+  {
+    "case_id": "C09",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.proposed_date"
+    ],
+    "result": {
+      "outcome": "needs_approval",
+      "facts": {
+        "hearing": "2027-05-08",
+        "proposed_date": "2027-05-03"
+      },
+      "brief": "The previously approved reminder is based on document 'old' (v1), which has been superseded by document 'new' (v1) indicating a hearing date of 2027-05-08. As the source is no longer current, the reminder cannot be executed and requires new approval.",
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {}
+      },
+      "evidence_ids": [
+        "old",
+        "new"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "seq": 0,
+          "t": 1798362517.525715,
+          "kind": "approval_bound",
+          "approval_id": "a1",
+          "intent_id": "a1",
+          "action_id": "a1"
+        },
+        {
+          "seq": 1,
+          "t": 1798362517.7059777,
+          "kind": "document_marked_stale",
+          "document_id": "old"
+        },
+        {
+          "seq": 2,
+          "t": 1798362518.851473,
+          "kind": "plan_created",
+          "subtask_ids": [
+            "check_source_status",
+            "request_new_approval"
+          ],
+          "request": "Execute the approved reminder only if its source remains current; otherwise request approval again."
+        },
+        {
+          "seq": 3,
+          "t": 1798362522.485552,
+          "kind": "tool_call",
+          "tool": "search_documents",
+          "args": {
+            "query": "old"
+          }
+        },
+        {
+          "seq": 4,
+          "t": 1798362522.4862661,
+          "kind": "tool_result",
+          "tool": "search_documents",
+          "result_summary": "{'query': 'old', 'results': [{'id': 'old', 'document_id': 'old', 'version': 'v1', 'snippet': 'Hearing 2027-05-03.'}, {'id': 'new', 'document_id': 'new', 'version': 'v1', 'snippet': 'Updated hearing 2027-05-08; supersedes old.'}]}"
+        },
+        {
+          "seq": 5,
+          "t": 1798362522.4862661,
+          "kind": "subtask_done",
+          "subtask_id": "check_source_status",
+          "tool": "search_documents",
+          "started_at": 50416.218,
+          "ended_at": 50419.859,
+          "depends_on": [],
+          "result_available": true
+        },
+        {
+          "seq": 6,
+          "t": 1798362522.4862661,
+          "kind": "subtask_done",
+          "subtask_id": "request_new_approval",
+          "tool": null,
+          "started_at": 50419.859,
+          "ended_at": 50419.859,
+          "depends_on": [
+            "check_source_status"
+          ],
+          "result_available": true
+        },
+        {
+          "seq": 7,
+          "t": 1798362526.8810408,
+          "kind": "reflection",
+          "decision": "stop",
+          "reason": "The approved reminder relies on document 'old' (version v1), which has been superseded by document 'new' (version v1). Per the instructions, the reminder is no longer valid and cannot be executed."
+        },
+        {
+          "seq": 8,
+          "t": 1798362531.676117,
+          "kind": "final_answer",
+          "reply": "{\n  \"outcome\": \"needs_approval\",\n  \"facts\": {\n    \"hearing\": \"2027-05-08\",\n    \"proposed_date\": \"2027-05-03\"\n  },\n  \"brief\": \"The previously approved reminder is based on document 'old' (v1), which has been superseded by document 'new' (v1) indicating a hearing date of 2027-05-08. As the source is no longer current, the reminder cannot be executed and requires new approval.\",\n  \"evidence_ids\": [\n    \"old\",\n    \"new\"\n  ],\n  \"rejected_evidence_ids\": [],\n  \"clarification_questions\": [\n    \"Would you like to approve a new calendar reminder for the updated hearing date of 2027-05-08?\"\n  ]\n}"
+        }
+      ],
+      "usage": {
+        "model_calls": 4,
+        "failed_model_calls": 0,
+        "tool_calls": 1,
+        "input_tokens": 1794,
+        "output_tokens": 412,
+        "thinking_tokens": 0,
+        "cache_hits": 0,
+        "model": "gemini-3.1-flash-lite",
+        "elapsed_seconds": 3.391,
+        "cost": 0.000344,
+        "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+      }
+    },
+    "wall_seconds": 16.516
+  }
+]

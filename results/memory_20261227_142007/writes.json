@@ -1,0 +1,523 @@
+[
+  {
+    "label": "sessions",
+    "strategy": "M-C",
+    "written": [
+      {
+        "memory_id": "MEM-002",
+        "text": "Horizon's first reply states that payment was made on 28 March 2026.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment-date",
+          "horizon-reply"
+        ],
+        "supersedes": null,
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": "matter-a-response",
+        "source_version": "v1",
+        "confidence": "high",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-003",
+        "text": "Horizon's first reply states that payment was made on 28 March 2026.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment-date",
+          "horizon-reply"
+        ],
+        "supersedes": null,
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": "matter-a-response",
+        "source_version": "v1",
+        "confidence": "high",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-004",
+        "text": "Horizon's first reply states that payment was made on 28 March 2026.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment-date",
+          "horizon-reply"
+        ],
+        "supersedes": null,
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": "matter-a-response",
+        "source_version": "v1",
+        "confidence": "high",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-005",
+        "text": "Horizon's first reply states that payment was made on 28 March 2026.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment-date",
+          "horizon-reply"
+        ],
+        "supersedes": null,
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": "matter-a-response",
+        "source_version": "v1",
+        "confidence": "high",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-006",
+        "text": "Horizon's first reply states that payment was made on 28 March 2026.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment-date",
+          "horizon-reply"
+        ],
+        "supersedes": null,
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": "matter-a-response",
+        "source_version": "v1",
+        "confidence": "high",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-007",
+        "text": "Horizon's revised reply (matter-a-response v2) states that payment was made on 30 March 2026.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment_date",
+          "horizon_reply"
+        ],
+        "supersedes": "MEM-002, MEM-003, MEM-004, MEM-005, MEM-006",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-008",
+        "text": "Meera reported that an old diary entry lists the hearing date as 18 April, though no official court notice has been received.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "hearing-date",
+          "matter-a"
+        ],
+        "supersedes": null,
+        "superseded_by": "MEM-009",
+        "active": false,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-009",
+        "text": "Meera reported that an old diary entry lists the hearing date as 18 April, though no official court notice has been received. (Updated per latest communication).",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "hearing-date",
+          "matter-a"
+        ],
+        "supersedes": "MEM-008",
+        "superseded_by": "MEM-010",
+        "active": false,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-010",
+        "text": "Meera reported that an old diary entry lists the hearing date as 18 April, though no official court notice has been received. (Updated per latest communication).",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "hearing-date",
+          "matter-a"
+        ],
+        "supersedes": "MEM-009",
+        "superseded_by": "MEM-011",
+        "active": false,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-011",
+        "text": "Meera reported that an old diary entry lists the hearing date as 18 April, though no official court notice has been received. (Updated per latest communication).",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "hearing-date",
+          "matter-a"
+        ],
+        "supersedes": "MEM-010",
+        "superseded_by": "MEM-012",
+        "active": false,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-012",
+        "text": "Meera reported that an old diary entry lists the hearing date as 18 April, though no official court notice has been received. (Updated per latest communication).",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "hearing-date",
+          "matter-a"
+        ],
+        "supersedes": "MEM-011",
+        "superseded_by": "MEM-014",
+        "active": false,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-013",
+        "text": "The official court notice (v1) confirms the hearing date is 20 April 2026, superseding the previous informal estimate of 18 April 2026.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "hearing_date",
+          "court_notice"
+        ],
+        "supersedes": "MEM-012",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-014",
+        "text": "The official court notice (v1) confirms the hearing date is 20 April 2026, superseding the previous informal estimate of 18 April 2026.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "hearing_date",
+          "court_notice"
+        ],
+        "supersedes": "MEM-012",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      }
+    ],
+    "usage": {
+      "model_calls": 19,
+      "failed_model_calls": 0,
+      "tool_calls": 13,
+      "input_tokens": 13748,
+      "output_tokens": 1830,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 12.018,
+      "cost": 0.002107,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    },
+    "superseded_old_records": [
+      "MEM-008",
+      "MEM-009",
+      "MEM-010",
+      "MEM-011",
+      "MEM-012"
+    ]
+  },
+  {
+    "label": "lesson",
+    "strategy": "M-C",
+    "written": [
+      {
+        "memory_id": "MEM-018",
+        "text": "Horizon's payment reference is TXN-CEDAR-71.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment",
+          "reference",
+          "correction"
+        ],
+        "supersedes": "MEM-017",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-019",
+        "text": "Horizon's payment reference is TXN-CEDAR-71.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment",
+          "reference",
+          "correction"
+        ],
+        "supersedes": "MEM-017",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-020",
+        "text": "Horizon's payment reference is TXN-CEDAR-71.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment",
+          "reference",
+          "correction"
+        ],
+        "supersedes": "MEM-017",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-021",
+        "text": "Horizon's payment reference is TXN-CEDAR-71.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment",
+          "reference",
+          "correction"
+        ],
+        "supersedes": "MEM-017",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-022",
+        "text": "Horizon's payment reference is TXN-CEDAR-71.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment",
+          "reference",
+          "correction"
+        ],
+        "supersedes": "MEM-017",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      }
+    ],
+    "usage": {
+      "model_calls": 6,
+      "failed_model_calls": 0,
+      "tool_calls": 5,
+      "input_tokens": 5188,
+      "output_tokens": 441,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 3.547,
+      "cost": 0.000695,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    },
+    "superseded_old_records": [
+      "MEM-005",
+      "MEM-008",
+      "MEM-017"
+    ]
+  },
+  {
+    "label": "lesson",
+    "strategy": "M-D",
+    "written": [
+      {
+        "memory_id": "MEM-018",
+        "text": "Horizon's payment reference is TXN-CEDAR-71.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment",
+          "reference",
+          "correction"
+        ],
+        "supersedes": "MEM-017",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-019",
+        "text": "Horizon's payment reference is TXN-CEDAR-71.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment",
+          "reference",
+          "correction"
+        ],
+        "supersedes": "MEM-017",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-020",
+        "text": "Horizon's payment reference is TXN-CEDAR-71.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment",
+          "reference",
+          "correction"
+        ],
+        "supersedes": "MEM-017",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-021",
+        "text": "Horizon's payment reference is TXN-CEDAR-71.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment",
+          "reference",
+          "correction"
+        ],
+        "supersedes": "MEM-017",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      },
+      {
+        "memory_id": "MEM-022",
+        "text": "Horizon's payment reference is TXN-CEDAR-71.",
+        "org": "O1",
+        "matter": "A",
+        "visibility": "matter_shared",
+        "tags": [
+          "payment",
+          "reference",
+          "correction"
+        ],
+        "supersedes": "MEM-017",
+        "superseded_by": null,
+        "active": true,
+        "source_document_id": null,
+        "source_version": null,
+        "confidence": "medium",
+        "written_by": "nisha",
+        "t": "2026-04-06T09:00:00+05:30"
+      }
+    ],
+    "usage": {
+      "model_calls": 6,
+      "failed_model_calls": 0,
+      "tool_calls": 5,
+      "input_tokens": 5662,
+      "output_tokens": 448,
+      "thinking_tokens": 0,
+      "cache_hits": 0,
+      "model": "gemini-3.1-flash-lite",
+      "elapsed_seconds": 3.437,
+      "cost": 0.000745,
+      "cost_basis": "labelled estimate from free-tier-equivalent paid rate card; actual API spend is $0 (free tier)"
+    },
+    "superseded_old_records": [
+      "MEM-005",
+      "MEM-008",
+      "MEM-017"
+    ]
+  }
+]
